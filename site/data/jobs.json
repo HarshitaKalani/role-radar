@@ -1,8 +1,15 @@
 {
- "updated": "2026-12-28T09:18:38+00:00",
+ "updated": "2026-12-28T09:20:11+00:00",
  "sources": 89,
  "failed": [
-  "Gopuff"
+  "NVIDIA",
+  "Adobe",
+  "PayPal",
+  "Mastercard",
+  "BlackRock",
+  "Morgan Stanley",
+  "PwC",
+  "Accenture"
  ],
  "jobs": [
   {
@@ -4476,8 +4483,8 @@
    "track": "quant",
    "company": "Optiver",
    "title": "Institutional Trader",
-   "location": "London, England, United Kingdom",
-   "url": "https://www.optiver.com/join-us/jobs/8998790002/?gh_jid=8998790002",
+   "location": "Amsterdam, North Holland, Netherlands",
+   "url": "https://www.optiver.com/join-us/jobs/8998789002/?gh_jid=8998789002",
    "posted": "2026-12-23",
    "deadline": null,
    "years": 2,
@@ -4490,8 +4497,8 @@
    "track": "quant",
    "company": "Optiver",
    "title": "Institutional Trader",
-   "location": "Amsterdam, North Holland, Netherlands",
-   "url": "https://www.optiver.com/join-us/jobs/8998789002/?gh_jid=8998789002",
+   "location": "London, England, United Kingdom",
+   "url": "https://www.optiver.com/join-us/jobs/8998790002/?gh_jid=8998790002",
    "posted": "2026-12-23",
    "deadline": null,
    "years": 2,
@@ -4561,22 +4568,6 @@
     "Python",
     "C++",
     "SQL"
-   ],
-   "fit": 51,
-   "first_seen": "2026-12-28"
-  },
-  {
-   "track": "consulting",
-   "company": "BCG",
-   "title": "Delivery AI Data Engineer",
-   "location": "Gurgaon, Haryana, India",
-   "url": "https://careers.bcg.com/global/en/job/69551",
-   "posted": "2026-12-07",
-   "deadline": null,
-   "years": null,
-   "region": "India",
-   "skills": [
-    "LLMs / agents"
    ],
    "fit": 51,
    "first_seen": "2026-12-28"
@@ -4904,8 +4895,8 @@
    "track": "quant",
    "company": "Jane Street",
    "title": "Machine Learning Researcher",
-   "location": "Hong Kong, Hong Kong",
-   "url": "https://www.janestreet.com/join-jane-street/apply/8596771002?gh_jid=8596771002",
+   "location": "London, England, United Kingdom",
+   "url": "https://www.janestreet.com/join-jane-street/apply/8594416002?gh_jid=8594416002",
    "posted": "2026-06-22",
    "deadline": null,
    "years": null,
@@ -4921,8 +4912,8 @@
    "track": "quant",
    "company": "Jane Street",
    "title": "Machine Learning Researcher",
-   "location": "London, England, United Kingdom",
-   "url": "https://www.janestreet.com/join-jane-street/apply/8594416002?gh_jid=8594416002",
+   "location": "Hong Kong, Hong Kong",
+   "url": "https://www.janestreet.com/join-jane-street/apply/8596771002?gh_jid=8596771002",
    "posted": "2026-06-22",
    "deadline": null,
    "years": null,
@@ -5609,20 +5600,6 @@
    "location": "Noida Noida",
    "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Noida/Software-Development-Engineer-3_R173673",
    "posted": "2026-11-28",
-   "deadline": null,
-   "years": null,
-   "region": "India",
-   "skills": [],
-   "fit": 46,
-   "first_seen": "2026-12-28"
-  },
-  {
-   "track": "consulting",
-   "company": "BCG",
-   "title": "Delivery AI Scientist",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://careers.bcg.com/global/en/job/67934",
-   "posted": "2026-12-09",
    "deadline": null,
    "years": null,
    "region": "India",
