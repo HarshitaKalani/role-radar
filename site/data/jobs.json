@@ -1,7 +1,12 @@
 {
- "updated": "2026-12-28T09:26:22+00:00",
+ "updated": "2026-12-28T09:28:46+00:00",
  "sources": 89,
- "failed": [],
+ "failed": [
+  "NVIDIA",
+  "PwC",
+  "Accenture",
+  "Hevo Data"
+ ],
  "jobs": [
   {
    "track": "sde",
@@ -3308,6 +3313,25 @@
   {
    "track": "sde",
    "company": "PayPal",
+   "title": "Senior Software Engineer-FullStack",
+   "location": "Bangalore, Karnataka, India",
+   "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Senior-Software-Engineer-FullStack_R0137267",
+   "posted": "2026-12-21",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "Kubernetes",
+    "AWS",
+    "GCP",
+    "LLMs / agents"
+   ],
+   "fit": 62,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "PayPal",
    "title": "Sr Data Engineer",
    "location": "Bangalore, Karnataka, India",
    "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Sr-Data-Engineer_R0139721",
@@ -4678,22 +4702,6 @@
    "first_seen": "2026-12-28"
   },
   {
-   "track": "consulting",
-   "company": "BCG",
-   "title": "Delivery AI Data Engineer",
-   "location": "Gurgaon, Haryana, India",
-   "url": "https://careers.bcg.com/global/en/job/69551",
-   "posted": "2026-12-07",
-   "deadline": null,
-   "years": null,
-   "region": "India",
-   "skills": [
-    "LLMs / agents"
-   ],
-   "fit": 51,
-   "first_seen": "2026-12-28"
-  },
-  {
    "track": "quant",
    "company": "DRW",
    "title": "Quantitative Developer – Equity Options",
@@ -5623,20 +5631,6 @@
    "location": "Kolkata",
    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Kolkata/Technology-Consulting-Practitioner_ATCI-5200360-S1909784-1",
    "posted": "2026-11-28",
-   "deadline": null,
-   "years": null,
-   "region": "India",
-   "skills": [],
-   "fit": 46,
-   "first_seen": "2026-12-28"
-  },
-  {
-   "track": "consulting",
-   "company": "BCG",
-   "title": "Delivery AI Scientist",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://careers.bcg.com/global/en/job/67934",
-   "posted": "2026-12-09",
    "deadline": null,
    "years": null,
    "region": "India",
