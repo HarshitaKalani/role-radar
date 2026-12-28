@@ -1,12 +1,7 @@
 {
- "updated": "2026-12-28T09:28:46+00:00",
- "sources": 89,
- "failed": [
-  "NVIDIA",
-  "PwC",
-  "Accenture",
-  "Hevo Data"
- ],
+ "updated": "2026-12-28T09:44:00+00:00",
+ "sources": 90,
+ "failed": [],
  "jobs": [
   {
    "track": "sde",
@@ -436,6 +431,26 @@
    "first_seen": "2026-12-28"
   },
   {
+   "track": "gigs",
+   "company": "Mercor",
+   "title": "AI training: Software Engineering (repos, CI/CD, cloud)",
+   "location": "Remote",
+   "region": "Remote",
+   "url": "https://work.mercor.com/jobs/list_AAABofcib7nDRu3y2XdFEZNw/software-engineering-brownfield-repos-ci-cd-cloud-infra-must-own-macbook",
+   "deadline": null,
+   "posted": null,
+   "years": null,
+   "skills": [
+    "Python",
+    "Go",
+    "C++"
+   ],
+   "fit": 85,
+   "note": "Listed at US$40–140 an hour, contract work. Must own a MacBook.",
+   "first_seen": "2026-12-28",
+   "curated": true
+  },
+  {
    "track": "quant",
    "company": "Point72 / Cubist",
    "title": "Software Engineer, BPA",
@@ -457,7 +472,7 @@
    "first_seen": "2026-12-28"
   },
   {
-   "track": "sde",
+   "track": "ai",
    "company": "Snowflake",
    "title": "Forward Deployed Engineer, Frontier Engineering",
    "location": "IN-Bangalore-MSO; IN-Mumbai-MSO",
@@ -544,7 +559,7 @@
    "first_seen": "2026-12-28"
   },
   {
-   "track": "sde",
+   "track": "ai",
    "company": "Amazon",
    "title": "Machine Learning Engineer II, Enki",
    "location": "Bengaluru, Karnataka, IND",
@@ -648,7 +663,7 @@
    "first_seen": "2026-12-28"
   },
   {
-   "track": "sde",
+   "track": "ai",
    "company": "Amazon",
    "title": "Software Development Engineer II, Fintelligence Agentic",
    "location": "Hyderabad, Telangana, IND",
@@ -776,7 +791,28 @@
    "curated": true
   },
   {
-   "track": "sde",
+   "track": "ai",
+   "company": "Handshake",
+   "title": "Forward Deployed Engineer II",
+   "location": "India",
+   "url": "https://jobs.ashbyhq.com/handshake/607e1d72-e7e8-4476-938f-b74dbe7ac9ef",
+   "posted": "2026-10-09",
+   "deadline": null,
+   "years": 4,
+   "region": "India",
+   "skills": [
+    "Python",
+    "Go",
+    "Kubernetes",
+    "AWS",
+    "GCP",
+    "Machine learning"
+   ],
+   "fit": 80,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "ai",
    "company": "Amazon",
    "title": "Software Development Engineer, AI Trust & Innovation",
    "location": "Bengaluru, Karnataka, IND",
@@ -1015,7 +1051,7 @@
    "first_seen": "2026-12-28"
   },
   {
-   "track": "sde",
+   "track": "ai",
    "company": "Amazon",
    "title": "Machine Learning Engineer II, Amazon Freight",
    "location": "Gurugram, Haryana, IND",
@@ -1107,7 +1143,7 @@
    "first_seen": "2026-12-28"
   },
   {
-   "track": "sde",
+   "track": "ai",
    "company": "PayPal",
    "title": "Sr Machine Learning Engineer",
    "location": "Bangalore, Karnataka, India",
@@ -1249,6 +1285,25 @@
    ],
    "fit": 75,
    "first_seen": "2026-12-28"
+  },
+  {
+   "track": "gigs",
+   "company": "Mercor",
+   "title": "AI training: ML / RL Research Engineering",
+   "location": "Remote",
+   "region": "Remote",
+   "url": "https://work.mercor.com/jobs/list_AAABofcbjmitKQUACNFDIrEv/recursive-self-improvement-rsi-ml-rl-research-eng-must-own-macbook",
+   "deadline": null,
+   "posted": null,
+   "years": null,
+   "skills": [
+    "Machine learning",
+    "PyTorch"
+   ],
+   "fit": 75,
+   "note": "Listed at US$40–140 an hour, contract work. Must own a MacBook.",
+   "first_seen": "2026-12-28",
+   "curated": true
   },
   {
    "track": "quant",
@@ -1718,6 +1773,25 @@
    "first_seen": "2026-12-28"
   },
   {
+   "track": "gigs",
+   "company": "Mercor",
+   "title": "AI training: Quant Trading & Market Analytics",
+   "location": "Remote",
+   "region": "Remote",
+   "url": "https://work.mercor.com/jobs/list_AAABofcbjQ5LWHBvliVGDo0S/quant-trading-market-analytics-must-own-macbook",
+   "deadline": null,
+   "posted": null,
+   "years": null,
+   "skills": [
+    "Backtesting",
+    "Statistics"
+   ],
+   "fit": 72,
+   "note": "Listed at US$40–140 an hour, contract work. Must own a MacBook.",
+   "first_seen": "2026-12-28",
+   "curated": true
+  },
+  {
    "track": "sde",
    "company": "MongoDB",
    "title": "Software Engineer 3, Enterprise Advanced",
@@ -1960,23 +2034,6 @@
   },
   {
    "track": "quant",
-   "company": "Graviton Research",
-   "title": "Central Execution Trader",
-   "location": "Gandhinagar, Gujarat, India",
-   "url": "https://job-boards.greenhouse.io/gravitonresearchcapital/jobs/8784890002",
-   "posted": "2026-10-07",
-   "deadline": null,
-   "years": 1,
-   "region": "India",
-   "skills": [
-    "Python",
-    "Observability"
-   ],
-   "fit": 68,
-   "first_seen": "2026-12-28"
-  },
-  {
-   "track": "quant",
    "company": "IMC Trading",
    "title": "Equity Alpha Researcher",
    "location": "New York, United States",
@@ -2127,7 +2184,7 @@
    "first_seen": "2026-12-28"
   },
   {
-   "track": "sde",
+   "track": "ai",
    "company": "Amazon",
    "title": "Machine Learning Engineer II, Field AI Inference",
    "location": "Bengaluru, Karnataka, IND",
@@ -2555,7 +2612,7 @@
    "first_seen": "2026-12-28"
   },
   {
-   "track": "sde",
+   "track": "ai",
    "company": "Zscaler",
    "title": "Sr. Software Development Engineer - Java/ Agentic AI/ Big Data",
    "location": "Bangalore, IND",
@@ -2837,6 +2894,24 @@
    "first_seen": "2026-12-28"
   },
   {
+   "track": "gigs",
+   "company": "micro1",
+   "title": "AI training expert roles (all openings)",
+   "location": "Remote",
+   "region": "Remote",
+   "url": "https://jobs.micro1.ai/",
+   "deadline": null,
+   "posted": null,
+   "years": null,
+   "skills": [
+    "LLMs / agents"
+   ],
+   "fit": 65,
+   "note": "Openings page. Applying usually includes an interview with an AI interviewer.",
+   "first_seen": "2026-12-28",
+   "curated": true
+  },
+  {
    "track": "sde",
    "company": "Amazon",
    "title": "Software Development Engineer, Time & Pay Innovation",
@@ -2871,7 +2946,7 @@
    "first_seen": "2026-12-28"
   },
   {
-   "track": "sde",
+   "track": "ai",
    "company": "Databricks",
    "title": "Forward Deployed Engineer (FDE)",
    "location": "Remote - India",
@@ -2888,7 +2963,7 @@
    "first_seen": "2026-12-28"
   },
   {
-   "track": "sde",
+   "track": "ai",
    "company": "Paytm",
    "title": "Forward Deployed Engineer",
    "location": "Bangalore, Karnataka; Noida, Uttar Pradesh",
@@ -2939,7 +3014,7 @@
    "first_seen": "2026-12-28"
   },
   {
-   "track": "sde",
+   "track": "ai",
    "company": "Sarvam AI",
    "title": "Software Development Engineer 3, AI & Application Security",
    "location": "Bengaluru",
@@ -3222,6 +3297,25 @@
    "note": "Builds investor data and reporting infrastructure.",
    "first_seen": "2026-12-28",
    "curated": true
+  },
+  {
+   "track": "ai",
+   "company": "Handshake",
+   "title": "Forward Deployed Engineer I",
+   "location": "India",
+   "url": "https://jobs.ashbyhq.com/handshake/f632f0c3-0b9c-49a7-984b-de92e18e6d0b",
+   "posted": "2026-07-23",
+   "deadline": null,
+   "years": 4,
+   "region": "India",
+   "skills": [
+    "Kubernetes",
+    "AWS",
+    "GCP",
+    "Machine learning"
+   ],
+   "fit": 62,
+   "first_seen": "2026-12-28"
   },
   {
    "track": "quant",
@@ -4124,7 +4218,7 @@
    "first_seen": "2026-12-28"
   },
   {
-   "track": "consulting",
+   "track": "ai",
    "company": "BCG",
    "title": "Delivery AI Software Engineer",
    "location": "Gurgaon, Haryana, India",
@@ -4141,7 +4235,7 @@
    "first_seen": "2026-12-28"
   },
   {
-   "track": "sde",
+   "track": "ai",
    "company": "OpenAI",
    "title": "Applied AI Engineer",
    "location": "Delhi, India; Mumbai, India; Bangalore - Remote",
@@ -4580,7 +4674,7 @@
    "first_seen": "2026-12-28"
   },
   {
-   "track": "sde",
+   "track": "ai",
    "company": "Adobe",
    "title": "Data Engineer 3 - PySpark, Databricks (Data & AI Governance)",
    "location": "Noida",
@@ -4697,6 +4791,22 @@
     "Python",
     "C++",
     "SQL"
+   ],
+   "fit": 51,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "ai",
+   "company": "BCG",
+   "title": "Delivery AI Data Engineer",
+   "location": "Gurgaon, Haryana, India",
+   "url": "https://careers.bcg.com/global/en/job/69551",
+   "posted": "2026-12-07",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [
+    "LLMs / agents"
    ],
    "fit": 51,
    "first_seen": "2026-12-28"
@@ -5631,6 +5741,20 @@
    "location": "Kolkata",
    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Kolkata/Technology-Consulting-Practitioner_ATCI-5200360-S1909784-1",
    "posted": "2026-11-28",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [],
+   "fit": 46,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "ai",
+   "company": "BCG",
+   "title": "Delivery AI Scientist",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://careers.bcg.com/global/en/job/67934",
+   "posted": "2026-12-09",
    "deadline": null,
    "years": null,
    "region": "India",

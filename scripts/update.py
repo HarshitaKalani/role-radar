@@ -26,7 +26,7 @@ GH = {"stripe":"Stripe","databricks":"Databricks","rubrik":"Rubrik","mongodb":"M
 LV = {"cred":"CRED","meesho":"Meesho","zeta":"Zeta","paytm":"Paytm","jumpcloud":"JumpCloud","fampay":"FamPay","mindtickle":"Mindtickle",
  "hevodata":"Hevo Data","nium":"Nium","pocketfm":"Pocket FM","gopuff":"Gopuff"}
 AB = {"openai":"OpenAI","notion":"Notion","sarvam":"Sarvam AI","elevenlabs":"ElevenLabs","snowflake":"Snowflake","clickhouse":"ClickHouse",
- "atlan":"Atlan","harvey":"Harvey","temporal":"Temporal","smallest":"Smallest AI","airwallex":"Airwallex","supabase":"Supabase","langchain":"LangChain"}
+ "atlan":"Atlan","harvey":"Harvey","temporal":"Temporal","smallest":"Smallest AI","airwallex":"Airwallex","supabase":"Supabase","langchain":"LangChain","handshake":"Handshake"}
 WD = [("nvidia","wd5","NVIDIAExternalCareerSite","NVIDIA","sde"),("adobe","wd5","external_experienced","Adobe","sde"),
  ("paypal","wd1","jobs","PayPal","sde"),("salesforce","wd12","External_Career_Site","Salesforce","sde"),
  ("mastercard","wd1","CorporateCareers","Mastercard","sde"),("blackrock","wd1","BlackRock_Professional","BlackRock","sde"),
@@ -36,10 +36,11 @@ VC_GH = {"a16z":"Andreessen Horowitz","bessemerventurepartners":"Bessemer"}
 
 INDIA = re.compile(r"\b(india|bengaluru|bangalore|mumbai|gurugram|gurgaon|hyderabad|pune|new delhi|delhi|chennai|noida|kolkata|gift city|ahmedabad)\b", re.I)
 HUBS = re.compile(r"\b(singapore|london|dubai|amsterdam|hong kong|new york|chicago|san francisco|zurich|paris)\b", re.I)
-SWE = re.compile(r"software (development )?engineer|\bsde\b|\bswe\b|software developer|back-?end|full-?stack|platform engineer|data engineer|machine learning engineer|\bml engineer|\bai engineer|infrastructure engineer|distributed systems|compiler|site reliability|\bsre\b|member of technical staff|forward deployed|applied ai|production engineer|observability", re.I)
+SWE = re.compile(r"software (development )?engineer|machine learning|mlops|(ai|ml|llm|genai) (research )?(engineer|scientist)|\bsde\b|\bswe\b|software developer|back-?end|full-?stack|platform engineer|data engineer|machine learning engineer|\bml engineer|\bai engineer|infrastructure engineer|distributed systems|compiler|site reliability|\bsre\b|member of technical staff|forward deployed|applied ai|production engineer|observability", re.I)
 QT = re.compile(r"quant|trader|trading|researcher|research (engineer|scientist)|alpha|c\+\+|low.?latency|software|developer|python|data (engineer|scientist)|machine learning|reliability", re.I)
 CONS = re.compile(r"consult|associate|delivery ai|\bai\b|data scien|strategy|forward deployed|software engineer|digital|technology", re.I)
 VCT = re.compile(r"invest|venture|associate|analyst|talent|partner|deal|scout|founder|platform|fellow|engineer", re.I)
+AI = re.compile(r"forward deployed|\bfde\b|machine learning|\bml\b|\bmlops\b|\bai\b|applied ai|\bllms?\b|agentic|deep learning|computer vision|\bnlp\b", re.I)
 TOO_SENIOR = re.compile(r"\b(staff|principal|lead|manager|mgr|director|head|vp|vice president|president|architect|chief|expert|distinguished|fellow|sr\.? staff|iii|iv|l5|l6|sde[- ]?(3|4)|partner)\b", re.I)
 JUNIOR = re.compile(r"\b(intern|internship|graduate|campus|new grad|university|apprentice|trainee|student|summer|off-cycle|phd)\b", re.I)
 OFF = re.compile(r"\b(recruit|recruiter|talent acquisition|sales|account executive|payroll|legal|counsel|compliance|accountant|accounting|finance|treasury|office|executive assistant|copy editor|proposal|marketing|facilities|security (manager|officer)|human resources|hr|operations analyst|product control|tax|audit|events?|customer|solutions? (engineer|architect)|support|test engineer|sdet|qa|quality assurance|hardware|asic|fpga|network engineer|helpdesk|procurement|firmware|design verification)\b", re.I)
@@ -174,6 +175,7 @@ def enrich(j):
     if re.search(r"\bsenior|\bsr\b", j["title"], re.I): s -= 12
     if india: s += 6
     if "Streaming / video" in skills: s += 10
+    if AI.search(j["title"]) and (j["track"] == "sde" or (j["track"] == "consulting" and re.search(r"engineer|scientist", j["title"], re.I))): j["track"] = "ai"
     j.update(years=y, region="India" if india else "Abroad", skills=skills[:7], fit=max(5, min(s, 98)))
     return j
 def keep(j):
@@ -214,6 +216,10 @@ def main():
     CACHE.write_text(json.dumps({**{u: v for u, v in SEEN.items() if any(f"//{w[0]}." in u for w in WD if w[3] in failed)}, **USED}, indent=0, sort_keys=True))
     if len(failed) > len(src)/2: raise SystemExit("Most sources failed; keeping the existing data.")
     for j in json.loads((ROOT/"scripts/curated.json").read_text()):
+        if "work.mercor.com/jobs/" in j["url"]:
+            try:
+                if "no longer accepting applications" in req(j["url"], raw=True): continue
+            except Exception: pass
         if not j.get("deadline") or j["deadline"] >= TODAY:
             j["first_seen"] = prev.get(j["url"], {}).get("first_seen", TODAY); j["curated"] = True; jobs[j["url"]] = j
     uniq = {}

@@ -1,10 +1,187 @@
 [
- {"track":"vc","company":"Kauffman Fellows","title":"KF 32: two-year venture capital leadership programme","location":"Global","region":"Abroad","url":"https://www.kauffmanfellows.org/program/application-details","deadline":"2027-01-11","posted":null,"years":null,"skills":[],"fit":35,"note":"US$300 application fee. Generally suits people already working in venture, so check eligibility first."},
- {"track":"vc","company":"Vencapital","title":"VC Fellowship, Spring 2027","location":"Remote, 8 weeks from 8 March","region":"Remote","url":"https://www.vencapital.org/fellowship-application","deadline":"2027-01-04","posted":null,"years":null,"skills":[],"fit":50,"note":"You pay for this one: US$2,000 programme cost."},
- {"track":"vc","company":"Bombellii Ventures","title":"Venture Fellowship 2027–2028","location":"Check on site","region":"Abroad","url":"https://bombellii.ventures/team/fellowship/","deadline":"2027-01-29","posted":null,"years":null,"skills":[],"fit":40,"note":"Built around an academic year. Confirm that working professionals are eligible."},
- {"track":"vc","company":"a16z","title":"Forward Deployed Engineer Fellowship","location":"San Francisco / New York","region":"Abroad","url":"https://build.a16z.com/fellowships/fde","deadline":"2026-12-31","deadline_unofficial":true,"posted":null,"years":null,"skills":["LLMs / agents"],"fit":45,"note":"In-person events in the US. The deadline comes from third-party sites, not the official page."},
- {"track":"vc","company":"Entrepreneurs First","title":"Talent Investor and team roles","location":"Several cities, check on site","region":"Check on site","url":"https://entrepreneursfirst.careers.hibob.com/jobs","deadline":null,"posted":null,"years":null,"skills":[],"fit":80,"note":"Careers page, not one opening. The Talent Investor role is about spotting technical founders."},
- {"track":"vc","company":"Blume Ventures","title":"Analyst, Investor Success (and other openings)","location":"India","region":"India","url":"https://blume.vc/work-with-us","deadline":null,"posted":null,"years":null,"skills":[],"fit":62,"note":"Builds investor data and reporting infrastructure."},
- {"track":"vc","company":"Antler","title":"Open roles, all offices","location":"Several cities, check on site","region":"Check on site","url":"https://antler.applytojob.com/apply","deadline":null,"posted":null,"years":null,"skills":[],"fit":60,"note":"Careers page. Look for India or Singapore investment and scouting roles."},
- {"track":"vc","company":"SucSEED Indovation","title":"Venture Fellow, AI Native Systems & Infrastructure, 2027 cohort","location":"Hyderabad, India","region":"India","url":"https://www.naukri.com/job-listings-venture-fellow-ai-native-systems-infrastructure-2027-cohort-sucseed-indovation-hyderabad-1-to-4-years-071226504156","deadline":null,"posted":null,"years":1,"skills":["LLMs / agents"],"fit":78,"note":"Full-time, 12 months, 1 to 4 years of experience. Confirm with the firm that it is still open."}
+ {
+  "track": "vc",
+  "company": "Kauffman Fellows",
+  "title": "KF 32: two-year venture capital leadership programme",
+  "location": "Global",
+  "region": "Abroad",
+  "url": "https://www.kauffmanfellows.org/program/application-details",
+  "deadline": "2027-01-11",
+  "posted": null,
+  "years": null,
+  "skills": [],
+  "fit": 35,
+  "note": "US$300 application fee. Generally suits people already working in venture, so check eligibility first."
+ },
+ {
+  "track": "vc",
+  "company": "Vencapital",
+  "title": "VC Fellowship, Spring 2027",
+  "location": "Remote, 8 weeks from 8 March",
+  "region": "Remote",
+  "url": "https://www.vencapital.org/fellowship-application",
+  "deadline": "2027-01-04",
+  "posted": null,
+  "years": null,
+  "skills": [],
+  "fit": 50,
+  "note": "You pay for this one: US$2,000 programme cost."
+ },
+ {
+  "track": "vc",
+  "company": "Bombellii Ventures",
+  "title": "Venture Fellowship 2027–2028",
+  "location": "Check on site",
+  "region": "Abroad",
+  "url": "https://bombellii.ventures/team/fellowship/",
+  "deadline": "2027-01-29",
+  "posted": null,
+  "years": null,
+  "skills": [],
+  "fit": 40,
+  "note": "Built around an academic year. Confirm that working professionals are eligible."
+ },
+ {
+  "track": "vc",
+  "company": "a16z",
+  "title": "Forward Deployed Engineer Fellowship",
+  "location": "San Francisco / New York",
+  "region": "Abroad",
+  "url": "https://build.a16z.com/fellowships/fde",
+  "deadline": "2026-12-31",
+  "deadline_unofficial": true,
+  "posted": null,
+  "years": null,
+  "skills": [
+   "LLMs / agents"
+  ],
+  "fit": 45,
+  "note": "In-person events in the US. The deadline comes from third-party sites, not the official page."
+ },
+ {
+  "track": "vc",
+  "company": "Entrepreneurs First",
+  "title": "Talent Investor and team roles",
+  "location": "Several cities, check on site",
+  "region": "Check on site",
+  "url": "https://entrepreneursfirst.careers.hibob.com/jobs",
+  "deadline": null,
+  "posted": null,
+  "years": null,
+  "skills": [],
+  "fit": 80,
+  "note": "Careers page, not one opening. The Talent Investor role is about spotting technical founders."
+ },
+ {
+  "track": "vc",
+  "company": "Blume Ventures",
+  "title": "Analyst, Investor Success (and other openings)",
+  "location": "India",
+  "region": "India",
+  "url": "https://blume.vc/work-with-us",
+  "deadline": null,
+  "posted": null,
+  "years": null,
+  "skills": [],
+  "fit": 62,
+  "note": "Builds investor data and reporting infrastructure."
+ },
+ {
+  "track": "vc",
+  "company": "Antler",
+  "title": "Open roles, all offices",
+  "location": "Several cities, check on site",
+  "region": "Check on site",
+  "url": "https://antler.applytojob.com/apply",
+  "deadline": null,
+  "posted": null,
+  "years": null,
+  "skills": [],
+  "fit": 60,
+  "note": "Careers page. Look for India or Singapore investment and scouting roles."
+ },
+ {
+  "track": "vc",
+  "company": "SucSEED Indovation",
+  "title": "Venture Fellow, AI Native Systems & Infrastructure, 2027 cohort",
+  "location": "Hyderabad, India",
+  "region": "India",
+  "url": "https://www.naukri.com/job-listings-venture-fellow-ai-native-systems-infrastructure-2027-cohort-sucseed-indovation-hyderabad-1-to-4-years-071226504156",
+  "deadline": null,
+  "posted": null,
+  "years": 1,
+  "skills": [
+   "LLMs / agents"
+  ],
+  "fit": 78,
+  "note": "Full-time, 12 months, 1 to 4 years of experience. Confirm with the firm that it is still open."
+ },
+ {
+  "track": "gigs",
+  "company": "Mercor",
+  "title": "AI training: Software Engineering (repos, CI/CD, cloud)",
+  "location": "Remote",
+  "region": "Remote",
+  "url": "https://work.mercor.com/jobs/list_AAABofcib7nDRu3y2XdFEZNw/software-engineering-brownfield-repos-ci-cd-cloud-infra-must-own-macbook",
+  "deadline": null,
+  "posted": null,
+  "years": null,
+  "skills": [
+   "Python",
+   "Go",
+   "C++"
+  ],
+  "fit": 85,
+  "note": "Listed at US$40–140 an hour, contract work. Must own a MacBook."
+ },
+ {
+  "track": "gigs",
+  "company": "Mercor",
+  "title": "AI training: ML / RL Research Engineering",
+  "location": "Remote",
+  "region": "Remote",
+  "url": "https://work.mercor.com/jobs/list_AAABofcbjmitKQUACNFDIrEv/recursive-self-improvement-rsi-ml-rl-research-eng-must-own-macbook",
+  "deadline": null,
+  "posted": null,
+  "years": null,
+  "skills": [
+   "Machine learning",
+   "PyTorch"
+  ],
+  "fit": 75,
+  "note": "Listed at US$40–140 an hour, contract work. Must own a MacBook."
+ },
+ {
+  "track": "gigs",
+  "company": "Mercor",
+  "title": "AI training: Quant Trading & Market Analytics",
+  "location": "Remote",
+  "region": "Remote",
+  "url": "https://work.mercor.com/jobs/list_AAABofcbjQ5LWHBvliVGDo0S/quant-trading-market-analytics-must-own-macbook",
+  "deadline": null,
+  "posted": null,
+  "years": null,
+  "skills": [
+   "Backtesting",
+   "Statistics"
+  ],
+  "fit": 72,
+  "note": "Listed at US$40–140 an hour, contract work. Must own a MacBook."
+ },
+ {
+  "track": "gigs",
+  "company": "micro1",
+  "title": "AI training expert roles (all openings)",
+  "location": "Remote",
+  "region": "Remote",
+  "url": "https://jobs.micro1.ai/",
+  "deadline": null,
+  "posted": null,
+  "years": null,
+  "skills": [
+   "LLMs / agents"
+  ],
+  "fit": 65,
+  "note": "Openings page. Applying usually includes an interview with an AI interviewer."
+ }
 ]

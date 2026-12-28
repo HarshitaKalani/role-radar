@@ -59,7 +59,7 @@ button,select,input{font:inherit;color:inherit}
 <button class="plainbtn" id="exp-btn">Export my statuses</button> · <button class="plainbtn" id="imp-btn">Import</button><input type="file" id="imp" accept=".json" hidden></footer>
 </main>
 <script>
-const $=i=>document.getElementById(i),KEY="role-radar-status",TR={sde:"Software",quant:"Quant",vc:"Venture capital",consulting:"Consulting",mine:"My applications"};
+const $=i=>document.getElementById(i),KEY="role-radar-status",TR={sde:"Software",ai:"AI, ML and FDE",quant:"Quant",vc:"Venture capital",consulting:"Consulting",gigs:"AI training gigs",mine:"My applications"};
 const ST=["Not started","Saved","Applied","Interviewing","Offer","Rejected","Not interested"];
 let D={jobs:[]},tab="sde",shown=30,S={};try{S=JSON.parse(localStorage.getItem(KEY))||{}}catch{}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{alert("This browser is blocking storage, so statuses won't be kept.")}};
@@ -68,7 +68,7 @@ const safe=u=>/^https:\/\//.test(u)?u:"#",iso=d=>new Date(d+"T00:00:00"),fmt=d=>
 const today=()=>{const d=new Date();d.setHours(0,0,0,0);return d},left=d=>Math.round((iso(d)-today())/864e5);
 const dueText=d=>{const n=left(d);return n==0?"Closes today":n==1?"Closes tomorrow":`Closes ${fmt(d)} (${n} days)`};
 const st=j=>S[j.url]?.s||"Not started",live=j=>!j.deadline||left(j.deadline)>=0;
-const resume=j=>({sde:"SDE resume",quant:"Quant resume",vc:"VC resume",consulting:/engineer|data|scien|developer/i.test(j.title)?"SDE resume":"VC resume"})[j.track];
+const resume=j=>({sde:"SDE resume",ai:"SDE resume",gigs:/quant/i.test(j.title)?"Quant resume":"SDE resume",quant:"Quant resume",vc:"VC resume",consulting:/engineer|data|scien|developer/i.test(j.title)?"SDE resume":"VC resume"})[j.track];
 const link=(u,t)=>{const a=el("a","",t);a.href=safe(u);a.target="_blank";a.rel="noopener noreferrer";return a};
 function pool(){const r=$("region").value;if(tab=="mine"){const seen=new Set(D.jobs.map(j=>j.url));return [...D.jobs.filter(j=>S[j.url]),...Object.entries(S).filter(([u])=>!seen.has(u)).map(([u,v])=>({...v.j,url:u,gone:true}))]}
  return D.jobs.filter(j=>j.track==tab&&live(j)&&st(j)!="Not interested"&&(r=="all"||(r=="home"?j.region!="Abroad":j.region=="Abroad")))}
@@ -87,7 +87,7 @@ function draw(){const q=$("q").value.toLowerCase().trim(),x=+$("exp").value,o=$(
  r.sort((a,b)=>o=="new"?(b.posted||"").localeCompare(a.posted||""):o=="due"?(a.deadline||"9").localeCompare(b.deadline||"9")||b.fit-a.fit:b.fit-a.fit);
  $("count").textContent=r.length?`${r.length} role${r.length==1?"":"s"}`:tab=="mine"?"Nothing here yet. Set a status on any role and it will appear here.":"No roles match these filters.";
  $("list").replaceChildren(...r.slice(0,shown).map(row));$("more").hidden=r.length<=shown;
- const T={sde:"software engineer ii",quant:"quantitative researcher",vc:"venture capital analyst",consulting:"strategy consultant",mine:"software engineer ii"}[tab],e=encodeURIComponent(T),d=T.replaceAll(" ","-");
+ const T={sde:"software engineer ii",ai:"forward deployed engineer",gigs:"ai trainer",quant:"quantitative researcher",vc:"venture capital analyst",consulting:"strategy consultant",mine:"software engineer ii"}[tab],e=encodeURIComponent(T),d=T.replaceAll(" ","-");
  $("links").replaceChildren(link(`https://www.linkedin.com/jobs/search/?keywords=${e}&location=India&f_TPR=r604800&sortBy=DD`,"LinkedIn, past week"),link(`https://www.naukri.com/${d}-jobs`,"Naukri"),link(`https://www.iimjobs.com/search/${d}`,"iimjobs"),link("https://wellfound.com/jobs","Wellfound"),link("https://www.instahyre.com/search-jobs/","Instahyre"),link("https://www.workatastartup.com/","Y Combinator startups"))}
 function dues(){const r=D.jobs.filter(j=>j.deadline&&left(j.deadline)>=0&&left(j.deadline)<=45).sort((a,b)=>a.deadline.localeCompare(b.deadline)).slice(0,8);$("dueSec").hidden=!r.length;
  $("dues").replaceChildren(...r.map(j=>{const a=link(j.url,"");a.append(el("strong","",dueText(j.deadline)),el("div","",j.company),el("div","mute",j.title+(j.deadline_unofficial?" (date unconfirmed)":"")));return a}))}
