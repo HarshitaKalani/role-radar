@@ -1,9 +1,14 @@
 #!/usr/bin/env python3
 """Fetch openings from public company job feeds and write site/data/jobs.json. Standard library only."""
-import concurrent.futures as cf, datetime as dt, html, json, pathlib, re, urllib.parse, urllib.request
+import concurrent.futures as cf, datetime as dt, html, json, os, pathlib, random, re, threading, time, urllib.error, urllib.parse, urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "site/data/jobs.json"
+CACHE = ROOT / "scripts/workday_cache.json"   # facts already read from Workday postings, so each is opened once
+SEEN = json.loads(CACHE.read_text()) if CACHE.exists() else {}
+USED = {}
+PREV = {j["url"]: j for j in json.loads(OUT.read_text())["jobs"]} if OUT.exists() else {}
+START, WD_BUDGET, LATER = time.time(), int(os.environ.get("WD_BUDGET", 40)), []   # seconds; after that, leave unread Workday postings for the next run
 TODAY = dt.datetime.now(dt.timezone.utc).date().isoformat()
 MAX_YEARS = 4          # hide roles whose stated minimum experience is above this
 STALE_DAYS = 240       # hide postings first published longer ago than this
@@ -44,11 +49,23 @@ SKILLS = {"Python":r"\bpython\b","Go":r"\bgolang\b|\bgo\b(?=[,/ ]+(java|python|r
  "Distributed systems":r"distributed systems?","Observability":r"\bobservability\b|\bmonitoring\b|anomaly detection","Streaming / video":r"\bvideo\b|\bplayback\b","Backtesting":r"\bbacktest|\balphas?\b","Open source":r"open[- ]source"}
 SKILLS = {k: re.compile(v, re.I) for k, v in SKILLS.items()}
 
+WD_GATE, OPEN = threading.BoundedSemaphore(3), threading.BoundedSemaphore(16)
+
 def req(url, body=None, raw=False):
     h = {"User-Agent":"Mozilla/5.0 (compatible; role-radar/1.0)","Accept":"text/html" if raw else "application/json"}
     if body is not None: h["Content-Type"] = "application/json"; body = json.dumps(body).encode()
-    with urllib.request.urlopen(urllib.request.Request(url, data=body, headers=h), timeout=12) as r:
-        t = r.read().decode("utf-8", "replace")
+    slow = "myworkdayjobs.com" in url   # one platform shared by many companies, so keep requests to it few and spaced
+    for attempt in range(4):
+        try:
+            with (WD_GATE if slow else OPEN):
+                if slow: time.sleep(0.15)
+                with urllib.request.urlopen(urllib.request.Request(url, data=body, headers=h), timeout=12) as r:
+                    t = r.read().decode("utf-8", "replace")
+            break
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 502, 503) or attempt == 3: raise
+            wait = e.headers.get("Retry-After") or ""
+            time.sleep(min(int(wait), 20) if wait.isdigit() else 3 * 2**attempt + random.random())
     return t if raw else json.loads(t)
 
 def text(s): return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html.unescape(html.unescape(s or "")))).strip()
@@ -79,6 +96,10 @@ def lever(slug, name, track):
 def ashby(slug, name, track):
     return [job(track, name, j["title"], "; ".join([j.get("location") or ""]+[x["location"] for x in j.get("secondaryLocations",[])]), j["jobUrl"], day(j.get("publishedAt")), None, j.get("descriptionPlain") or "")
             for j in req(f"https://api.ashbyhq.com/posting-api/job-board/{slug}")["jobs"]]
+def unread(r):
+    """Postings not opened this run: reuse what is already listed, otherwise wait for the next run."""
+    LATER.append(r["url"]); o = PREV.get(r["url"])
+    if o: r.update(location=o["location"], posted=o["posted"], deadline=o["deadline"], facts=[o["years"], o["skills"]]); return r
 def workday(tenant, host, site, name, track):
     base = f"https://{tenant}.{host}.myworkdayjobs.com"; api = f"{base}/wday/cxs/{tenant}/{site}"
     found = {}
@@ -93,11 +114,16 @@ def workday(tenant, host, site, name, track):
         loc = (j.get("locationsText") or "")+" "+p.split("/")[2].replace("-"," ")
         r = job(track, name, j["title"], loc if INDIA.search(loc) else "", f"{base}/en-US/{site}{p}", wd_day(j.get("postedOn")))
         if not title_ok(r) or not INDIA.search(loc): return None
+        if r["url"] in SEEN:
+            USED[r["url"]] = SEEN[r["url"]]; r.update(SEEN[r["url"]]); return r
+        if time.time() - START > WD_BUDGET: return unread(r)
         try:
             i = req(api+p)["jobPostingInfo"]
             r.update(body=text(i.get("jobDescription")), deadline=day(i.get("endDate")), location=i.get("location") or loc, posted=day(i.get("startDate")) or r["posted"])
             if not INDIA.search(r["location"]): r["location"] += ", India"
-        except Exception: pass
+            r["facts"] = [years(r["body"]), skills_in(r)]
+            USED[r["url"]] = {k: r[k] for k in ("location", "posted", "deadline", "facts")}
+        except Exception: return unread(r)
         return r
     with cf.ThreadPoolExecutor(5) as pool:
         return [r for r in pool.map(detail, found.items()) if r]
@@ -137,9 +163,11 @@ def years(body):
     v = [int(m[1]) for m in re.finditer(r"(?<![\d.])(\d{1,2})\s*(?:\+|(?:-|–|to)\s*\d{1,2}\+?)?\s*(?:years?|yrs?|year\(s\))(?!\s+(?:old|ago|in a row))", body, re.I)]
     v = [x for x in v[:3] if x <= 15]
     return max(v) if v else None
+def skills_in(j): return [k for k, r in SKILLS.items() if r.search(j["title"]+" "+j["body"])]
+def facts(j): return j.get("facts") or [years(j["body"]), skills_in(j)]
 def enrich(j):
-    b = j.pop("body"); y = years(b); india = bool(INDIA.search(j["location"]))
-    skills = [k for k, r in SKILLS.items() if r.search(j["title"]+" "+b)]
+    y, skills = facts(j); india = bool(INDIA.search(j["location"]))
+    j.pop("body"); j.pop("facts", None)
     s = 40 + min(len(skills), 7)*5
     if y is not None: s += 12 if y <= 2 else 8 if y == 3 else -4
     if re.search(r"\b(ii|2)\b", j["title"], re.I): s += 8
@@ -151,7 +179,7 @@ def enrich(j):
 def keep(j):
     if not title_ok(j): return False
     if not (INDIA.search(j["location"]) or (j["track"] in ("quant","vc") and HUBS.search(j["location"]))): return False
-    y = years(j["body"])
+    y = facts(j)[0]
     if y is not None and y > MAX_YEARS: return False
     if re.search(r"\b(senior|sr)\b", j["title"], re.I) and y is None: return False
     if j["deadline"] and j["deadline"] < TODAY: return False
@@ -176,13 +204,14 @@ def main():
         try: return s[0], [enrich(j) for j in s[1]() if keep(j)], None
         except Exception as e: return s[0], [], f"{type(e).__name__}: {e}"[:120]
     src = sorted(sources(), key=lambda s: s[0] not in {w[3] for w in WD} | {"BCG", "Amazon"})   # slowest first
-    with cf.ThreadPoolExecutor(12) as pool:
+    with cf.ThreadPoolExecutor(24) as pool:
         for name, found, err in pool.map(run, src):
             if err:   # keep the last good copy rather than dropping a company's roles
                 failed.append(name); print("FAILED", name, err)
                 found = [j for j in old["jobs"] if j["company"] == name and not (j.get("deadline") and j["deadline"] < TODAY)]
             for j in found:
                 j["first_seen"] = prev.get(j["url"], {}).get("first_seen", TODAY); jobs[j["url"]] = j
+    CACHE.write_text(json.dumps({**{u: v for u, v in SEEN.items() if any(f"//{w[0]}." in u for w in WD if w[3] in failed)}, **USED}, indent=0, sort_keys=True))
     if len(failed) > len(src)/2: raise SystemExit("Most sources failed; keeping the existing data.")
     for j in json.loads((ROOT/"scripts/curated.json").read_text()):
         if not j.get("deadline") or j["deadline"] >= TODAY:
@@ -193,5 +222,5 @@ def main():
     rows = sorted(uniq.values(), key=lambda j: (-j["fit"], j["company"], j["title"]))
     OUT.write_text(json.dumps({"updated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "sources": len(src), "failed": failed, "jobs": rows}, indent=1, ensure_ascii=False))
     from collections import Counter
-    print(len(rows), Counter((j["track"], j["region"]) for j in rows), "failed:", failed)
+    print(len(rows), Counter((j["track"], j["region"]) for j in rows), "failed:", failed, "left for next run:", len(LATER), "seconds:", round(time.time()-START))
 if __name__ == "__main__": main()

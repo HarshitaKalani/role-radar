@@ -1,0 +1,317 @@
+{
+"https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Mumbai-MDC2B/GCC-Advisory-Analyst_R00336838": {
+"deadline": null,
+"facts": [
+5,
+[
+"LLMs / agents"
+]
+],
+"location": "Mumbai, MDC2B",
+"posted": "2026-11-23"
+},
+"https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Mumbai/IMU---S-C---Supply-Chain---Consultant_R00281781": {
+"deadline": null,
+"facts": [
+8,
+[]
+],
+"location": "Mumbai",
+"posted": "2026-01-08"
+},
+"https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Mumbai/IMU-FS-Banking-Consultant_R00372865": {
+"deadline": null,
+"facts": [
+6,
+[
+"SQL",
+"Observability"
+]
+],
+"location": "Mumbai",
+"posted": "2026-11-23"
+},
+"https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Mumbai/IMU-Strategy-Consultant_R00368945": {
+"deadline": null,
+"facts": [
+6,
+[]
+],
+"location": "Mumbai",
+"posted": "2026-11-04"
+},
+"https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/New-Delhi/SC-E-Consultant_R00334417-1": {
+"deadline": null,
+"facts": [
+8,
+[]
+],
+"location": "New Delhi",
+"posted": "2026-06-05"
+},
+"https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Bangalore/Forward-Deployed-Engineer_R174269": {
+"deadline": null,
+"facts": [
+8,
+[
+"Python",
+"LLMs / agents",
+"Observability"
+]
+],
+"location": "Bangalore",
+"posted": "2026-12-21"
+},
+"https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Noida/Data-Engineer-3----PySpark--Databricks--Data---AI-Governance-_R173685": {
+"deadline": null,
+"facts": [
+4,
+[
+"Databricks",
+"SQL"
+]
+],
+"location": "Noida",
+"posted": "2026-11-24"
+},
+"https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Noida/Software-Development-Engineer-3_R173673": {
+"deadline": null,
+"facts": [
+5,
+[
+"Python",
+"Kubernetes",
+"AWS",
+"Distributed systems"
+]
+],
+"location": "Noida",
+"posted": "2026-11-27"
+},
+"https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Noida/Software-Development-Engineer-3_R173715": {
+"deadline": null,
+"facts": [
+4,
+[
+"Python",
+"Kafka",
+"Kubernetes",
+"AWS",
+"GCP",
+"SQL",
+"Observability"
+]
+],
+"location": "Noida",
+"posted": "2026-11-26"
+},
+"https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Pune-India/Senior-Platform-Engineer_R-292176": {
+"deadline": "2026-12-31",
+"facts": [
+null,
+[
+"Kubernetes",
+"Observability"
+]
+],
+"location": "Pune, India",
+"posted": "2026-11-30"
+},
+"https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Pune-India/Senior-Software-Engineer---Java-Full-Stack-React-Angular_R-294357": {
+"deadline": null,
+"facts": [
+6,
+[
+"Kafka",
+"LLMs / agents"
+]
+],
+"location": "Pune, India",
+"posted": "2026-12-08"
+},
+"https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Pune-India/Senior-Software-Engineer--Mainframe-Developer-_R-262303": {
+"deadline": null,
+"facts": [
+null,
+[]
+],
+"location": "Pune, India",
+"posted": "2026-08-20"
+},
+"https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Vadodara-India/Senior-Software-Engineer-2_R-292981-1": {
+"deadline": null,
+"facts": [
+null,
+[
+"Kafka",
+"AWS",
+"SQL"
+]
+],
+"location": "Vadodara, India",
+"posted": "2026-12-15"
+},
+"https://ms.wd5.myworkdayjobs.com/en-US/External/job/Mumbai-India/Senior-Software-Engineer--GenAI----Parametric_PT-JR038720-1": {
+"deadline": "2027-01-31",
+"facts": [
+7,
+[
+"Python",
+"AWS",
+"LLMs / agents",
+"Machine learning",
+"PyTorch",
+"Observability",
+"Backtesting",
+"Open source"
+]
+],
+"location": "Mumbai, India",
+"posted": "2026-11-25"
+},
+"https://ms.wd5.myworkdayjobs.com/en-US/External/job/Mumbai-India/Site-Reliability-Engineer-Director-Data---Analytics_PT-JR046705": {
+"deadline": null,
+"facts": [
+8,
+[
+"Python",
+"Kafka",
+"LLMs / agents",
+"Machine learning",
+"SQL",
+"Observability"
+]
+],
+"location": "Mumbai, India",
+"posted": "2026-11-26"
+},
+"https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineer_JR2030549": {
+"deadline": null,
+"facts": [
+3,
+[
+"C++"
+]
+],
+"location": "India, Bengaluru",
+"posted": "2026-11-25"
+},
+"https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Pune/Senior-System-Software-Engineer_JR2026342": {
+"deadline": null,
+"facts": [
+5,
+[
+"Python",
+"Observability",
+"Streaming / video"
+]
+],
+"location": "India, Pune",
+"posted": "2026-09-23"
+},
+"https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Pune/Senior-Systems-Software-Engineer_JR2021126": {
+"deadline": null,
+"facts": [
+10,
+[
+"C++",
+"Statistics",
+"Streaming / video"
+]
+],
+"location": "India, Pune",
+"posted": "2026-11-30"
+},
+"https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer--iOS_R0139494-1": {
+"deadline": null,
+"facts": [
+1,
+[
+"Observability"
+]
+],
+"location": "Bangalore, Karnataka, India",
+"posted": "2026-12-15"
+},
+"https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer--iOS_R0139495": {
+"deadline": "2026-12-31",
+"facts": [
+1,
+[
+"Observability"
+]
+],
+"location": "Bangalore, Karnataka, India",
+"posted": "2026-12-17"
+},
+"https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer_R0139641-1": {
+"deadline": null,
+"facts": [
+1,
+[
+"Python",
+"GCP",
+"SQL",
+"Distributed systems"
+]
+],
+"location": "Bangalore, Karnataka, India",
+"posted": "2026-12-23"
+},
+"https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0138645-1": {
+"deadline": null,
+"facts": [
+3,
+[
+"Kafka",
+"Kubernetes",
+"GCP",
+"LLMs / agents",
+"Distributed systems",
+"Observability"
+]
+],
+"location": "Bangalore, Karnataka, India",
+"posted": "2026-12-18"
+},
+"https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chennai-Tamil-Nadu-India/Software-Engineer_R0139731": {
+"deadline": "2026-12-29",
+"facts": [
+1,
+[
+"Kubernetes",
+"AWS",
+"SQL",
+"Distributed systems"
+]
+],
+"location": "Chennai, Tamil Nadu, India",
+"posted": "2026-12-22"
+},
+"https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Mumbai-Shivaji-Park/IN-Associate--Chemicals-Fuels---Resources-Advisory-Mumbai_640890WD": {
+"deadline": null,
+"facts": [
+2,
+[]
+],
+"location": "Mumbai Shivaji Park",
+"posted": "2025-08-11"
+},
+"https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/MTS-SMTS-LMTS--Software-Engineer_JR345413": {
+"deadline": "2026-12-29",
+"facts": [
+5,
+[
+"Python",
+"Go",
+"AWS",
+"GCP",
+"LLMs / agents",
+"Distributed systems",
+"Observability"
+]
+],
+"location": "India - Hyderabad",
+"posted": "2026-12-28"
+}
+}

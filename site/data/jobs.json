@@ -1,16 +1,7 @@
 {
- "updated": "2026-12-28T09:20:11+00:00",
+ "updated": "2026-12-28T09:26:22+00:00",
  "sources": 89,
- "failed": [
-  "NVIDIA",
-  "Adobe",
-  "PayPal",
-  "Mastercard",
-  "BlackRock",
-  "Morgan Stanley",
-  "PwC",
-  "Accenture"
- ],
+ "failed": [],
  "jobs": [
   {
    "track": "sde",
@@ -879,6 +870,44 @@
    "first_seen": "2026-12-28"
   },
   {
+   "track": "sde",
+   "company": "PayPal",
+   "title": "Software Engineer",
+   "location": "Bangalore, Karnataka, India",
+   "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer_R0139641-1",
+   "posted": "2026-12-23",
+   "deadline": null,
+   "years": 1,
+   "region": "India",
+   "skills": [
+    "Python",
+    "GCP",
+    "SQL",
+    "Distributed systems"
+   ],
+   "fit": 78,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "PayPal",
+   "title": "Software Engineer",
+   "location": "Chennai, Tamil Nadu, India",
+   "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chennai-Tamil-Nadu-India/Software-Engineer_R0139731",
+   "posted": "2026-12-22",
+   "deadline": "2026-12-29",
+   "years": 1,
+   "region": "India",
+   "skills": [
+    "Kubernetes",
+    "AWS",
+    "SQL",
+    "Distributed systems"
+   ],
+   "fit": 78,
+   "first_seen": "2026-12-28"
+  },
+  {
    "track": "quant",
    "company": "Point72 / Cubist",
    "title": "Machine Learning Engineer, GenAI Technology",
@@ -936,6 +965,28 @@
     "Observability"
    ],
    "fit": 78,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Adobe",
+   "title": "Software Development Engineer 3",
+   "location": "Noida",
+   "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Noida/Software-Development-Engineer-3_R173715",
+   "posted": "2026-11-26",
+   "deadline": null,
+   "years": 4,
+   "region": "India",
+   "skills": [
+    "Python",
+    "Kafka",
+    "Kubernetes",
+    "AWS",
+    "GCP",
+    "SQL",
+    "Observability"
+   ],
+   "fit": 77,
    "first_seen": "2026-12-28"
   },
   {
@@ -1678,6 +1729,27 @@
     "AWS",
     "GCP",
     "Distributed systems"
+   ],
+   "fit": 72,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "PayPal",
+   "title": "Sr Software Engineer",
+   "location": "Bangalore, Karnataka, India",
+   "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Sr-Software-Engineer_R0138645-1",
+   "posted": "2026-12-18",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "Kafka",
+    "Kubernetes",
+    "GCP",
+    "LLMs / agents",
+    "Distributed systems",
+    "Observability"
    ],
    "fit": 72,
    "first_seen": "2026-12-28"
@@ -2931,6 +3003,22 @@
    "first_seen": "2026-12-28"
   },
   {
+   "track": "sde",
+   "company": "PayPal",
+   "title": "Software Engineer, iOS",
+   "location": "Bangalore, Karnataka, India",
+   "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer--iOS_R0139495",
+   "posted": "2026-12-17",
+   "deadline": "2026-12-31",
+   "years": 1,
+   "region": "India",
+   "skills": [
+    "Observability"
+   ],
+   "fit": 63,
+   "first_seen": "2026-12-28"
+  },
+  {
    "track": "quant",
    "company": "Point72 / Cubist",
    "title": "Software Engineer - Data",
@@ -3778,6 +3866,22 @@
    "first_seen": "2026-12-28"
   },
   {
+   "track": "sde",
+   "company": "NVIDIA",
+   "title": "System Software Engineer",
+   "location": "India, Bengaluru",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineer_JR2030549",
+   "posted": "2026-11-25",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "C++"
+   ],
+   "fit": 59,
+   "first_seen": "2026-12-28"
+  },
+  {
    "track": "quant",
    "company": "DRW",
    "title": "Site Reliability Engineer - Algorithmic Trading",
@@ -4452,6 +4556,23 @@
    "first_seen": "2026-12-28"
   },
   {
+   "track": "sde",
+   "company": "Adobe",
+   "title": "Data Engineer 3 - PySpark, Databricks (Data & AI Governance)",
+   "location": "Noida",
+   "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Noida/Data-Engineer-3----PySpark--Databricks--Data---AI-Governance-_R173685",
+   "posted": "2026-11-24",
+   "deadline": null,
+   "years": 4,
+   "region": "India",
+   "skills": [
+    "Databricks",
+    "SQL"
+   ],
+   "fit": 52,
+   "first_seen": "2026-12-28"
+  },
+  {
    "track": "quant",
    "company": "Akuna Capital",
    "title": "Floor Trader- SOFR",
@@ -4483,8 +4604,8 @@
    "track": "quant",
    "company": "Optiver",
    "title": "Institutional Trader",
-   "location": "Amsterdam, North Holland, Netherlands",
-   "url": "https://www.optiver.com/join-us/jobs/8998789002/?gh_jid=8998789002",
+   "location": "London, England, United Kingdom",
+   "url": "https://www.optiver.com/join-us/jobs/8998790002/?gh_jid=8998790002",
    "posted": "2026-12-23",
    "deadline": null,
    "years": 2,
@@ -4497,8 +4618,8 @@
    "track": "quant",
    "company": "Optiver",
    "title": "Institutional Trader",
-   "location": "London, England, United Kingdom",
-   "url": "https://www.optiver.com/join-us/jobs/8998790002/?gh_jid=8998790002",
+   "location": "Amsterdam, North Holland, Netherlands",
+   "url": "https://www.optiver.com/join-us/jobs/8998789002/?gh_jid=8998789002",
    "posted": "2026-12-23",
    "deadline": null,
    "years": 2,
@@ -4539,22 +4660,6 @@
    "first_seen": "2026-12-28"
   },
   {
-   "track": "sde",
-   "company": "Adobe",
-   "title": "Data Engineer 3 - PySpark, Databricks (Data & AI Governance)",
-   "location": "Noida Noida",
-   "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Noida/Data-Engineer-3----PySpark--Databricks--Data---AI-Governance-_R173685",
-   "posted": "2026-11-28",
-   "deadline": null,
-   "years": null,
-   "region": "India",
-   "skills": [
-    "Databricks"
-   ],
-   "fit": 51,
-   "first_seen": "2026-12-28"
-  },
-  {
    "track": "quant",
    "company": "Aquatic",
    "title": "Software Engineer, Core Data",
@@ -4568,6 +4673,22 @@
     "Python",
     "C++",
     "SQL"
+   ],
+   "fit": 51,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "consulting",
+   "company": "BCG",
+   "title": "Delivery AI Data Engineer",
+   "location": "Gurgaon, Haryana, India",
+   "url": "https://careers.bcg.com/global/en/job/69551",
+   "posted": "2026-12-07",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [
+    "LLMs / agents"
    ],
    "fit": 51,
    "first_seen": "2026-12-28"
@@ -4895,8 +5016,8 @@
    "track": "quant",
    "company": "Jane Street",
    "title": "Machine Learning Researcher",
-   "location": "London, England, United Kingdom",
-   "url": "https://www.janestreet.com/join-jane-street/apply/8594416002?gh_jid=8594416002",
+   "location": "Hong Kong, Hong Kong",
+   "url": "https://www.janestreet.com/join-jane-street/apply/8596771002?gh_jid=8596771002",
    "posted": "2026-06-22",
    "deadline": null,
    "years": null,
@@ -4912,8 +5033,8 @@
    "track": "quant",
    "company": "Jane Street",
    "title": "Machine Learning Researcher",
-   "location": "Hong Kong, Hong Kong",
-   "url": "https://www.janestreet.com/join-jane-street/apply/8596771002?gh_jid=8596771002",
+   "location": "London, England, United Kingdom",
+   "url": "https://www.janestreet.com/join-jane-street/apply/8594416002?gh_jid=8594416002",
    "posted": "2026-06-22",
    "deadline": null,
    "years": null,
@@ -5302,20 +5423,6 @@
   {
    "track": "consulting",
    "company": "Accenture",
-   "title": "GCC Advisory Consultant",
-   "location": "Mumbai MDC2B",
-   "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Mumbai-MDC2B/GCC-Advisory-Analyst_R00336838",
-   "posted": "2026-11-28",
-   "deadline": null,
-   "years": null,
-   "region": "India",
-   "skills": [],
-   "fit": 46,
-   "first_seen": "2026-12-28"
-  },
-  {
-   "track": "consulting",
-   "company": "Accenture",
    "title": "GN - I&E- Transaction Advisory- Consultant",
    "location": "Mumbai MDC2B",
    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Mumbai-MDC2B/GN---I-E--Transaction--Advisory--Consultant_R00322909-1",
@@ -5428,62 +5535,6 @@
   {
    "track": "consulting",
    "company": "Accenture",
-   "title": "IMU - S&C - Supply Chain - Consultant",
-   "location": "Mumbai",
-   "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Mumbai/IMU---S-C---Supply-Chain---Consultant_R00281781",
-   "posted": "2026-11-28",
-   "deadline": null,
-   "years": null,
-   "region": "India",
-   "skills": [],
-   "fit": 46,
-   "first_seen": "2026-12-28"
-  },
-  {
-   "track": "consulting",
-   "company": "Accenture",
-   "title": "IMU FS Banking Consultant",
-   "location": "Mumbai",
-   "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Mumbai/IMU-FS-Banking-Consultant_R00372865",
-   "posted": "2026-11-28",
-   "deadline": null,
-   "years": null,
-   "region": "India",
-   "skills": [],
-   "fit": 46,
-   "first_seen": "2026-12-28"
-  },
-  {
-   "track": "consulting",
-   "company": "Accenture",
-   "title": "IMU Strategy Consultant",
-   "location": "Mumbai",
-   "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Mumbai/IMU-Strategy-Consultant_R00368945",
-   "posted": "2026-11-28",
-   "deadline": null,
-   "years": null,
-   "region": "India",
-   "skills": [],
-   "fit": 46,
-   "first_seen": "2026-12-28"
-  },
-  {
-   "track": "consulting",
-   "company": "Accenture",
-   "title": "SC&E Consultant",
-   "location": "New Delhi",
-   "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/New-Delhi/SC-E-Consultant_R00334417-1",
-   "posted": "2026-11-28",
-   "deadline": null,
-   "years": null,
-   "region": "India",
-   "skills": [],
-   "fit": 46,
-   "first_seen": "2026-12-28"
-  },
-  {
-   "track": "consulting",
-   "company": "Accenture",
    "title": "Technology Consulting Practitioner",
    "location": "Bengaluru",
    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Technology-Consulting-Practitioner_ATCI-5984026-S2079919-1",
@@ -5580,26 +5631,12 @@
    "first_seen": "2026-12-28"
   },
   {
-   "track": "sde",
-   "company": "Adobe",
-   "title": "Forward Deployed Engineer",
-   "location": "Bangalore Bangalore",
-   "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Bangalore/Forward-Deployed-Engineer_R174269",
-   "posted": "2026-12-21",
-   "deadline": null,
-   "years": null,
-   "region": "India",
-   "skills": [],
-   "fit": 46,
-   "first_seen": "2026-12-28"
-  },
-  {
-   "track": "sde",
-   "company": "Adobe",
-   "title": "Software Development Engineer 3",
-   "location": "Noida Noida",
-   "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Noida/Software-Development-Engineer-3_R173673",
-   "posted": "2026-11-28",
+   "track": "consulting",
+   "company": "BCG",
+   "title": "Delivery AI Scientist",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://careers.bcg.com/global/en/job/67934",
+   "posted": "2026-12-09",
    "deadline": null,
    "years": null,
    "region": "India",
@@ -5614,34 +5651,6 @@
    "location": "Bengaluru, Chennai, Gurugram, Kolkata, India",
    "url": "https://www.mckinsey.com/careers/search-jobs/jobs/juniorassociate-20159",
    "posted": null,
-   "deadline": null,
-   "years": null,
-   "region": "India",
-   "skills": [],
-   "fit": 46,
-   "first_seen": "2026-12-28"
-  },
-  {
-   "track": "sde",
-   "company": "Morgan Stanley",
-   "title": "Site Reliability Engineer_Director_Data & Analytics",
-   "location": "Mumbai, India Mumbai India",
-   "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/Mumbai-India/Site-Reliability-Engineer-Director-Data---Analytics_PT-JR046705",
-   "posted": "2026-11-28",
-   "deadline": null,
-   "years": null,
-   "region": "India",
-   "skills": [],
-   "fit": 46,
-   "first_seen": "2026-12-28"
-  },
-  {
-   "track": "sde",
-   "company": "NVIDIA",
-   "title": "System Software Engineer",
-   "location": "2 Locations India Bengaluru",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineer_JR2030549",
-   "posted": "2026-11-28",
    "deadline": null,
    "years": null,
    "region": "India",
@@ -5694,51 +5703,9 @@
   {
    "track": "sde",
    "company": "PayPal",
-   "title": "Software Engineer",
-   "location": "2 Locations Bangalore Karnataka India",
-   "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer_R0139641-1",
-   "posted": "2026-12-23",
-   "deadline": null,
-   "years": null,
-   "region": "India",
-   "skills": [],
-   "fit": 46,
-   "first_seen": "2026-12-28"
-  },
-  {
-   "track": "sde",
-   "company": "PayPal",
-   "title": "Software Engineer",
-   "location": "Chennai, Tamil Nadu, India Chennai Tamil Nadu India",
-   "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chennai-Tamil-Nadu-India/Software-Engineer_R0139731",
-   "posted": "2026-12-22",
-   "deadline": null,
-   "years": null,
-   "region": "India",
-   "skills": [],
-   "fit": 46,
-   "first_seen": "2026-12-28"
-  },
-  {
-   "track": "sde",
-   "company": "PayPal",
    "title": "Software Engineer, Fullstack",
    "location": "Chennai, Tamil Nadu, India Chennai Tamil Nadu India",
    "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chennai-Tamil-Nadu-India/Software-Engineer--Fullstack_R0139730-1",
-   "posted": "2026-12-17",
-   "deadline": null,
-   "years": null,
-   "region": "India",
-   "skills": [],
-   "fit": 46,
-   "first_seen": "2026-12-28"
-  },
-  {
-   "track": "sde",
-   "company": "PayPal",
-   "title": "Software Engineer, iOS",
-   "location": "2 Locations Bangalore Karnataka India",
-   "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer--iOS_R0139495",
    "posted": "2026-12-17",
    "deadline": null,
    "years": null,
