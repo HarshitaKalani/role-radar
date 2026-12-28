@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<title>Role Radar</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><circle cx='8' cy='8' r='7' fill='%230b6b57'/><circle cx='8' cy='8' r='3' fill='white'/></svg>">
+<style>
+:root{--bg:#f5f7f6;--card:#fff;--ink:#14211d;--mute:#586860;--line:#d9e0dc;--acc:#0b6b57;--accbg:#e0f0eb;--warn:#9a3d0a;--warnbg:#fdeee3;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1513;--card:#17201d;--ink:#e7eeeb;--mute:#9dada6;--line:#2b3833;--acc:#63cdb2;--accbg:#183a32;--warn:#ffb487;--warnbg:#402515;color-scheme:dark}}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+main,header{max-width:1040px;margin:auto;padding:0 20px}
+header{padding-top:32px;display:flex;flex-wrap:wrap;gap:4px 20px;align-items:baseline;justify-content:space-between}
+h1{font-size:28px;letter-spacing:-.02em;margin:0}h2{font-size:17px;margin:28px 0 10px}
+.mute{color:var(--mute);font-size:13px}a{color:var(--acc)}
+.tabs{display:flex;gap:4px;overflow-x:auto;border-bottom:1px solid var(--line);margin-top:20px}
+button,select,input{font:inherit;color:inherit}
+.tabs button{background:none;border:0;border-bottom:3px solid transparent;padding:10px 12px;cursor:pointer;white-space:nowrap;color:var(--mute)}
+.tabs button[aria-pressed=true]{color:var(--ink);border-color:var(--acc);font-weight:600}
+.tabs span{font-variant-numeric:tabular-nums;font-weight:400;font-size:13px;color:var(--mute)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.filters>*{min-height:40px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:0 10px}
+.filters input{flex:1 1 220px;min-width:0}
+.job{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-bottom:8px;display:grid;grid-template-columns:52px 1fr auto;gap:2px 14px}
+.fit{grid-row:span 2;text-align:center;font-weight:700;font-size:20px;font-variant-numeric:tabular-nums;color:var(--acc);line-height:1.2}
+.fit small{display:block;font-weight:400;font-size:12px;color:var(--mute)}
+.job h3{font-size:16px;margin:0;line-height:1.35;overflow-wrap:anywhere}
+.meta{color:var(--mute);font-size:14px}.meta b{color:var(--ink);font-weight:600}
+.tags{display:flex;flex-wrap:wrap;gap:4px 6px;margin-top:6px;font-size:12.5px}
+.tags span{background:var(--accbg);border-radius:5px;padding:1px 7px}.tags .due{background:var(--warnbg);color:var(--warn);font-weight:600}.tags .plain{background:none;padding:1px 0;color:var(--mute)}
+.act{grid-row:1/span 2;grid-column:3;display:flex;flex-direction:column;gap:6px;width:128px}
+.act a,.act select{min-height:36px;border-radius:7px;display:grid;place-items:center;text-decoration:none;font-size:14px}
+.act a{background:var(--acc);color:var(--card);font-weight:600}.act select{background:var(--card);border:1px solid var(--line);padding:0 6px;width:100%}
+.dues{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:8px}
+.dues a{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;color:inherit;text-decoration:none}.dues strong{color:var(--warn);display:block}
+.links{display:flex;flex-wrap:wrap;gap:8px}.links a{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 12px;text-decoration:none}
+.more{width:100%;min-height:44px;background:none;border:1px solid var(--line);border-radius:8px;cursor:pointer}
+.plainbtn{background:none;border:0;padding:4px 0;color:var(--acc);text-decoration:underline;cursor:pointer;font-size:13px}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}footer{padding:24px 0 48px}
+@media(max-width:640px){.job{grid-template-columns:44px 1fr}.act{grid-column:1/-1;grid-row:auto;flex-direction:row;width:auto;margin-top:8px}.act>*{flex:1}.filters select{flex:1 1 45%;min-width:0}}
+</style>
+</head>
+<body>
+<header><h1>Role Radar</h1><div class="mute" id="fresh">Loading openings…</div></header>
+<main>
+<section id="dueSec" hidden><h2>Closing soon</h2><div class="dues" id="dues"></div></section>
+<div class="tabs" id="tabs"></div>
+<div class="filters">
+<input id="q" type="search" placeholder="Search company, title or skill" aria-label="Search">
+<select id="region" aria-label="Location"><option value="home">India and remote</option><option value="Abroad">Abroad</option><option value="all">All locations</option></select>
+<select id="exp" aria-label="Experience"><option value="9">Any experience</option><option value="2">Up to 2 years</option><option value="3">Up to 3 years</option></select>
+<select id="sort" aria-label="Sort"><option value="fit">Best match first</option><option value="new">Newest first</option><option value="due">Deadline first</option></select>
+</div>
+<div class="mute" id="count" role="status" style="margin-bottom:8px"></div>
+<div id="list"></div><button class="more" id="more" hidden>Show more</button>
+<h2>Search the other sites</h2><p class="mute">LinkedIn and these sites don't offer a public feed. Each link opens a search for the selected tab.</p><div class="links" id="links"></div>
+<footer class="mute"><p>Match is a rough score from the skills, experience, level and location in each posting. Most companies hire until the role is filled and give no deadline. Your status choices are saved only in this browser.</p>
+<button class="plainbtn" id="exp-btn">Export my statuses</button> · <button class="plainbtn" id="imp-btn">Import</button><input type="file" id="imp" accept=".json" hidden></footer>
+</main>
+<script>
+const $=i=>document.getElementById(i),KEY="role-radar-status",TR={sde:"Software",quant:"Quant",vc:"Venture capital",consulting:"Consulting",mine:"My applications"};
+const ST=["Not started","Saved","Applied","Interviewing","Offer","Rejected","Not interested"];
+let D={jobs:[]},tab="sde",shown=30,S={};try{S=JSON.parse(localStorage.getItem(KEY))||{}}catch{}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{alert("This browser is blocking storage, so statuses won't be kept.")}};
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const safe=u=>/^https:\/\//.test(u)?u:"#",iso=d=>new Date(d+"T00:00:00"),fmt=d=>iso(d).toLocaleDateString("en-GB",{day:"numeric",month:"short"});
+const today=()=>{const d=new Date();d.setHours(0,0,0,0);return d},left=d=>Math.round((iso(d)-today())/864e5);
+const dueText=d=>{const n=left(d);return n==0?"Closes today":n==1?"Closes tomorrow":`Closes ${fmt(d)} (${n} days)`};
+const st=j=>S[j.url]?.s||"Not started",live=j=>!j.deadline||left(j.deadline)>=0;
+const resume=j=>({sde:"SDE resume",quant:"Quant resume",vc:"VC resume",consulting:/engineer|data|scien|developer/i.test(j.title)?"SDE resume":"VC resume"})[j.track];
+const link=(u,t)=>{const a=el("a","",t);a.href=safe(u);a.target="_blank";a.rel="noopener noreferrer";return a};
+function pool(){const r=$("region").value;if(tab=="mine"){const seen=new Set(D.jobs.map(j=>j.url));return [...D.jobs.filter(j=>S[j.url]),...Object.entries(S).filter(([u])=>!seen.has(u)).map(([u,v])=>({...v.j,url:u,gone:true}))]}
+ return D.jobs.filter(j=>j.track==tab&&live(j)&&st(j)!="Not interested"&&(r=="all"||(r=="home"?j.region!="Abroad":j.region=="Abroad")))}
+function row(j){const c=el("article","job"),f=el("div","fit",j.fit??"–");f.append(el("small","","match"));const m=el("div"),h=el("h3","",j.title),p=el("div","meta");
+ p.append(el("b","",j.company),` · ${j.location||"Location on site"}`);m.append(h,p);const g=el("div","tags");
+ if(j.gone)g.append(el("span","due","No longer listed"));if(j.deadline)g.append(el("span","due",dueText(j.deadline)+(j.deadline_unofficial?", unconfirmed":"")));
+ (j.skills||[]).forEach(s=>g.append(el("span","",s)));
+ g.append(el("span","plain",[j.years!=null?`${j.years}+ years`:"Experience not stated",j.posted?`posted ${fmt(j.posted)}`:"",j.track?`use ${resume(j)}`:""].filter(Boolean).join(" · ")));
+ m.append(g);if(j.note)m.append(el("div","meta",j.note));
+ const a=el("div","act"),s=el("select");s.setAttribute("aria-label",`Status for ${j.title} at ${j.company}`);ST.forEach(x=>s.add(new Option(x)));s.value=st(j);
+ s.onchange=()=>{if(s.value=="Not started")delete S[j.url];else{const{track,title,company,location,fit,skills,years,posted}=j;S[j.url]={s:s.value,on:new Date().toISOString().slice(0,10),j:{track,title,company,location,fit,skills,years,posted}}}save();draw()};
+ a.append(link(j.url,"View and apply"),s);c.append(f,m,a);return c}
+function draw(){const q=$("q").value.toLowerCase().trim(),x=+$("exp").value,o=$("sort").value;
+ $("tabs").replaceChildren(...Object.entries(TR).map(([k,v])=>{const t=tab;tab=k;const n=pool().length;tab=t;const b=el("button","",v+" ");b.append(el("span","",n));b.setAttribute("aria-pressed",k==tab);b.onclick=()=>{tab=k;shown=30;draw()};return b}));
+ let r=pool().filter(j=>(x==9||(j.years!=null&&j.years<=x))&&(!q||[j.company,j.title,j.location,...(j.skills||[])].join(" ").toLowerCase().includes(q)));
+ r.sort((a,b)=>o=="new"?(b.posted||"").localeCompare(a.posted||""):o=="due"?(a.deadline||"9").localeCompare(b.deadline||"9")||b.fit-a.fit:b.fit-a.fit);
+ $("count").textContent=r.length?`${r.length} role${r.length==1?"":"s"}`:tab=="mine"?"Nothing here yet. Set a status on any role and it will appear here.":"No roles match these filters.";
+ $("list").replaceChildren(...r.slice(0,shown).map(row));$("more").hidden=r.length<=shown;
+ const T={sde:"software engineer ii",quant:"quantitative researcher",vc:"venture capital analyst",consulting:"strategy consultant",mine:"software engineer ii"}[tab],e=encodeURIComponent(T),d=T.replaceAll(" ","-");
+ $("links").replaceChildren(link(`https://www.linkedin.com/jobs/search/?keywords=${e}&location=India&f_TPR=r604800&sortBy=DD`,"LinkedIn, past week"),link(`https://www.naukri.com/${d}-jobs`,"Naukri"),link(`https://www.iimjobs.com/search/${d}`,"iimjobs"),link("https://wellfound.com/jobs","Wellfound"),link("https://www.instahyre.com/search-jobs/","Instahyre"),link("https://www.workatastartup.com/","Y Combinator startups"))}
+function dues(){const r=D.jobs.filter(j=>j.deadline&&left(j.deadline)>=0&&left(j.deadline)<=45).sort((a,b)=>a.deadline.localeCompare(b.deadline)).slice(0,8);$("dueSec").hidden=!r.length;
+ $("dues").replaceChildren(...r.map(j=>{const a=link(j.url,"");a.append(el("strong","",dueText(j.deadline)),el("div","",j.company),el("div","mute",j.title+(j.deadline_unofficial?" (date unconfirmed)":"")));return a}))}
+["q","region","exp","sort"].forEach(i=>$(i).addEventListener("input",()=>{shown=30;draw()}));$("more").onclick=()=>{shown+=30;draw()};
+$("exp-btn").onclick=()=>{const a=el("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(S,null,1)],{type:"application/json"}));a.download="role-radar-statuses.json";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1e3)};
+$("imp-btn").onclick=()=>$("imp").click();$("imp").onchange=async e=>{try{const o=JSON.parse(await e.target.files[0].text());if(!o||typeof o!="object"||Array.isArray(o)||Object.values(o).some(v=>!v||!ST.includes(v.s)))throw 0;S={...S,...o};save();draw()}catch{alert("That file isn't a Role Radar export.")}e.target.value=""};
+fetch("data/jobs.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{D=d;$("fresh").textContent=`Updated ${new Date(d.updated).toLocaleString("en-GB",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"})} · ${d.sources} company feeds`+(d.failed.length?` · using older data for ${d.failed.join(", ")}`:"");dues();draw()}).catch(()=>{$("fresh").textContent="Couldn't load the openings. Refresh to try again."});
+</script>
+</body></html>

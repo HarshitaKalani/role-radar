@@ -1,0 +1,6471 @@
+{
+ "updated": "2026-12-28T09:18:38+00:00",
+ "sources": 89,
+ "failed": [
+  "Gopuff"
+ ],
+ "jobs": [
+  {
+   "track": "sde",
+   "company": "Zeta",
+   "title": "Site Reliability Engineer- II",
+   "location": "Mumbai",
+   "url": "https://jobs.lever.co/zeta/4348c6d2-1d2e-487e-ba16-ea48881de935",
+   "posted": "2026-12-09",
+   "deadline": null,
+   "years": 2,
+   "region": "India",
+   "skills": [
+    "Python",
+    "Go",
+    "Kubernetes",
+    "AWS",
+    "GCP",
+    "Distributed systems",
+    "Observability"
+   ],
+   "fit": 98,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Zeta",
+   "title": "Site Reliability Engineer- II",
+   "location": "Bangalore",
+   "url": "https://jobs.lever.co/zeta/f827a249-2537-4f7f-aade-25b829fc13f2",
+   "posted": "2026-11-18",
+   "deadline": null,
+   "years": 2,
+   "region": "India",
+   "skills": [
+    "Python",
+    "Go",
+    "Kubernetes",
+    "AWS",
+    "GCP",
+    "Distributed systems",
+    "Observability"
+   ],
+   "fit": 98,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Rubrik",
+   "title": "Software Engineer - Enterprise Apps",
+   "location": "Bangalore",
+   "url": "https://www.rubrik.com/company/careers/departments/job.8405589?gh_jid=8405589",
+   "posted": "2026-12-03",
+   "deadline": null,
+   "years": 2,
+   "region": "India",
+   "skills": [
+    "Python",
+    "Go",
+    "C++",
+    "Kubernetes",
+    "AWS",
+    "GCP",
+    "LLMs / agents"
+   ],
+   "fit": 93,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Sarvam AI",
+   "title": "Software Development Engineer 3, Data Infrastructure",
+   "location": "Bengaluru",
+   "url": "https://jobs.ashbyhq.com/sarvam/98a3eeee-68b8-4555-bdc6-3dd683980343",
+   "posted": "2026-11-11",
+   "deadline": null,
+   "years": 2,
+   "region": "India",
+   "skills": [
+    "Python",
+    "Go",
+    "Kafka",
+    "Kubernetes",
+    "AWS",
+    "LLMs / agents",
+    "SQL"
+   ],
+   "fit": 93,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Zscaler",
+   "title": "Production Engineer (SRE/Dev - Python)",
+   "location": "Bangalore, IND",
+   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5271559007",
+   "posted": "2026-11-25",
+   "deadline": null,
+   "years": 2,
+   "region": "India",
+   "skills": [
+    "Python",
+    "Go",
+    "C++",
+    "AWS",
+    "GCP",
+    "Machine learning",
+    "Observability"
+   ],
+   "fit": 93,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Nium",
+   "title": "Data Engineer II",
+   "location": "Mumbai",
+   "url": "https://jobs.lever.co/nium/4d1f00af-5e5b-4dee-a178-fbd41f42cc01",
+   "posted": "2026-11-26",
+   "deadline": null,
+   "years": 2,
+   "region": "India",
+   "skills": [
+    "Python",
+    "Kafka",
+    "AWS",
+    "SQL",
+    "Observability"
+   ],
+   "fit": 91,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Tower Research",
+   "title": "Software Engineer II",
+   "location": "Gurgaon",
+   "url": "https://www.tower-research.com/open-positions/?gh_jid=8232832",
+   "posted": "2026-11-01",
+   "deadline": null,
+   "years": 2,
+   "region": "India",
+   "skills": [
+    "Python",
+    "LLMs / agents",
+    "Machine learning",
+    "PyTorch",
+    "SQL"
+   ],
+   "fit": 91,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Zeta",
+   "title": "Site Reliability Engineer II",
+   "location": "Hyderabad",
+   "url": "https://jobs.lever.co/zeta/4dfd3df1-9520-4e20-9b9b-3a1fa80ad323",
+   "posted": "2026-10-28",
+   "deadline": null,
+   "years": 2,
+   "region": "India",
+   "skills": [
+    "Python",
+    "Kubernetes",
+    "AWS",
+    "GCP",
+    "Observability"
+   ],
+   "fit": 91,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "IMC Trading",
+   "title": "Java Software Engineer (Strategy)",
+   "location": "Mumbai, India",
+   "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4986187101",
+   "posted": "2026-09-25",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "Python",
+    "C++",
+    "Kotlin",
+    "Kafka",
+    "Kubernetes",
+    "Machine learning",
+    "Observability"
+   ],
+   "fit": 89,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "IMC Trading",
+   "title": "Software Engineer (Java) - Global Research Platform",
+   "location": "Mumbai, India",
+   "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4976994101",
+   "posted": "2026-09-16",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "Python",
+    "C++",
+    "Kafka",
+    "Kubernetes",
+    "Machine learning",
+    "SQL",
+    "Distributed systems"
+   ],
+   "fit": 89,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Graviton Research",
+   "title": "Application Reliability Engineer",
+   "location": "Gurugram, Haryana, India",
+   "url": "https://job-boards.greenhouse.io/gravitonresearchcapital/jobs/8781321002",
+   "posted": "2026-09-04",
+   "deadline": null,
+   "years": 2,
+   "region": "India",
+   "skills": [
+    "Python",
+    "Kafka",
+    "Machine learning",
+    "Statistics",
+    "SQL",
+    "Observability"
+   ],
+   "fit": 88,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "MongoDB",
+   "title": "Software Engineer 3 - Enterprise Architecture",
+   "location": "Gurugram",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8221290",
+   "posted": "2026-09-28",
+   "deadline": null,
+   "years": 2,
+   "region": "India",
+   "skills": [
+    "Python",
+    "Go",
+    "Kubernetes",
+    "AWS",
+    "GCP",
+    "LLMs / agents"
+   ],
+   "fit": 88,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Amazon",
+   "title": "SDE II, Global Trade Foundations, Global Trade",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10631614/sde-ii-global-trade-foundations-global-trade",
+   "posted": "2026-12-17",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "LLMs / agents",
+    "Distributed systems",
+    "Streaming / video"
+   ],
+   "fit": 87,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Amazon Business",
+   "location": "Hyderabad, Telangana, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10624848/software-development-engineer-ii-amazon-business",
+   "posted": "2026-12-15",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "AWS",
+    "LLMs / agents",
+    "Streaming / video"
+   ],
+   "fit": 87,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Builder Foundations GRID",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10594154/software-development-engineer-ii-builder-foundations-grid",
+   "posted": "2026-11-03",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "AWS",
+    "Distributed systems",
+    "Streaming / video"
+   ],
+   "fit": 87,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Edge Intelli",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10607819/software-development-engineer-ii-edge-intelli",
+   "posted": "2026-11-18",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "Machine learning",
+    "Observability",
+    "Streaming / video"
+   ],
+   "fit": 87,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Amazon",
+   "title": "Software Development Engineer II, FBA Capacity and Inventory Health Management",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10558791/software-development-engineer-ii-fba-capacity-and-inventory-health-management",
+   "posted": "2026-09-24",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "LLMs / agents",
+    "Machine learning",
+    "Streaming / video"
+   ],
+   "fit": 87,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Sarvam AI",
+   "title": "Software Development Engineer 2",
+   "location": "Delhi",
+   "url": "https://jobs.ashbyhq.com/sarvam/86ae80f8-b7eb-43a4-afde-fef58e77e23e",
+   "posted": "2026-12-08",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "Python",
+    "Go",
+    "Kubernetes",
+    "LLMs / agents",
+    "Distributed systems"
+   ],
+   "fit": 87,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Sarvam AI",
+   "title": "Software Development Engineer 2, API Platform",
+   "location": "Bengaluru",
+   "url": "https://jobs.ashbyhq.com/sarvam/fd9ca9f7-c546-4264-acc6-ee4e58c0e693",
+   "posted": "2026-10-29",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "Python",
+    "Go",
+    "Kubernetes",
+    "LLMs / agents",
+    "Observability"
+   ],
+   "fit": 87,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Tower Research",
+   "title": "Reliability Engineer",
+   "location": "Hong Kong",
+   "url": "https://www.tower-research.com/open-positions/?gh_jid=8475962",
+   "posted": "2026-12-11",
+   "deadline": null,
+   "years": 2,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Kubernetes",
+    "AWS",
+    "GCP",
+    "Machine learning",
+    "SQL",
+    "Observability"
+   ],
+   "fit": 87,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Tower Research",
+   "title": "Reliability Engineer II",
+   "location": "Gurgaon",
+   "url": "https://www.tower-research.com/open-positions/?gh_jid=8312239",
+   "posted": "2026-10-22",
+   "deadline": null,
+   "years": 2,
+   "region": "India",
+   "skills": [
+    "Python",
+    "Machine learning",
+    "SQL",
+    "Observability"
+   ],
+   "fit": 86,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Point72 / Cubist",
+   "title": "Software Engineer, BPA",
+   "location": "Bengaluru, India",
+   "url": "https://boards.greenhouse.io/point72/jobs/8985348002?gh_jid=8985348002",
+   "posted": "2026-12-24",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "Python",
+    "Databricks",
+    "Machine learning",
+    "SQL",
+    "Observability",
+    "Open source"
+   ],
+   "fit": 84,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Snowflake",
+   "title": "Forward Deployed Engineer, Frontier Engineering",
+   "location": "IN-Bangalore-MSO; IN-Mumbai-MSO",
+   "url": "https://jobs.ashbyhq.com/snowflake/a276eb40-644b-4384-9d9a-bae1c263baa6",
+   "posted": "2026-12-03",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "Python",
+    "AWS",
+    "GCP",
+    "LLMs / agents",
+    "SQL",
+    "Observability"
+   ],
+   "fit": 84,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "vc",
+   "company": "Andreessen Horowitz",
+   "title": "Software Engineer, Platform (Partner 16, Partner 18)",
+   "location": "San Francisco, California, United States",
+   "url": "https://a16z.com/about/jobs/?gh_jid=8087931003",
+   "posted": "2026-10-29",
+   "deadline": null,
+   "years": 3,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Kubernetes",
+    "AWS",
+    "GCP",
+    "Databricks",
+    "SQL",
+    "Observability"
+   ],
+   "fit": 83,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Point72 / Cubist",
+   "title": "Machine Learning Infrastructure Engineer, Technology",
+   "location": "New York, NY",
+   "url": "https://boards.greenhouse.io/point72/jobs/8945315002?gh_jid=8945315002",
+   "posted": "2026-11-17",
+   "deadline": null,
+   "years": 3,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Go",
+    "C++",
+    "Kubernetes",
+    "AWS",
+    "GCP",
+    "LLMs / agents"
+   ],
+   "fit": 83,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Tower Research",
+   "title": "Machine Learning Performance Engineer, Training",
+   "location": "New York, NY",
+   "url": "https://www.tower-research.com/open-positions/?gh_jid=8230413",
+   "posted": "2026-09-24",
+   "deadline": null,
+   "years": 3,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "C++",
+    "Kubernetes",
+    "Machine learning",
+    "PyTorch",
+    "Compilers",
+    "Observability"
+   ],
+   "fit": 83,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Amazon",
+   "title": "Machine Learning Engineer II, Enki",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10630587/machine-learning-engineer-ii-enki",
+   "posted": "2026-12-16",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "Python",
+    "C++",
+    "Machine learning",
+    "Observability"
+   ],
+   "fit": 82,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Amazon",
+   "title": "Software Development Engineer II, AB ESI",
+   "location": "Hyderabad, Telangana, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10617521/software-development-engineer-ii-ab-esi",
+   "posted": "2026-12-01",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "LLMs / agents",
+    "Streaming / video"
+   ],
+   "fit": 82,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Alexa 3P Experiences, Alexa 3P Experiences",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10603415/software-development-engineer-ii-alexa-3p-experiences-alexa-3p-experiences",
+   "posted": "2026-11-19",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "LLMs / agents",
+    "Streaming / video"
+   ],
+   "fit": 82,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Alexa Excellence",
+   "location": "Chennai, Tamil Nadu, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10632644/software-development-engineer-ii-alexa-excellence",
+   "posted": "2026-12-17",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "LLMs / agents",
+    "Streaming / video"
+   ],
+   "fit": 82,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Featured Merchant Algorithm",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10636714/software-development-engineer-ii-featured-merchant-algorithm",
+   "posted": "2026-12-24",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "Machine learning",
+    "Streaming / video"
+   ],
+   "fit": 82,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Amazon",
+   "title": "Software Development Engineer II, FinTech",
+   "location": "Hyderabad, Telangana, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10617178/software-development-engineer-ii-fintech",
+   "posted": "2026-12-01",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "AWS",
+    "Streaming / video"
+   ],
+   "fit": 82,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Fintelligence Agentic",
+   "location": "Hyderabad, Telangana, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10632646/software-development-engineer-ii-fintelligence-agentic",
+   "posted": "2026-12-17",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "AWS",
+    "LLMs / agents",
+    "Distributed systems",
+    "Observability"
+   ],
+   "fit": 82,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Prime Video Resilience, Prime Video App Experience",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10635269/software-development-engineer-ii-prime-video-resilience-prime-video-app-experience",
+   "posted": "2026-12-22",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "Distributed systems",
+    "Streaming / video"
+   ],
+   "fit": 82,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Amazon",
+   "title": "Software Development Engineer II- (Android/ios), Last Mile Platform Services, SDE",
+   "location": "Gurugram, Haryana, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10612630/software-development-engineer-ii-android-ios-last-mile-platform-services-sde",
+   "posted": "2026-11-24",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "Kotlin",
+    "Streaming / video"
+   ],
+   "fit": 82,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "DRW",
+   "title": "Software Engineer - Research Technology",
+   "location": "Singapore",
+   "url": "https://job-boards.greenhouse.io/drweng/jobs/8176064",
+   "posted": "2026-09-07",
+   "deadline": null,
+   "years": 2,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "C++",
+    "Kubernetes",
+    "Machine learning",
+    "Backtesting",
+    "Open source"
+   ],
+   "fit": 82,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "FamPay",
+   "title": "SDE 2 Infra",
+   "location": "Bengaluru",
+   "url": "https://jobs.lever.co/fampay/9b8d4eaa-cd29-4aec-8dcc-a33fd78d5657",
+   "posted": "2026-10-01",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "Python",
+    "Kubernetes",
+    "Observability",
+    "Open source"
+   ],
+   "fit": 82,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Prime Video Sports",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10607560/software-development-engineer-ii-prime-video-sports",
+   "posted": "2026-11-27",
+   "deadline": null,
+   "years": 4,
+   "region": "India",
+   "skills": [
+    "AWS",
+    "LLMs / agents",
+    "Observability",
+    "Streaming / video"
+   ],
+   "fit": 80,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "vc",
+   "company": "Entrepreneurs First",
+   "title": "Talent Investor and team roles",
+   "location": "Several cities, check on site",
+   "region": "Check on site",
+   "url": "https://entrepreneursfirst.careers.hibob.com/jobs",
+   "deadline": null,
+   "posted": null,
+   "years": null,
+   "skills": [],
+   "fit": 80,
+   "note": "Careers page, not one opening. The Talent Investor role is about spotting technical founders.",
+   "first_seen": "2026-12-28",
+   "curated": true
+  },
+  {
+   "track": "sde",
+   "company": "Amazon",
+   "title": "Software Development Engineer, AI Trust & Innovation",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10578602/software-development-engineer-ai-trust-innovation",
+   "posted": "2026-10-14",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "LLMs / agents",
+    "Distributed systems",
+    "Streaming / video"
+   ],
+   "fit": 79,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "IMC Trading",
+   "title": "Software Engineer (Java) - Research Data Platform",
+   "location": "Mumbai, India",
+   "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4988565101",
+   "posted": "2026-10-14",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "Python",
+    "Kubernetes",
+    "Machine learning",
+    "Distributed systems",
+    "Observability"
+   ],
+   "fit": 79,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "AQR",
+   "title": "Engineering - Quant Research Development - PI Analytics- Analyst",
+   "location": "Bengaluru",
+   "url": "https://careers.aqr.com/jobs?gh_jid=8432928&gh_jid=8432928",
+   "posted": "2026-12-01",
+   "deadline": null,
+   "years": 1,
+   "region": "India",
+   "skills": [
+    "Python",
+    "SQL",
+    "Distributed systems",
+    "Observability"
+   ],
+   "fit": 78,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Akuna Capital",
+   "title": "Quantitative Researcher - Strategy Research, Options Trading",
+   "location": "Chicago, IL",
+   "url": "https://www.akunacapital.com/careers/job/8473866/?gh_jid=8473866",
+   "posted": "2026-12-21",
+   "deadline": null,
+   "years": 3,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "C++",
+    "Machine learning",
+    "Statistics",
+    "SQL",
+    "Backtesting"
+   ],
+   "fit": 78,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "IMC Trading",
+   "title": "Machine Learning Engineer",
+   "location": "Hong Kong, Hong Kong; Sydney, Australia",
+   "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4908869101",
+   "posted": "2026-06-26",
+   "deadline": null,
+   "years": 3,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Machine learning",
+    "PyTorch",
+    "Compilers",
+    "Distributed systems",
+    "Open source"
+   ],
+   "fit": 78,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Point72 / Cubist",
+   "title": "Machine Learning Engineer, GenAI Technology",
+   "location": "New York, NY",
+   "url": "https://boards.greenhouse.io/point72/jobs/8651402002?gh_jid=8651402002",
+   "posted": "2026-07-27",
+   "deadline": null,
+   "years": 3,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "C++",
+    "LLMs / agents",
+    "Machine learning",
+    "PyTorch",
+    "Open source"
+   ],
+   "fit": 78,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "vc",
+   "company": "SucSEED Indovation",
+   "title": "Venture Fellow, AI Native Systems & Infrastructure, 2027 cohort",
+   "location": "Hyderabad, India",
+   "region": "India",
+   "url": "https://www.naukri.com/job-listings-venture-fellow-ai-native-systems-infrastructure-2027-cohort-sucseed-indovation-hyderabad-1-to-4-years-071226504156",
+   "deadline": null,
+   "posted": null,
+   "years": 1,
+   "skills": [
+    "LLMs / agents"
+   ],
+   "fit": 78,
+   "note": "Full-time, 12 months, 1 to 4 years of experience. Confirm with the firm that it is still open.",
+   "first_seen": "2026-12-28",
+   "curated": true
+  },
+  {
+   "track": "quant",
+   "company": "Tower Research",
+   "title": "Software Engineer",
+   "location": "New York",
+   "url": "https://www.tower-research.com/open-positions/?gh_jid=8078008",
+   "posted": "2026-07-21",
+   "deadline": null,
+   "years": 3,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Kubernetes",
+    "LLMs / agents",
+    "Machine learning",
+    "SQL",
+    "Observability"
+   ],
+   "fit": 78,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Akuna Capital",
+   "title": "Software Engineer - Python, Agentic Systems",
+   "location": "Chicago, IL",
+   "url": "https://www.akunacapital.com/careers/job/8403931/?gh_jid=8403931",
+   "posted": "2026-12-16",
+   "deadline": null,
+   "years": 2,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Kubernetes",
+    "AWS",
+    "LLMs / agents",
+    "Observability"
+   ],
+   "fit": 77,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Amazon",
+   "title": "Machine Learning Engineer II, Amazon Freight",
+   "location": "Gurugram, Haryana, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10633235/machine-learning-engineer-ii-amazon-freight",
+   "posted": "2026-12-18",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "Machine learning",
+    "Statistics",
+    "Distributed systems"
+   ],
+   "fit": 77,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Amazon",
+   "location": "Hyderabad, Telangana, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10502808/software-development-engineer-ii-amazon",
+   "posted": "2026-08-14",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "AWS",
+    "Machine learning",
+    "Statistics"
+   ],
+   "fit": 77,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Last Mile",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10598377/software-development-engineer-ii-last-mile",
+   "posted": "2026-11-06",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "Streaming / video"
+   ],
+   "fit": 77,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "IMC Trading",
+   "title": "Trading Site Reliability Engineer",
+   "location": "London, United Kingdom",
+   "url": "https://job-boards.eu.greenhouse.io/imc/jobs/5048625101",
+   "posted": "2026-12-11",
+   "deadline": null,
+   "years": 2,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Kubernetes",
+    "LLMs / agents",
+    "Machine learning",
+    "Open source"
+   ],
+   "fit": 77,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Maven Securities",
+   "title": "Trading Analyst - QPT (Quantitative Positional Trading)",
+   "location": "London",
+   "url": "https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/8263271",
+   "posted": "2026-10-22",
+   "deadline": null,
+   "years": 2,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "C++",
+    "Kubernetes",
+    "SQL",
+    "Backtesting"
+   ],
+   "fit": 77,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "PayPal",
+   "title": "Sr Machine Learning Engineer",
+   "location": "Bangalore, Karnataka, India",
+   "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Sr-Machine-Learning-Engineer_R0139222",
+   "posted": "2026-12-21",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "Python",
+    "AWS",
+    "GCP",
+    "Machine learning",
+    "PyTorch",
+    "SQL",
+    "Observability"
+   ],
+   "fit": 77,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Tower Research",
+   "title": "Machine Learning Performance Engineer (Inference)",
+   "location": "New York",
+   "url": "https://www.tower-research.com/open-positions/?gh_jid=8095924",
+   "posted": "2026-08-10",
+   "deadline": null,
+   "years": 2,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "C++",
+    "Machine learning",
+    "PyTorch",
+    "Compilers"
+   ],
+   "fit": 77,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Tower Research",
+   "title": "Software Engineer, GPU Fleet",
+   "location": "New York",
+   "url": "https://www.tower-research.com/open-positions/?gh_jid=8099779",
+   "posted": "2026-08-10",
+   "deadline": null,
+   "years": 2,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Machine learning",
+    "Statistics",
+    "Observability",
+    "Open source"
+   ],
+   "fit": 77,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Zscaler",
+   "title": "Sr Production Engineer (SRE / Dev-Python)",
+   "location": "Bangalore, IND",
+   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5271549007",
+   "posted": "2026-11-25",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "Python",
+    "Go",
+    "C++",
+    "AWS",
+    "GCP",
+    "Machine learning",
+    "Observability"
+   ],
+   "fit": 77,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Amazon",
+   "title": "Software Development Engineer II , Amazon Pay",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10594189/software-development-engineer-ii-amazon-pay",
+   "posted": "2026-11-02",
+   "deadline": null,
+   "years": 2,
+   "region": "India",
+   "skills": [
+    "C++",
+    "Distributed systems"
+   ],
+   "fit": 76,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Tower Research",
+   "title": "Quantitative Analyst",
+   "location": "Gift City",
+   "url": "https://www.tower-research.com/open-positions/?gh_jid=8441554",
+   "posted": "2026-12-03",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [
+    "Python",
+    "C++",
+    "Machine learning",
+    "Statistics",
+    "SQL",
+    "Observability"
+   ],
+   "fit": 76,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "IMC Trading",
+   "title": "Site Reliability Engineer - Data Platform",
+   "location": "Amsterdam, Netherlands",
+   "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4889019101",
+   "posted": "2026-09-15",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Kafka",
+    "Flink",
+    "Kubernetes",
+    "Machine learning",
+    "SQL",
+    "Observability"
+   ],
+   "fit": 75,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Qube Research",
+   "title": "Software Engineer – Risk",
+   "location": "London",
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8623968002",
+   "posted": "2026-07-08",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Kafka",
+    "Kubernetes",
+    "AWS",
+    "LLMs / agents",
+    "SQL",
+    "Distributed systems"
+   ],
+   "fit": 75,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Qube Research",
+   "title": "Trading Systems Engineer",
+   "location": "London",
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8939127002",
+   "posted": "2026-11-12",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "C++",
+    "Kafka",
+    "Kubernetes",
+    "AWS",
+    "Distributed systems",
+    "Observability"
+   ],
+   "fit": 75,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Qube Research",
+   "title": "Trading Systems Engineer",
+   "location": "New York",
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8937795002",
+   "posted": "2026-11-11",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "C++",
+    "Kafka",
+    "Kubernetes",
+    "AWS",
+    "Distributed systems",
+    "Observability"
+   ],
+   "fit": 75,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Qube Research",
+   "title": "Trading Systems Software Engineer",
+   "location": "Hong Kong & Sydney",
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8783538002",
+   "posted": "2026-09-04",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "C++",
+    "Kafka",
+    "Kubernetes",
+    "AWS",
+    "Distributed systems",
+    "Observability"
+   ],
+   "fit": 75,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Sarvam AI",
+   "title": "Software Development Engineer 2, Model API Platform",
+   "location": "Bengaluru",
+   "url": "https://jobs.ashbyhq.com/sarvam/0371342b-5cb8-487b-9310-4d0eb5b37f47",
+   "posted": "2026-10-13",
+   "deadline": null,
+   "years": 4,
+   "region": "India",
+   "skills": [
+    "Python",
+    "Go",
+    "Kubernetes",
+    "LLMs / agents",
+    "Observability"
+   ],
+   "fit": 75,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Tower Research",
+   "title": "Software Engineer, Trading Systems (C++)",
+   "location": "New York",
+   "url": "https://www.tower-research.com/open-positions/?gh_jid=7985905",
+   "posted": "2026-06-05",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "C++",
+    "Machine learning",
+    "Statistics",
+    "Distributed systems",
+    "Observability",
+    "Backtesting"
+   ],
+   "fit": 75,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "AQR",
+   "title": "Engineering - Quant Research Development - GSS - Analyst",
+   "location": "Bengaluru",
+   "url": "https://careers.aqr.com/jobs?gh_jid=8112238&gh_jid=8112238",
+   "posted": "2026-08-26",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "Python",
+    "AWS",
+    "Backtesting",
+    "Open source"
+   ],
+   "fit": 74,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Amazon",
+   "title": "Software Development Engineer, RBS Tech",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10590906/software-development-engineer-rbs-tech",
+   "posted": "2026-12-11",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "AWS",
+    "LLMs / agents",
+    "Machine learning",
+    "Distributed systems"
+   ],
+   "fit": 74,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "IMC Trading",
+   "title": "Quantitative Researcher",
+   "location": "Mumbai, India",
+   "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4983672101",
+   "posted": "2026-09-23",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "Python",
+    "Machine learning",
+    "Statistics",
+    "Backtesting"
+   ],
+   "fit": 74,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Smallest AI",
+   "title": "Backend Engineer - Payments",
+   "location": "Bengaluru",
+   "url": "https://jobs.ashbyhq.com/smallest/ee55fa7b-c0b6-47fe-89f6-b1db15b4b00c",
+   "posted": "2026-12-17",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "Python",
+    "Kafka",
+    "AWS",
+    "GCP"
+   ],
+   "fit": 74,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "IMC Trading",
+   "title": "Software Engineer - AI Tooling",
+   "location": "Chicago, United States",
+   "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4960533101",
+   "posted": "2026-11-06",
+   "deadline": null,
+   "years": 3,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Kubernetes",
+    "LLMs / agents",
+    "Machine learning",
+    "Observability"
+   ],
+   "fit": 73,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Optiver",
+   "title": "Software Engineer - AI Lab",
+   "location": "New York, New York",
+   "url": "https://www.optiver.com/join-us/jobs/8226163002/?gh_jid=8226163002",
+   "posted": "2026-11-12",
+   "deadline": null,
+   "years": 3,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "C++",
+    "Machine learning",
+    "PyTorch",
+    "Distributed systems"
+   ],
+   "fit": 73,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Tower Research",
+   "title": "Trading Systems Reliability Engineer",
+   "location": "Singapore",
+   "url": "https://www.tower-research.com/open-positions/?gh_jid=8129569",
+   "posted": "2026-09-24",
+   "deadline": null,
+   "years": 3,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Machine learning",
+    "SQL",
+    "Distributed systems",
+    "Observability"
+   ],
+   "fit": 73,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Amazon",
+   "title": "Software Development Engineer II",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10628058/software-development-engineer-ii",
+   "posted": "2026-12-14",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "C++",
+    "Distributed systems"
+   ],
+   "fit": 72,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Amazon Payment Services",
+   "location": "Chennai, Tamil Nadu, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10557329/software-development-engineer-ii-amazon-payment-services",
+   "posted": "2026-09-23",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "Distributed systems",
+    "Observability"
+   ],
+   "fit": 72,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Amazon",
+   "title": "Software Development Engineer II, EU Off-Amazon Selection, EU International Technologies (EU INTech)",
+   "location": "Hyderabad, Telangana, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10605152/software-development-engineer-ii-eu-off-amazon-selection-eu-international-technologies-eu-intech",
+   "posted": "2026-12-04",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "LLMs / agents",
+    "Machine learning"
+   ],
+   "fit": 72,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Infrastructure Supply Chain Automation, Infrastructure Supply Chain Automation",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10567650/software-development-engineer-ii-infrastructure-supply-chain-automation-infrastructure-supply-chain-automation",
+   "posted": "2026-10-02",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "AWS",
+    "Observability"
+   ],
+   "fit": 72,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "DRW",
+   "title": "Quantitative Researcher - Delta One",
+   "location": "Chicago",
+   "url": "https://job-boards.greenhouse.io/drweng/jobs/8258225",
+   "posted": "2026-10-06",
+   "deadline": null,
+   "years": 2,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Statistics",
+    "Observability",
+    "Backtesting"
+   ],
+   "fit": 72,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "DRW",
+   "title": "Quantitative Researcher - Prediction Markets",
+   "location": "New York",
+   "url": "https://job-boards.greenhouse.io/drweng/jobs/8256366",
+   "posted": "2026-10-05",
+   "deadline": null,
+   "years": 2,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Machine learning",
+    "Statistics",
+    "Backtesting"
+   ],
+   "fit": 72,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "DRW",
+   "title": "Quantitative Trading Analyst",
+   "location": "London",
+   "url": "https://job-boards.greenhouse.io/drweng/jobs/7929846",
+   "posted": "2026-05-15",
+   "deadline": null,
+   "years": 1,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "C++",
+    "Statistics",
+    "SQL"
+   ],
+   "fit": 72,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "IMC Trading",
+   "title": "Systematic Index Options Trader",
+   "location": "Chicago, United States",
+   "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4861099101",
+   "posted": "2026-06-01",
+   "deadline": null,
+   "years": 2,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Machine learning",
+    "Statistics",
+    "Backtesting"
+   ],
+   "fit": 72,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "IMC Trading",
+   "title": "Trading Analyst",
+   "location": "New York, United States",
+   "url": "https://job-boards.eu.greenhouse.io/imc/jobs/5042009101",
+   "posted": "2026-11-19",
+   "deadline": null,
+   "years": 2,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Machine learning",
+    "SQL",
+    "Observability"
+   ],
+   "fit": 72,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Mako",
+   "title": "Options Trader - India",
+   "location": "Singapore",
+   "url": "https://www.mako.com/opportunities/job-listing/8859160002?gh_jid=8859160002",
+   "posted": "2026-09-30",
+   "deadline": null,
+   "years": 2,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "C++",
+    "Statistics",
+    "Backtesting"
+   ],
+   "fit": 72,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Maven Securities",
+   "title": "Quant Trader - Quantitative Positional Trading (QPT)",
+   "location": "London",
+   "url": "https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/8268873",
+   "posted": "2026-10-22",
+   "deadline": null,
+   "years": 2,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Statistics",
+    "SQL",
+    "Backtesting"
+   ],
+   "fit": 72,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "MongoDB",
+   "title": "Software Engineer 3, Enterprise Advanced",
+   "location": "Gurugram",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8208074",
+   "posted": "2026-09-24",
+   "deadline": null,
+   "years": 4,
+   "region": "India",
+   "skills": [
+    "Python",
+    "Go",
+    "Kubernetes",
+    "AWS",
+    "GCP",
+    "Distributed systems"
+   ],
+   "fit": 72,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Qube Research",
+   "title": "C++ Software Engineer - Core Trading Technology",
+   "location": "Chicago",
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8785351002",
+   "posted": "2026-09-07",
+   "deadline": null,
+   "years": 2,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "C++",
+    "Distributed systems",
+    "Observability"
+   ],
+   "fit": 72,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Tower Research",
+   "title": "Agentic System Developer",
+   "location": "New York",
+   "url": "https://www.tower-research.com/open-positions/?gh_jid=7583213",
+   "posted": "2026-09-10",
+   "deadline": null,
+   "years": 2,
+   "region": "Abroad",
+   "skills": [
+    "LLMs / agents",
+    "Machine learning",
+    "Distributed systems",
+    "Open source"
+   ],
+   "fit": 72,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "XTX Markets",
+   "title": "Trading Analyst",
+   "location": "New York",
+   "url": "https://job-boards.greenhouse.io/xtxmarketstechnologies/jobs/8226746003",
+   "posted": "2026-12-07",
+   "deadline": null,
+   "years": 2,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Machine learning",
+    "Statistics",
+    "Observability"
+   ],
+   "fit": 72,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "ClickHouse",
+   "title": "Senior Full Stack Software Engineer - Postgres",
+   "location": "United States; Canada; United Kingdom; Australia; The Netherlands; India",
+   "url": "https://jobs.ashbyhq.com/clickhouse/8d7ef0a5-5a0a-4598-b39d-c4c0ac011547",
+   "posted": "2026-10-06",
+   "deadline": null,
+   "years": 1,
+   "region": "India",
+   "skills": [
+    "Go",
+    "SQL",
+    "Distributed systems",
+    "Observability",
+    "Open source"
+   ],
+   "fit": 71,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Smallest AI",
+   "title": "Software Engineer - Systems and Reliablity",
+   "location": "Bengaluru",
+   "url": "https://jobs.ashbyhq.com/smallest/f0879803-4119-4278-bcfc-4f0b25df943b",
+   "posted": "2026-10-22",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [
+    "Python",
+    "Kubernetes",
+    "AWS",
+    "Distributed systems",
+    "Observability"
+   ],
+   "fit": 71,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Flow Traders",
+   "title": "Core Data Engineer",
+   "location": "New York",
+   "url": "https://job-boards.greenhouse.io/flowtraders/jobs/8304623",
+   "posted": "2026-10-22",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Kafka",
+    "GCP",
+    "Databricks",
+    "SQL",
+    "Observability"
+   ],
+   "fit": 70,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Qube Research",
+   "title": "Data Engineer - BDA",
+   "location": "London",
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8924898002",
+   "posted": "2026-10-30",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "AWS",
+    "LLMs / agents",
+    "Machine learning",
+    "Statistics",
+    "SQL"
+   ],
+   "fit": 70,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Qube Research",
+   "title": "Full Stack Developer - Network Automation",
+   "location": "London",
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8720589002",
+   "posted": "2026-08-17",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Go",
+    "AWS",
+    "LLMs / agents",
+    "SQL",
+    "Observability"
+   ],
+   "fit": 70,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Tower Research",
+   "title": "Quantitative Researcher, Deep Learning",
+   "location": "New York, Chicago",
+   "url": "https://www.tower-research.com/open-positions/?gh_jid=8435162",
+   "posted": "2026-12-01",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "C++",
+    "Machine learning",
+    "PyTorch",
+    "Statistics",
+    "Backtesting"
+   ],
+   "fit": 70,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "MongoDB",
+   "title": "Software Engineer 3- Atlas Clusters",
+   "location": "Gurugram",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8415284",
+   "posted": "2026-12-09",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "Go",
+    "AWS",
+    "GCP"
+   ],
+   "fit": 69,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Graviton Research",
+   "title": "Central Execution Trader",
+   "location": "Gandhinagar, Gujarat, India",
+   "url": "https://job-boards.greenhouse.io/gravitonresearchcapital/jobs/8784890002",
+   "posted": "2026-10-07",
+   "deadline": null,
+   "years": 1,
+   "region": "India",
+   "skills": [
+    "Python",
+    "Observability"
+   ],
+   "fit": 68,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "IMC Trading",
+   "title": "Equity Alpha Researcher",
+   "location": "New York, United States",
+   "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4439303101",
+   "posted": "2026-12-15",
+   "deadline": null,
+   "years": 3,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Machine learning",
+    "Statistics",
+    "Backtesting"
+   ],
+   "fit": 68,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "IMC Trading",
+   "title": "Quantitative Developer - Python",
+   "location": "Chicago, United States",
+   "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4874399101",
+   "posted": "2026-05-29",
+   "deadline": null,
+   "years": 3,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Machine learning",
+    "Statistics",
+    "Backtesting"
+   ],
+   "fit": 68,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Optiver",
+   "title": "C++ Software Engineer",
+   "location": "Singapore",
+   "url": "https://www.optiver.com/join-us/jobs/8546763002/?gh_jid=8546763002",
+   "posted": "2026-05-20",
+   "deadline": null,
+   "years": 3,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "C++",
+    "Databricks",
+    "Backtesting"
+   ],
+   "fit": 68,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Point72 / Cubist",
+   "title": "Quantitative Analyst, Structured Products Investment Team",
+   "location": "New York, NY",
+   "url": "https://boards.greenhouse.io/point72/jobs/8745810002?gh_jid=8745810002",
+   "posted": "2026-08-25",
+   "deadline": null,
+   "years": 3,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "C++",
+    "Statistics",
+    "SQL"
+   ],
+   "fit": 68,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Tower Research",
+   "title": "Reliability Engineer",
+   "location": "Singapore, Hong Kong",
+   "url": "https://www.tower-research.com/open-positions/?gh_jid=8000037",
+   "posted": "2026-06-11",
+   "deadline": null,
+   "years": 3,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Machine learning",
+    "SQL",
+    "Observability"
+   ],
+   "fit": 68,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Virtu",
+   "title": "Electronic Trading Engineer",
+   "location": "New York",
+   "url": "https://job-boards.greenhouse.io/virtu/jobs/8880734002",
+   "posted": "2026-10-09",
+   "deadline": null,
+   "years": 3,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "C++",
+    "Statistics",
+    "SQL"
+   ],
+   "fit": 68,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Virtu",
+   "title": "Electronic Trading Engineer (Retail Routing)",
+   "location": "Singapore",
+   "url": "https://job-boards.greenhouse.io/virtu/jobs/8798302002",
+   "posted": "2026-09-18",
+   "deadline": null,
+   "years": 3,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "C++",
+    "Statistics",
+    "SQL"
+   ],
+   "fit": 68,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Akuna Capital",
+   "title": "Software Engineer - Python, Post Trade",
+   "location": "Chicago, IL",
+   "url": "https://www.akunacapital.com/careers/job/8359204/?gh_jid=8359204",
+   "posted": "2026-11-17",
+   "deadline": null,
+   "years": 2,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "SQL",
+    "Distributed systems"
+   ],
+   "fit": 67,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Amazon",
+   "title": "Machine Learning Engineer II, Field AI Inference",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10628689/machine-learning-engineer-ii-field-ai-inference",
+   "posted": "2026-12-16",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "Machine learning"
+   ],
+   "fit": 67,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Amazon",
+   "title": "SDE II, Seller Fulfillment Technology (International FBA Team)",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10612729/sde-ii-seller-fulfillment-technology-international-fba-team",
+   "posted": "2026-12-01",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "Distributed systems"
+   ],
+   "fit": 67,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Amazon Now (Tez)",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10603987/software-development-engineer-ii-amazon-now-tez",
+   "posted": "2026-11-13",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "LLMs / agents"
+   ],
+   "fit": 67,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Books Purchase & Payments Experience",
+   "location": "Chennai, Tamil Nadu, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10565065/software-development-engineer-ii-books-purchase-payments-experience",
+   "posted": "2026-09-30",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "C++"
+   ],
+   "fit": 67,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Amazon",
+   "title": "Software Development Engineer II, FAI Asset Creation Technology (FACT)",
+   "location": "Hyderabad, Telangana, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10630097/software-development-engineer-ii-fai-asset-creation-technology-fact",
+   "posted": "2026-12-15",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "LLMs / agents"
+   ],
+   "fit": 67,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Amazon",
+   "title": "Software Development Engineer II, GroceryX",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10630984/software-development-engineer-ii-groceryx",
+   "posted": "2026-12-21",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "AWS"
+   ],
+   "fit": 67,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Amazon",
+   "title": "Software Development Engineer II, IN Pharmacy",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10517918/software-development-engineer-ii-in-pharmacy",
+   "posted": "2026-08-28",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "LLMs / agents"
+   ],
+   "fit": 67,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Amazon",
+   "title": "Software Development Engineer II, India HealthCare",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10544324/software-development-engineer-ii-india-healthcare",
+   "posted": "2026-09-16",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "LLMs / agents"
+   ],
+   "fit": 67,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Product and Offers Experience",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10630589/software-development-engineer-ii-product-and-offers-experience",
+   "posted": "2026-12-21",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "Observability"
+   ],
+   "fit": 67,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Timehub Experience",
+   "location": "Hyderabad, Telangana, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10627464/software-development-engineer-ii-timehub-experience",
+   "posted": "2026-12-13",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "AWS"
+   ],
+   "fit": 67,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Timehub Pay Extract",
+   "location": "Hyderabad, Telangana, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10629799/software-development-engineer-ii-timehub-pay-extract",
+   "posted": "2026-12-16",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "AWS"
+   ],
+   "fit": 67,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Amazon",
+   "title": "Software Development Engineer II, WWGST",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10630985/software-development-engineer-ii-wwgst",
+   "posted": "2026-12-21",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "AWS"
+   ],
+   "fit": 67,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "DRW",
+   "title": "Research Engineer (Options)",
+   "location": "Chicago",
+   "url": "https://job-boards.greenhouse.io/drweng/jobs/8414528",
+   "posted": "2026-11-24",
+   "deadline": null,
+   "years": 2,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "C++",
+    "Backtesting"
+   ],
+   "fit": 67,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "HackerRank",
+   "title": "Software Development Engineer in Test II",
+   "location": "Hybrid in Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/hackerrank/jobs/8155938",
+   "posted": "2026-09-01",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "Kubernetes"
+   ],
+   "fit": 67,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "IMC Trading",
+   "title": "C++ Software Engineer",
+   "location": "Mumbai, India",
+   "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4983375101",
+   "posted": "2026-09-23",
+   "deadline": null,
+   "years": 4,
+   "region": "India",
+   "skills": [
+    "Python",
+    "C++",
+    "Kafka",
+    "Kubernetes",
+    "Machine learning"
+   ],
+   "fit": 67,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Jump Trading",
+   "title": "Quantitative Trader | Trading Team",
+   "location": "Singapore",
+   "url": "https://www.jumptrading.com/hr/job?gh_jid=5870604",
+   "posted": "2026-06-17",
+   "deadline": null,
+   "years": 2,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Machine learning",
+    "Statistics"
+   ],
+   "fit": 67,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Qube Research",
+   "title": "Data Scientist - Macro",
+   "location": "London",
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8894692002",
+   "posted": "2026-10-16",
+   "deadline": null,
+   "years": 2,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Statistics",
+    "SQL"
+   ],
+   "fit": 67,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Qube Research",
+   "title": "Data Scientist - Macro",
+   "location": "Paris",
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8895028002",
+   "posted": "2026-10-16",
+   "deadline": null,
+   "years": 2,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Statistics",
+    "SQL"
+   ],
+   "fit": 67,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Qube Research",
+   "title": "Quantitative Developer - C++",
+   "location": "Hong Kong",
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8448222002",
+   "posted": "2026-06-09",
+   "deadline": null,
+   "years": 1,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "C++",
+    "Backtesting"
+   ],
+   "fit": 67,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Qube Research",
+   "title": "Quantitative Developer - Python",
+   "location": "Hong Kong",
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8809530002",
+   "posted": "2026-09-21",
+   "deadline": null,
+   "years": 2,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Kubernetes",
+    "AWS"
+   ],
+   "fit": 67,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Squarepoint",
+   "title": "Software Developer - Data Reliability",
+   "location": "London, Warsaw, Singapore, Bangalore, Montreal",
+   "url": "https://www.squarepoint-capital.com/open-opportunities?id=8092644&gh_jid=8092644",
+   "posted": "2026-07-28",
+   "deadline": null,
+   "years": 4,
+   "region": "India",
+   "skills": [
+    "Python",
+    "AWS",
+    "GCP",
+    "SQL",
+    "Observability"
+   ],
+   "fit": 67,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Tower Research",
+   "title": "Data Engineer",
+   "location": "Hong Kong",
+   "url": "https://www.tower-research.com/open-positions/?gh_jid=8194414",
+   "posted": "2026-09-10",
+   "deadline": null,
+   "years": 2,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Machine learning",
+    "SQL"
+   ],
+   "fit": 67,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Tower Research",
+   "title": "Quantitative Trader/Researcher - 2027",
+   "location": "New York, Chicago",
+   "url": "https://www.tower-research.com/open-positions/?gh_jid=8024142",
+   "posted": "2026-07-05",
+   "deadline": null,
+   "years": 0,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "C++",
+    "Machine learning"
+   ],
+   "fit": 67,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "WorldQuant",
+   "title": "Junior Execution Trader",
+   "location": "Singapore",
+   "url": "https://job-boards.greenhouse.io/worldquant/jobs/4408547006",
+   "posted": "2026-09-10",
+   "deadline": null,
+   "years": 1,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "SQL",
+    "Backtesting"
+   ],
+   "fit": 67,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "WorldQuant",
+   "title": "Junior Execution Trader",
+   "location": "New York",
+   "url": "https://job-boards.greenhouse.io/worldquant/jobs/4705539006",
+   "posted": "2026-08-14",
+   "deadline": null,
+   "years": 1,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "SQL",
+    "Backtesting"
+   ],
+   "fit": 67,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Zscaler",
+   "title": "Sr. Software Development Engineer - Java/ Agentic AI/ Big Data",
+   "location": "Bangalore, IND",
+   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5267221007",
+   "posted": "2026-11-03",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "AWS",
+    "GCP",
+    "LLMs / agents",
+    "Distributed systems",
+    "Observability"
+   ],
+   "fit": 67,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "vc",
+   "company": "Andreessen Horowitz",
+   "title": "Partner 16, Software Engineer, Forward Deployed Engineer (Growth)",
+   "location": "San Francisco, California, United States",
+   "url": "https://a16z.com/about/jobs/?gh_jid=7606019003",
+   "posted": "2026-12-01",
+   "deadline": null,
+   "years": 4,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "AWS",
+    "GCP",
+    "Databricks",
+    "LLMs / agents",
+    "SQL"
+   ],
+   "fit": 66,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Squarepoint",
+   "title": "Software Developer - Data Platform",
+   "location": "London, Montreal, Singapore",
+   "url": "https://www.squarepoint-capital.com/open-opportunities?id=8092777&gh_jid=8092777",
+   "posted": "2026-07-28",
+   "deadline": null,
+   "years": 4,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "C++",
+    "Kubernetes",
+    "AWS",
+    "SQL",
+    "Observability"
+   ],
+   "fit": 66,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Graviton Research",
+   "title": "Quantitative Researcher - 2027 Graduates",
+   "location": "Amsterdam, North Holland, Netherlands; London, England, United Kingdom; New York; Singapore",
+   "url": "https://job-boards.greenhouse.io/gravitonresearchcapital/jobs/8899670002",
+   "posted": "2026-10-19",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "C++",
+    "Machine learning",
+    "Statistics",
+    "Backtesting"
+   ],
+   "fit": 65,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "IMC Trading",
+   "title": "Quantitative Researcher",
+   "location": "Chicago, United States; New York, United States",
+   "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4987748101",
+   "posted": "2026-10-30",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Machine learning",
+    "PyTorch",
+    "Statistics",
+    "Backtesting"
+   ],
+   "fit": 65,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Jane Street",
+   "title": "Software Engineer",
+   "location": "Hong Kong, Hong Kong",
+   "url": "https://www.janestreet.com/join-jane-street/apply/8637960002?gh_jid=8637960002",
+   "posted": "2026-08-31",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Machine learning",
+    "Compilers",
+    "Observability",
+    "Open source"
+   ],
+   "fit": 65,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Jane Street",
+   "title": "Software Engineer",
+   "location": "Singapore",
+   "url": "https://www.janestreet.com/join-jane-street/apply/8646746002?gh_jid=8646746002",
+   "posted": "2026-08-31",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Machine learning",
+    "Compilers",
+    "Observability",
+    "Open source"
+   ],
+   "fit": 65,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Jane Street",
+   "title": "Software Engineer",
+   "location": "London, England, United Kingdom",
+   "url": "https://www.janestreet.com/join-jane-street/apply/8647260002?gh_jid=8647260002",
+   "posted": "2026-08-07",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Machine learning",
+    "Compilers",
+    "Observability",
+    "Open source"
+   ],
+   "fit": 65,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Optiver",
+   "title": "Quantitative Strategist - Systematic Credit & ETF Trading",
+   "location": "New York, New York",
+   "url": "https://www.optiver.com/join-us/jobs/8938568002/?gh_jid=8938568002",
+   "posted": "2026-12-01",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "C++",
+    "Statistics",
+    "SQL",
+    "Backtesting"
+   ],
+   "fit": 65,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Optiver",
+   "title": "Software Engineer - Digital Assets",
+   "location": "London, England, United Kingdom",
+   "url": "https://www.optiver.com/join-us/jobs/8937609002/?gh_jid=8937609002",
+   "posted": "2026-11-11",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "C++",
+    "AWS",
+    "GCP",
+    "Distributed systems",
+    "Observability"
+   ],
+   "fit": 65,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Point72 / Cubist",
+   "title": "Quantitative Developer",
+   "location": "Hong Kong",
+   "url": "https://boards.greenhouse.io/point72/jobs/8870206002?gh_jid=8870206002",
+   "posted": "2026-10-06",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Machine learning",
+    "Statistics",
+    "SQL",
+    "Backtesting"
+   ],
+   "fit": 65,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Qube Research",
+   "title": "Machine Learning Research Scientist",
+   "location": "London",
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8990584002",
+   "posted": "2026-12-19",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Machine learning",
+    "PyTorch",
+    "Statistics",
+    "Open source"
+   ],
+   "fit": 65,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Qube Research",
+   "title": "Software Engineer - Data Infrastructure",
+   "location": "Hong Kong",
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8936042002",
+   "posted": "2026-11-11",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Go",
+    "C++",
+    "Distributed systems",
+    "Observability"
+   ],
+   "fit": 65,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Tower Research",
+   "title": "Quantitative Trader / Researcher - US",
+   "location": "New York, Chicago, Charleston, Las Vegas, Miami",
+   "url": "https://www.tower-research.com/open-positions/?gh_jid=16635",
+   "posted": "2026-09-10",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "C++",
+    "Machine learning",
+    "Statistics",
+    "Backtesting"
+   ],
+   "fit": 65,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Amazon",
+   "title": "Software Development Engineer, Time & Pay Innovation",
+   "location": "Hyderabad, Telangana, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10561005/software-development-engineer-time-pay-innovation",
+   "posted": "2026-09-26",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "C++",
+    "Observability"
+   ],
+   "fit": 64,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Coinbase",
+   "title": "Software Engineer, Security Platform",
+   "location": "Remote - India",
+   "url": "https://www.coinbase.com/careers/positions/8165441?gh_jid=8165441",
+   "posted": "2026-08-28",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "Go",
+    "LLMs / agents"
+   ],
+   "fit": 64,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Databricks",
+   "title": "Forward Deployed Engineer (FDE)",
+   "location": "Remote - India",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8876613002",
+   "posted": "2026-10-19",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "Python",
+    "Databricks"
+   ],
+   "fit": 64,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Paytm",
+   "title": "Forward Deployed Engineer",
+   "location": "Bangalore, Karnataka; Noida, Uttar Pradesh",
+   "url": "https://jobs.lever.co/paytm/7e33e30e-af1e-4f21-ae0c-b91881731bb7",
+   "posted": "2026-10-23",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "LLMs / agents",
+    "Observability"
+   ],
+   "fit": 64,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Qube Research",
+   "title": "Data Engineer - Commodities",
+   "location": "Mumbai",
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8977845002",
+   "posted": "2026-12-09",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "Python",
+    "Observability"
+   ],
+   "fit": 64,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Qube Research",
+   "title": "Data Operations Engineer - Python",
+   "location": "Mumbai",
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8555959002",
+   "posted": "2026-05-19",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "Python",
+    "Observability"
+   ],
+   "fit": 64,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Sarvam AI",
+   "title": "Software Development Engineer 3, AI & Application Security",
+   "location": "Bengaluru",
+   "url": "https://jobs.ashbyhq.com/sarvam/327d0c5d-b58f-4ed3-8df7-555b7ee39a91",
+   "posted": "2026-12-02",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "Python",
+    "LLMs / agents"
+   ],
+   "fit": 64,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Flow Traders",
+   "title": "Digital Assets Trader",
+   "location": "Amsterdam",
+   "url": "https://job-boards.greenhouse.io/flowtraders/jobs/8278361",
+   "posted": "2026-10-13",
+   "deadline": null,
+   "years": 3,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "SQL",
+    "Observability"
+   ],
+   "fit": 63,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Hevo Data",
+   "title": "SDE I",
+   "location": "Bangalore, India",
+   "url": "https://jobs.lever.co/hevodata/6cbbe304-e065-4711-bf3e-756795d2bc2a",
+   "posted": "2026-07-27",
+   "deadline": null,
+   "years": 0,
+   "region": "India",
+   "skills": [
+    "Python"
+   ],
+   "fit": 63,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Optiver",
+   "title": "Software Engineer - Talent Tooling",
+   "location": "Amsterdam, North Holland, Netherlands",
+   "url": "https://www.optiver.com/join-us/jobs/8768478002/?gh_jid=8768478002",
+   "posted": "2026-09-14",
+   "deadline": null,
+   "years": 3,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "AWS",
+    "SQL"
+   ],
+   "fit": 63,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Point72 / Cubist",
+   "title": "Software Engineer - Data",
+   "location": "New York, NY",
+   "url": "https://boards.greenhouse.io/point72/jobs/8544800002?gh_jid=8544800002",
+   "posted": "2026-06-22",
+   "deadline": null,
+   "years": 3,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "LLMs / agents",
+    "Open source"
+   ],
+   "fit": 63,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Qube Research",
+   "title": "Quantitative Developer - Digital Assets (C++)",
+   "location": "London",
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8225791002",
+   "posted": "2026-09-02",
+   "deadline": null,
+   "years": 3,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "C++",
+    "Backtesting"
+   ],
+   "fit": 63,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Tower Research",
+   "title": "Trading Operations Engineer",
+   "location": "Singapore, Hong Kong",
+   "url": "https://www.tower-research.com/open-positions/?gh_jid=8242550",
+   "posted": "2026-09-30",
+   "deadline": null,
+   "years": 3,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Machine learning",
+    "Observability"
+   ],
+   "fit": 63,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Tower Research",
+   "title": "Trading Operations Engineer - Trading Team",
+   "location": "London",
+   "url": "https://www.tower-research.com/open-positions/?gh_jid=8405462",
+   "posted": "2026-11-20",
+   "deadline": null,
+   "years": 3,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Machine learning",
+    "Observability"
+   ],
+   "fit": 63,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Amazon",
+   "title": "SDE II, Amazon Business Operations",
+   "location": "Hyderabad, Telangana, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10556331/sde-ii-amazon-business-operations",
+   "posted": "2026-09-22",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [],
+   "fit": 62,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Amazon",
+   "title": "Software Development Engineer II",
+   "location": "Chennai, Tamil Nadu, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10614382/software-development-engineer-ii",
+   "posted": "2026-11-30",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [],
+   "fit": 62,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Amazon",
+   "title": "Software Development Engineer II, AFT Flow, AFT OB&Flow",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10620123/software-development-engineer-ii-aft-flow-aft-ob-flow",
+   "posted": "2026-12-03",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [],
+   "fit": 62,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Amazon Music International Tech",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10603674/software-development-engineer-ii-amazon-music-international-tech",
+   "posted": "2026-11-12",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [],
+   "fit": 62,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Amazon Now",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10538206/software-development-engineer-ii-amazon-now",
+   "posted": "2026-09-12",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [],
+   "fit": 62,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Relay Fleet Technology",
+   "location": "Gurugram, Haryana, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10636916/software-development-engineer-ii-relay-fleet-technology",
+   "posted": "2026-12-23",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [],
+   "fit": 62,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Seller Fulfilment Tech (SFT)",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10622945/software-development-engineer-ii-seller-fulfilment-tech-sft",
+   "posted": "2026-12-08",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [],
+   "fit": 62,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Smart Commerce, Central Seller Fulfillment",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10634074/software-development-engineer-ii-smart-commerce-central-seller-fulfillment",
+   "posted": "2026-12-21",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [],
+   "fit": 62,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "vc",
+   "company": "Blume Ventures",
+   "title": "Analyst, Investor Success (and other openings)",
+   "location": "India",
+   "region": "India",
+   "url": "https://blume.vc/work-with-us",
+   "deadline": null,
+   "posted": null,
+   "years": null,
+   "skills": [],
+   "fit": 62,
+   "note": "Builds investor data and reporting infrastructure.",
+   "first_seen": "2026-12-28",
+   "curated": true
+  },
+  {
+   "track": "quant",
+   "company": "IMC Trading",
+   "title": "C++ Software Engineer, Early Careers",
+   "location": "Amsterdam, Netherlands",
+   "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4945420101",
+   "posted": "2026-08-05",
+   "deadline": null,
+   "years": 2,
+   "region": "Abroad",
+   "skills": [
+    "C++",
+    "Machine learning"
+   ],
+   "fit": 62,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Jump Trading",
+   "title": "C++ Software Engineer | Core Development",
+   "location": "Singapore, Hong Kong",
+   "url": "https://www.jumptrading.com/hr/job?gh_jid=8497519",
+   "posted": "2026-12-17",
+   "deadline": null,
+   "years": 2,
+   "region": "Abroad",
+   "skills": [
+    "C++",
+    "LLMs / agents"
+   ],
+   "fit": 62,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Jump Trading",
+   "title": "Python Software Engineer | Core Development",
+   "location": "Singapore, Hong Kong",
+   "url": "https://www.jumptrading.com/hr/job?gh_jid=8377367",
+   "posted": "2026-12-02",
+   "deadline": null,
+   "years": 1,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Distributed systems"
+   ],
+   "fit": 62,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Maven Securities",
+   "title": "Trader - Index Rolls and Rates",
+   "location": "Chicago",
+   "url": "https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/8079622",
+   "posted": "2026-10-27",
+   "deadline": null,
+   "years": 2,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "SQL"
+   ],
+   "fit": 62,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "PayPal",
+   "title": "Senior Software Engineer - Python",
+   "location": "Bangalore, Karnataka, India",
+   "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Senior-Software-Engineer---Python_R0139076-1",
+   "posted": "2026-12-16",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "Python",
+    "Kubernetes",
+    "AWS",
+    "Observability"
+   ],
+   "fit": 62,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "PayPal",
+   "title": "Sr Data Engineer",
+   "location": "Bangalore, Karnataka, India",
+   "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Sr-Data-Engineer_R0139721",
+   "posted": "2026-12-28",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "Kubernetes",
+    "GCP",
+    "Distributed systems",
+    "Observability"
+   ],
+   "fit": 62,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "PayPal",
+   "title": "Sr Software Engineer",
+   "location": "Chennai, Tamil Nadu, India",
+   "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139726-1",
+   "posted": "2026-12-21",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "Kubernetes",
+    "AWS",
+    "SQL",
+    "Distributed systems"
+   ],
+   "fit": 62,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Point72 / Cubist",
+   "title": "Software Engineer, Corporate Systems Technology",
+   "location": "Bengaluru, India",
+   "url": "https://boards.greenhouse.io/point72/jobs/8783744002?gh_jid=8783744002",
+   "posted": "2026-09-17",
+   "deadline": null,
+   "years": 4,
+   "region": "India",
+   "skills": [
+    "Python",
+    "Go",
+    "Distributed systems",
+    "Open source"
+   ],
+   "fit": 62,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Qube Research",
+   "title": "Execution Trader",
+   "location": "Hong Kong",
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8724333002",
+   "posted": "2026-08-21",
+   "deadline": null,
+   "years": 2,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "C++"
+   ],
+   "fit": 62,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Squarepoint",
+   "title": "Software Developer - Market Data Integration",
+   "location": "London, Montreal",
+   "url": "https://www.squarepoint-capital.com/open-opportunities?id=6715949&gh_jid=6715949",
+   "posted": "2026-07-23",
+   "deadline": null,
+   "years": 2,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "C++"
+   ],
+   "fit": 62,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Rubrik",
+   "title": "Software Engineer",
+   "location": "bangalore",
+   "url": "https://www.rubrik.com/company/careers/departments/job.8349847?gh_jid=8349847",
+   "posted": "2026-11-16",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [
+    "Go",
+    "LLMs / agents",
+    "Distributed systems"
+   ],
+   "fit": 61,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Rubrik",
+   "title": "Software Engineer - IAM",
+   "location": "Pune",
+   "url": "https://www.rubrik.com/company/careers/departments/job.7956918?gh_jid=7956918",
+   "posted": "2026-08-31",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [
+    "Go",
+    "LLMs / agents",
+    "Distributed systems"
+   ],
+   "fit": 61,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "WorldQuant",
+   "title": "Data Scientist",
+   "location": "New Delhi",
+   "url": "https://job-boards.greenhouse.io/worldquant/jobs/4703128006",
+   "posted": "2026-09-10",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [
+    "C++",
+    "Machine learning",
+    "Backtesting"
+   ],
+   "fit": 61,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "WorldQuant",
+   "title": "Quantitative Researcher - IPM (India)",
+   "location": "Mumbai",
+   "url": "https://job-boards.greenhouse.io/worldquant/jobs/4715001006",
+   "posted": "2026-09-21",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [
+    "Python",
+    "C++",
+    "Backtesting"
+   ],
+   "fit": 61,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "vc",
+   "company": "Antler",
+   "title": "Open roles, all offices",
+   "location": "Several cities, check on site",
+   "region": "Check on site",
+   "url": "https://antler.applytojob.com/apply",
+   "deadline": null,
+   "posted": null,
+   "years": null,
+   "skills": [],
+   "fit": 60,
+   "note": "Careers page. Look for India or Singapore investment and scouting roles.",
+   "first_seen": "2026-12-28",
+   "curated": true
+  },
+  {
+   "track": "quant",
+   "company": "DRW",
+   "title": "Equity Dispersion Trader",
+   "location": "London",
+   "url": "https://job-boards.greenhouse.io/drweng/jobs/7912433",
+   "posted": "2026-05-11",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "C++",
+    "LLMs / agents",
+    "Statistics"
+   ],
+   "fit": 60,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "DRW",
+   "title": "Quantitative Researcher",
+   "location": "Chicago, New York City",
+   "url": "https://job-boards.greenhouse.io/drweng/jobs/8030406",
+   "posted": "2026-07-13",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "C++",
+    "Machine learning",
+    "Statistics"
+   ],
+   "fit": 60,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "DRW",
+   "title": "Senior Software Engineer, Cumberland/Options Data",
+   "location": "New York City",
+   "url": "https://job-boards.greenhouse.io/drweng/jobs/8281342",
+   "posted": "2026-10-14",
+   "deadline": null,
+   "years": 2,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "C++",
+    "Kafka",
+    "Statistics"
+   ],
+   "fit": 60,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "DRW",
+   "title": "Trader",
+   "location": "Chicago",
+   "url": "https://job-boards.greenhouse.io/drweng/jobs/8302917",
+   "posted": "2026-10-21",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "C++",
+    "Statistics",
+    "Observability"
+   ],
+   "fit": 60,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "DRW",
+   "title": "Trader",
+   "location": "Singapore",
+   "url": "https://job-boards.greenhouse.io/drweng/jobs/8210375",
+   "posted": "2026-09-22",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "C++",
+    "Statistics",
+    "Observability"
+   ],
+   "fit": 60,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "IMC Trading",
+   "title": "Quant Performance Engineer",
+   "location": "Chicago, United States",
+   "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4823836101",
+   "posted": "2026-08-27",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "LLMs / agents",
+    "Machine learning",
+    "Statistics"
+   ],
+   "fit": 60,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Jane Street",
+   "title": "Machine Learning Compiler Engineer",
+   "location": "New York, New York, United States",
+   "url": "https://www.janestreet.com/join-jane-street/apply/8922042002?gh_jid=8922042002",
+   "posted": "2026-11-03",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "LLMs / agents",
+    "Machine learning",
+    "PyTorch",
+    "Compilers"
+   ],
+   "fit": 60,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Jane Street",
+   "title": "Machine Learning Compiler Engineer",
+   "location": "London, England, United Kingdom",
+   "url": "https://www.janestreet.com/join-jane-street/apply/8927588002?gh_jid=8927588002",
+   "posted": "2026-11-03",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "LLMs / agents",
+    "Machine learning",
+    "PyTorch",
+    "Compilers"
+   ],
+   "fit": 60,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Jump Trading",
+   "title": "Derivatives Quantitative Researcher | Trading Team",
+   "location": "London or New York",
+   "url": "https://www.jumptrading.com/hr/job?gh_jid=7557793",
+   "posted": "2026-08-13",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "C++",
+    "Machine learning",
+    "Statistics"
+   ],
+   "fit": 60,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Jump Trading",
+   "title": "Quantitative Developer | Trading Team",
+   "location": "Hong Kong",
+   "url": "https://www.jumptrading.com/hr/job?gh_jid=7822791",
+   "posted": "2026-06-25",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "C++",
+    "Statistics",
+    "Observability"
+   ],
+   "fit": 60,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Maven Securities",
+   "title": "C# Risk Developer - Core Technology",
+   "location": "Chicago",
+   "url": "https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/8401961",
+   "posted": "2026-12-03",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Kafka",
+    "Kubernetes",
+    "SQL"
+   ],
+   "fit": 60,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Maven Securities",
+   "title": "Senior Quantitative Researcher - Options Market Making",
+   "location": "Amsterdam",
+   "url": "https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/8368516",
+   "posted": "2026-11-09",
+   "deadline": null,
+   "years": 2,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Machine learning",
+    "Statistics",
+    "Backtesting"
+   ],
+   "fit": 60,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Okta",
+   "title": "Senior Software Engineer - Java Developer",
+   "location": "Bengaluru, India",
+   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7529446",
+   "posted": "2026-10-30",
+   "deadline": null,
+   "years": 4,
+   "region": "India",
+   "skills": [
+    "LLMs / agents",
+    "Machine learning",
+    "SQL",
+    "Distributed systems",
+    "Observability",
+    "Open source"
+   ],
+   "fit": 60,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Optiver",
+   "title": "Quantitative Developer - Pricing Data",
+   "location": "Amsterdam, North Holland, Netherlands",
+   "url": "https://www.optiver.com/join-us/jobs/8632528002/?gh_jid=8632528002",
+   "posted": "2026-07-14",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "C++",
+    "Observability",
+    "Backtesting"
+   ],
+   "fit": 60,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Optiver",
+   "title": "Software Engineer - Research Infrastructure",
+   "location": "Amsterdam, North Holland, Netherlands",
+   "url": "https://www.optiver.com/join-us/jobs/8622246002/?gh_jid=8622246002",
+   "posted": "2026-07-10",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "C++",
+    "Distributed systems",
+    "Backtesting"
+   ],
+   "fit": 60,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Paytm",
+   "title": "Senior Data Engineer",
+   "location": "Noida, Uttar Pradesh",
+   "url": "https://jobs.lever.co/paytm/bc432411-71ae-499e-a1c1-2f96c33c93c5",
+   "posted": "2026-08-26",
+   "deadline": null,
+   "years": 4,
+   "region": "India",
+   "skills": [
+    "Python",
+    "Kafka",
+    "Flink",
+    "AWS",
+    "Databricks",
+    "SQL"
+   ],
+   "fit": 60,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Qube Research",
+   "title": "Site Reliability Engineer",
+   "location": "Hong kong",
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8623704002",
+   "posted": "2026-07-12",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "C++",
+    "Distributed systems",
+    "Observability"
+   ],
+   "fit": 60,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Schonfeld",
+   "title": "Software Engineer",
+   "location": "New York, New York, United States",
+   "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8285213",
+   "posted": "2026-10-15",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Kafka",
+    "Kubernetes",
+    "AWS"
+   ],
+   "fit": 60,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Tower Research",
+   "title": "Machine Learning Research Engineer",
+   "location": "New York",
+   "url": "https://www.tower-research.com/open-positions/?gh_jid=8095921",
+   "posted": "2026-08-10",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "LLMs / agents",
+    "Machine learning",
+    "PyTorch"
+   ],
+   "fit": 60,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "IMC Trading",
+   "title": "Quantitative Trader",
+   "location": "Mumbai, India",
+   "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4983696101",
+   "posted": "2026-09-23",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "Machine learning"
+   ],
+   "fit": 59,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "DRW",
+   "title": "Site Reliability Engineer - Algorithmic Trading",
+   "location": "Chicago",
+   "url": "https://job-boards.greenhouse.io/drweng/jobs/7921972",
+   "posted": "2026-05-14",
+   "deadline": null,
+   "years": 3,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Observability"
+   ],
+   "fit": 58,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Flow Traders",
+   "title": "Experienced MFT Quantitative Researcher",
+   "location": "Hong Kong",
+   "url": "https://job-boards.greenhouse.io/flowtraders/jobs/8222298",
+   "posted": "2026-09-21",
+   "deadline": null,
+   "years": 3,
+   "region": "Abroad",
+   "skills": [
+    "Machine learning",
+    "Backtesting"
+   ],
+   "fit": 58,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "IMC Trading",
+   "title": "Software Engineer, Early Career",
+   "location": "Chicago, United States",
+   "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4796143101",
+   "posted": "2026-09-30",
+   "deadline": null,
+   "years": 3,
+   "region": "Abroad",
+   "skills": [
+    "C++",
+    "Machine learning"
+   ],
+   "fit": 58,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Optiver",
+   "title": "Positional Credit Trader",
+   "location": "New York, New York",
+   "url": "https://www.optiver.com/join-us/jobs/8938543002/?gh_jid=8938543002",
+   "posted": "2026-12-01",
+   "deadline": null,
+   "years": 3,
+   "region": "Abroad",
+   "skills": [
+    "Statistics",
+    "Backtesting"
+   ],
+   "fit": 58,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Qube Research",
+   "title": "Low Latency Developer, C++",
+   "location": "Hong Kong",
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8780898002",
+   "posted": "2026-09-03",
+   "deadline": null,
+   "years": 3,
+   "region": "Abroad",
+   "skills": [
+    "C++",
+    "Distributed systems"
+   ],
+   "fit": 58,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Qube Research",
+   "title": "Quantitative Data Engineer",
+   "location": "London",
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8742036002",
+   "posted": "2026-09-02",
+   "deadline": null,
+   "years": 3,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "SQL"
+   ],
+   "fit": 58,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Qube Research",
+   "title": "Quantitative Data Engineer",
+   "location": "Hong Kong",
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8735897002",
+   "posted": "2026-08-20",
+   "deadline": null,
+   "years": 3,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "SQL"
+   ],
+   "fit": 58,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Virtu",
+   "title": "ETF Trader",
+   "location": "Singapore",
+   "url": "https://job-boards.greenhouse.io/virtu/jobs/8522534002",
+   "posted": "2026-05-04",
+   "deadline": null,
+   "years": 3,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "SQL"
+   ],
+   "fit": 58,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "DRW",
+   "title": "Software Engineer - Trading Operations",
+   "location": "Chicago",
+   "url": "https://job-boards.greenhouse.io/drweng/jobs/8328365",
+   "posted": "2026-11-02",
+   "deadline": null,
+   "years": 2,
+   "region": "Abroad",
+   "skills": [
+    "Python"
+   ],
+   "fit": 57,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Qube Research",
+   "title": "Data Scientist - Market Data",
+   "location": "Hong Kong",
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8857526002",
+   "posted": "2026-09-30",
+   "deadline": null,
+   "years": 2,
+   "region": "Abroad",
+   "skills": [
+    "Python"
+   ],
+   "fit": 57,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Qube Research",
+   "title": "Data Scientist - Market Data",
+   "location": "Paris",
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8827514002",
+   "posted": "2026-09-21",
+   "deadline": null,
+   "years": 2,
+   "region": "Abroad",
+   "skills": [
+    "Python"
+   ],
+   "fit": 57,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Qube Research",
+   "title": "Data Scientist - Market Data",
+   "location": "London",
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8551885002",
+   "posted": "2026-05-15",
+   "deadline": null,
+   "years": 2,
+   "region": "Abroad",
+   "skills": [
+    "Python"
+   ],
+   "fit": 57,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Zscaler",
+   "title": "Senior Software Development Engineer",
+   "location": "Bangalore, IND; Mohali, IND",
+   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5298643007",
+   "posted": "2026-12-01",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "Kubernetes",
+    "LLMs / agents",
+    "Backtesting"
+   ],
+   "fit": 57,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "consulting",
+   "company": "BCG",
+   "title": "Delivery AI Software Engineer",
+   "location": "Gurgaon, Haryana, India",
+   "url": "https://careers.bcg.com/global/en/job/60007",
+   "posted": "2026-10-08",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [
+    "Python",
+    "LLMs / agents"
+   ],
+   "fit": 56,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "OpenAI",
+   "title": "Applied AI Engineer",
+   "location": "Delhi, India; Mumbai, India; Bangalore - Remote",
+   "url": "https://jobs.ashbyhq.com/openai/bf036b23-cd23-46d0-a02f-4b1483f4698a",
+   "posted": "2026-12-03",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [
+    "Python",
+    "Observability"
+   ],
+   "fit": 56,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Akuna Capital",
+   "title": "Junior Quantitative Developer & Strategist",
+   "location": "Chicago, IL",
+   "url": "https://www.akunacapital.com/careers/job/8016687/?gh_jid=8016687",
+   "posted": "2026-07-13",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Machine learning",
+    "Statistics"
+   ],
+   "fit": 55,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "DRW",
+   "title": "Associate, Global Trading Operations",
+   "location": "Chicago",
+   "url": "https://job-boards.greenhouse.io/drweng/jobs/8412340",
+   "posted": "2026-11-30",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "LLMs / agents",
+    "SQL"
+   ],
+   "fit": 55,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "DRW",
+   "title": "Execution Trader - Commodities",
+   "location": "London",
+   "url": "https://job-boards.greenhouse.io/drweng/jobs/8467695",
+   "posted": "2026-12-09",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "C++",
+    "Statistics"
+   ],
+   "fit": 55,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Graviton Research",
+   "title": "Quantitative Developer",
+   "location": "Singapore",
+   "url": "https://job-boards.greenhouse.io/gravitonresearchcapital/jobs/8927906002",
+   "posted": "2026-12-02",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "C++",
+    "Observability"
+   ],
+   "fit": 55,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Jane Street",
+   "title": "Data Engineer",
+   "location": "New York, New York, United States",
+   "url": "https://www.janestreet.com/join-jane-street/apply/8631973002?gh_jid=8631973002",
+   "posted": "2026-07-13",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "SQL",
+    "Open source"
+   ],
+   "fit": 55,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Jane Street",
+   "title": "Quantitative Researcher",
+   "location": "Hong Kong, Hong Kong",
+   "url": "https://www.janestreet.com/join-jane-street/apply/8754684002?gh_jid=8754684002",
+   "posted": "2026-09-09",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Machine learning",
+    "Statistics"
+   ],
+   "fit": 55,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Jane Street",
+   "title": "Quantitative Researcher",
+   "location": "London, England, United Kingdom",
+   "url": "https://www.janestreet.com/join-jane-street/apply/8474416002?gh_jid=8474416002",
+   "posted": "2026-08-03",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Machine learning",
+    "Statistics"
+   ],
+   "fit": 55,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Jane Street",
+   "title": "Quantitative Researcher",
+   "location": "New York, New York, United States",
+   "url": "https://www.janestreet.com/join-jane-street/apply/8498547002?gh_jid=8498547002",
+   "posted": "2026-07-06",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Machine learning",
+    "Statistics"
+   ],
+   "fit": 55,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Jane Street",
+   "title": "Quantitative Trader",
+   "location": "New York, New York, United States",
+   "url": "https://www.janestreet.com/join-jane-street/apply/8617344002?gh_jid=8617344002",
+   "posted": "2026-07-06",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Machine learning",
+    "Statistics"
+   ],
+   "fit": 55,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Nium",
+   "title": "Sr Data Engineer",
+   "location": "Mumbai",
+   "url": "https://jobs.lever.co/nium/63a33282-ee83-46d6-b97f-7bbbf4415f94",
+   "posted": "2026-11-26",
+   "deadline": null,
+   "years": 4,
+   "region": "India",
+   "skills": [
+    "Python",
+    "Kafka",
+    "AWS",
+    "SQL",
+    "Observability"
+   ],
+   "fit": 55,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Okta",
+   "title": "Senior Software Engineer - Full Stack",
+   "location": "Bengaluru, India",
+   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8317731",
+   "posted": "2026-10-30",
+   "deadline": null,
+   "years": 4,
+   "region": "India",
+   "skills": [
+    "AWS",
+    "GCP",
+    "Machine learning",
+    "Distributed systems",
+    "Observability"
+   ],
+   "fit": 55,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Optiver",
+   "title": "Quantitative Strategist - Systematic US Treasuries",
+   "location": "New York, New York",
+   "url": "https://www.optiver.com/join-us/jobs/8938591002/?gh_jid=8938591002",
+   "posted": "2026-12-01",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Statistics",
+    "Observability"
+   ],
+   "fit": 55,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Optiver",
+   "title": "Software Engineer - Trading Strategies",
+   "location": "Chicago, Illinois, United States",
+   "url": "https://www.optiver.com/join-us/jobs/8576683002/?gh_jid=8576683002",
+   "posted": "2026-06-26",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "C++",
+    "Observability",
+    "Backtesting"
+   ],
+   "fit": 55,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Point72 / Cubist",
+   "title": "Post-Training Research Scientist - Forecasting and Reasoning",
+   "location": "New York",
+   "url": "https://boards.greenhouse.io/point72/jobs/8939660002?gh_jid=8939660002",
+   "posted": "2026-11-12",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "LLMs / agents",
+    "PyTorch"
+   ],
+   "fit": 55,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Qube Research",
+   "title": "Energy Trading Full Stack Engineer – Spark",
+   "location": "London",
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8826941002",
+   "posted": "2026-09-21",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "AWS",
+    "SQL"
+   ],
+   "fit": 55,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Qube Research",
+   "title": "Quantitative Developer - Front End, React/C#",
+   "location": "London",
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8883229002",
+   "posted": "2026-10-13",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "C++",
+    "AWS",
+    "Observability"
+   ],
+   "fit": 55,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Qube Research",
+   "title": "Quantitative Developer - Pre/Post-Trade Analytics",
+   "location": "Hong Kong",
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8826810002",
+   "posted": "2026-09-21",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "AWS",
+    "Observability"
+   ],
+   "fit": 55,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Qube Research",
+   "title": "Software Engineer - Data Platform",
+   "location": "Hong Kong",
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8728831002",
+   "posted": "2026-08-19",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Kubernetes",
+    "Observability"
+   ],
+   "fit": 55,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Qube Research",
+   "title": "Software Engineer – Systems & Infrastructure",
+   "location": "Paris",
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8929847002",
+   "posted": "2026-11-04",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Go",
+    "C++"
+   ],
+   "fit": 55,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Mastercard",
+   "title": "Software Engineer II",
+   "location": "Pune, India Pune India",
+   "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Pune-India/Software-Engineer-II_R-208485",
+   "posted": "2026-11-28",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [],
+   "fit": 54,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Mastercard",
+   "title": "Software Engineer II (Mainframe Developer)",
+   "location": "Pune, India Pune India",
+   "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Pune-India/Software-Engineer-II--Mainframe-Developer-_R-274163",
+   "posted": "2026-11-28",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [],
+   "fit": 54,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Point72 / Cubist",
+   "title": "Data Engineer, Knowledge Graph",
+   "location": "New York, NY",
+   "url": "https://boards.greenhouse.io/point72/jobs/8701705002?gh_jid=8701705002",
+   "posted": "2026-08-12",
+   "deadline": null,
+   "years": 3,
+   "region": "Abroad",
+   "skills": [
+    "Python"
+   ],
+   "fit": 53,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Qube Research",
+   "title": "Data Scientist - Options",
+   "location": "Paris",
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8611970002",
+   "posted": "2026-06-29",
+   "deadline": null,
+   "years": 3,
+   "region": "Abroad",
+   "skills": [
+    "Python"
+   ],
+   "fit": 53,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Schonfeld",
+   "title": "Real Time Market Data Engineer",
+   "location": "Hong Kong, Hong Kong",
+   "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8331064",
+   "posted": "2026-12-04",
+   "deadline": null,
+   "years": 3,
+   "region": "Abroad",
+   "skills": [
+    "Python"
+   ],
+   "fit": 53,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Akuna Capital",
+   "title": "Floor Trader- SOFR",
+   "location": "Chicago, IL",
+   "url": "https://www.akunacapital.com/careers/job/8382903/?gh_jid=8382903",
+   "posted": "2026-11-16",
+   "deadline": null,
+   "years": 2,
+   "region": "Abroad",
+   "skills": [],
+   "fit": 52,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "DRW",
+   "title": "OTC Cryptocurrency Trader",
+   "location": "London",
+   "url": "https://job-boards.greenhouse.io/drweng/jobs/981628",
+   "posted": "2026-06-22",
+   "deadline": null,
+   "years": 2,
+   "region": "Abroad",
+   "skills": [],
+   "fit": 52,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Optiver",
+   "title": "Institutional Trader",
+   "location": "London, England, United Kingdom",
+   "url": "https://www.optiver.com/join-us/jobs/8998790002/?gh_jid=8998790002",
+   "posted": "2026-12-23",
+   "deadline": null,
+   "years": 2,
+   "region": "Abroad",
+   "skills": [],
+   "fit": 52,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Optiver",
+   "title": "Institutional Trader",
+   "location": "Amsterdam, North Holland, Netherlands",
+   "url": "https://www.optiver.com/join-us/jobs/8998789002/?gh_jid=8998789002",
+   "posted": "2026-12-23",
+   "deadline": null,
+   "years": 2,
+   "region": "Abroad",
+   "skills": [],
+   "fit": 52,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Point72 / Cubist",
+   "title": "Quantitative Analyst, Private Credit",
+   "location": "New York, NY",
+   "url": "https://boards.greenhouse.io/point72/jobs/8917054002?gh_jid=8917054002",
+   "posted": "2026-11-06",
+   "deadline": null,
+   "years": 1,
+   "region": "Abroad",
+   "skills": [],
+   "fit": 52,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Sumo Logic",
+   "title": "Senior Site Reliability Engineer - I",
+   "location": "Noida, Uttar Pradesh, India",
+   "url": "https://job-boards.greenhouse.io/sumologic/jobs/8288761",
+   "posted": "2026-10-28",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "LLMs / agents",
+    "Observability"
+   ],
+   "fit": 52,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Adobe",
+   "title": "Data Engineer 3 - PySpark, Databricks (Data & AI Governance)",
+   "location": "Noida Noida",
+   "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Noida/Data-Engineer-3----PySpark--Databricks--Data---AI-Governance-_R173685",
+   "posted": "2026-11-28",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [
+    "Databricks"
+   ],
+   "fit": 51,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Aquatic",
+   "title": "Software Engineer, Core Data",
+   "location": "Chicago, New York, London",
+   "url": "https://job-boards.greenhouse.io/aquaticcapitalmanagement/jobs/8890041002",
+   "posted": "2026-10-14",
+   "deadline": null,
+   "years": 4,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "C++",
+    "SQL"
+   ],
+   "fit": 51,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "consulting",
+   "company": "BCG",
+   "title": "Delivery AI Data Engineer",
+   "location": "Gurgaon, Haryana, India",
+   "url": "https://careers.bcg.com/global/en/job/69551",
+   "posted": "2026-12-07",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [
+    "LLMs / agents"
+   ],
+   "fit": 51,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "DRW",
+   "title": "Quantitative Developer – Equity Options",
+   "location": "Singapore",
+   "url": "https://job-boards.greenhouse.io/drweng/jobs/8264041",
+   "posted": "2026-10-13",
+   "deadline": null,
+   "years": 4,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "C++",
+    "Distributed systems"
+   ],
+   "fit": 51,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "GitLab",
+   "title": "Software Engineer, Delivery : Release",
+   "location": "Bangalore, India",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8916232002",
+   "posted": "2026-10-28",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [
+    "Observability"
+   ],
+   "fit": 51,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Hevo Data",
+   "title": "Associate SDE",
+   "location": "Bangalore, India",
+   "url": "https://jobs.lever.co/hevodata/4eccaf98-ba19-42ea-b040-e0976d4dadfe",
+   "posted": "2026-11-18",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [
+    "Python"
+   ],
+   "fit": 51,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "IMC Trading",
+   "title": "Trading Data Software Engineer",
+   "location": "Amsterdam, Netherlands",
+   "url": "https://job-boards.eu.greenhouse.io/imc/jobs/5013526101",
+   "posted": "2026-10-23",
+   "deadline": null,
+   "years": 4,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Kubernetes",
+    "Machine learning"
+   ],
+   "fit": 51,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Schonfeld",
+   "title": "Senior Software Engineer",
+   "location": "London, England, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8091383",
+   "posted": "2026-07-30",
+   "deadline": null,
+   "years": 3,
+   "region": "Abroad",
+   "skills": [
+    "Kafka",
+    "Kubernetes",
+    "AWS"
+   ],
+   "fit": 51,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Squarepoint",
+   "title": "Infrastructure Developer",
+   "location": "London, New York",
+   "url": "https://www.squarepoint-capital.com/open-opportunities?id=8076647&gh_jid=8076647",
+   "posted": "2026-08-28",
+   "deadline": null,
+   "years": 4,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Kubernetes",
+    "Open source"
+   ],
+   "fit": 51,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Alexa Connectivity Devices",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10596464/software-development-engineer-ii-alexa-connectivity-devices",
+   "posted": "2026-11-04",
+   "deadline": null,
+   "years": 4,
+   "region": "India",
+   "skills": [],
+   "fit": 50,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Amazon",
+   "title": "Software Development Engineer II, Prime Benefits",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10634086/software-development-engineer-ii-prime-benefits",
+   "posted": "2026-12-21",
+   "deadline": null,
+   "years": 4,
+   "region": "India",
+   "skills": [],
+   "fit": 50,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "DRW",
+   "title": "Software Developer",
+   "location": "London",
+   "url": "https://job-boards.greenhouse.io/drweng/jobs/8007851",
+   "posted": "2026-08-19",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "C++"
+   ],
+   "fit": 50,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "DRW",
+   "title": "Software Engineer (Commodities Data Engineering)",
+   "location": "Singapore",
+   "url": "https://job-boards.greenhouse.io/drweng/jobs/8461535",
+   "posted": "2026-12-08",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Kubernetes"
+   ],
+   "fit": 50,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "DRW",
+   "title": "Trading Systems Engineer - Global Options",
+   "location": "New York City",
+   "url": "https://job-boards.greenhouse.io/drweng/jobs/8325351",
+   "posted": "2026-10-28",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "SQL",
+    "Observability"
+   ],
+   "fit": 50,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "DRW",
+   "title": "Trading Systems Engineer - Global Options",
+   "location": "Chicago",
+   "url": "https://job-boards.greenhouse.io/drweng/jobs/8314144",
+   "posted": "2026-10-26",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "SQL",
+    "Observability"
+   ],
+   "fit": 50,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "IMC Trading",
+   "title": "2027 Launchpad Quant Trading Program",
+   "location": "Chicago, United States",
+   "url": "https://job-boards.eu.greenhouse.io/imc/jobs/5040483101",
+   "posted": "2026-12-01",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Machine learning"
+   ],
+   "fit": 50,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "IMC Trading",
+   "title": "2027 Launchpad Software Engineer Program",
+   "location": "Chicago, United States",
+   "url": "https://job-boards.eu.greenhouse.io/imc/jobs/5039502101",
+   "posted": "2026-12-01",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "C++",
+    "Machine learning"
+   ],
+   "fit": 50,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "IMC Trading",
+   "title": "Trader - ETFs",
+   "location": "Chicago, United States; New York, United States",
+   "url": "https://job-boards.eu.greenhouse.io/imc/jobs/5072958101",
+   "posted": "2026-12-21",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Machine learning"
+   ],
+   "fit": 50,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "IMC Trading",
+   "title": "Trader - Equities",
+   "location": "Chicago, United States; New York, United States",
+   "url": "https://job-boards.eu.greenhouse.io/imc/jobs/5072968101",
+   "posted": "2026-12-21",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Machine learning"
+   ],
+   "fit": 50,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "IMC Trading",
+   "title": "Trader - Equity Options",
+   "location": "Chicago, United States; New York, United States",
+   "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4987753101",
+   "posted": "2026-12-21",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Machine learning"
+   ],
+   "fit": 50,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "IMC Trading",
+   "title": "Trader - Index Options",
+   "location": "Chicago, United States; New York, United States",
+   "url": "https://job-boards.eu.greenhouse.io/imc/jobs/5072959101",
+   "posted": "2026-12-21",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Machine learning"
+   ],
+   "fit": 50,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Jane Street",
+   "title": "Machine Learning Researcher",
+   "location": "New York, New York, United States",
+   "url": "https://www.janestreet.com/join-jane-street/apply/8384490002?gh_jid=8384490002",
+   "posted": "2026-07-06",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Machine learning"
+   ],
+   "fit": 50,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Jane Street",
+   "title": "Machine Learning Researcher",
+   "location": "Hong Kong, Hong Kong",
+   "url": "https://www.janestreet.com/join-jane-street/apply/8596771002?gh_jid=8596771002",
+   "posted": "2026-06-22",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Machine learning"
+   ],
+   "fit": 50,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Jane Street",
+   "title": "Machine Learning Researcher",
+   "location": "London, England, United Kingdom",
+   "url": "https://www.janestreet.com/join-jane-street/apply/8594416002?gh_jid=8594416002",
+   "posted": "2026-06-22",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Machine learning"
+   ],
+   "fit": 50,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Jane Street",
+   "title": "Quantitative Trader",
+   "location": "Hong Kong, Hong Kong",
+   "url": "https://www.janestreet.com/join-jane-street/apply/8415898002?gh_jid=8415898002",
+   "posted": "2026-09-09",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Machine learning",
+    "Statistics"
+   ],
+   "fit": 50,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Jane Street",
+   "title": "Quantitative Trader",
+   "location": "London, England, United Kingdom",
+   "url": "https://www.janestreet.com/join-jane-street/apply/8576270002?gh_jid=8576270002",
+   "posted": "2026-08-03",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Machine learning",
+    "Statistics"
+   ],
+   "fit": 50,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Maven Securities",
+   "title": "Trading Systems Engineer - Options Market Making",
+   "location": "Amsterdam",
+   "url": "https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/8401944",
+   "posted": "2026-12-02",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Observability"
+   ],
+   "fit": 50,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Optiver",
+   "title": "Software Engineer",
+   "location": "London, England, United Kingdom",
+   "url": "https://www.optiver.com/join-us/jobs/8565971002/?gh_jid=8565971002",
+   "posted": "2026-05-29",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "C++"
+   ],
+   "fit": 50,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Optiver",
+   "title": "Software Engineer - Agentic SDLC",
+   "location": "New York, New York",
+   "url": "https://www.optiver.com/join-us/jobs/8875482002/?gh_jid=8875482002",
+   "posted": "2026-10-08",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Kubernetes",
+    "LLMs / agents"
+   ],
+   "fit": 50,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Optiver",
+   "title": "Software Engineer - Build Platform",
+   "location": "London, England, United Kingdom",
+   "url": "https://www.optiver.com/join-us/jobs/8693151002/?gh_jid=8693151002",
+   "posted": "2026-08-12",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "C++",
+    "Observability"
+   ],
+   "fit": 50,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Qube Research",
+   "title": "Quantitative Developer - C#",
+   "location": "Hong Kong",
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8961685002",
+   "posted": "2026-11-25",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Backtesting"
+   ],
+   "fit": 50,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Qube Research",
+   "title": "Quantitative Developer - C++",
+   "location": "London",
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8986581002",
+   "posted": "2026-12-15",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "C++"
+   ],
+   "fit": 50,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Qube Research",
+   "title": "Quantitative Developer - Production",
+   "location": "Hong Kong",
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8908075002",
+   "posted": "2026-10-31",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Observability"
+   ],
+   "fit": 50,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Qube Research",
+   "title": "Quantitative Developer - Python",
+   "location": "London",
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8660588002",
+   "posted": "2026-07-31",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Machine learning"
+   ],
+   "fit": 50,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Qube Research",
+   "title": "Software Engineer - Researcher Experience",
+   "location": "Hong Kong",
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8690612002",
+   "posted": "2026-08-07",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "LLMs / agents"
+   ],
+   "fit": 50,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Tower Research",
+   "title": "Software Engineer, Machine Lifecycle",
+   "location": "New York",
+   "url": "https://www.tower-research.com/open-positions/?gh_jid=8099782",
+   "posted": "2026-08-10",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Machine learning"
+   ],
+   "fit": 50,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "vc",
+   "company": "Vencapital",
+   "title": "VC Fellowship, Spring 2027",
+   "location": "Remote, 8 weeks from 8 March",
+   "region": "Remote",
+   "url": "https://www.vencapital.org/fellowship-application",
+   "deadline": "2027-01-04",
+   "posted": null,
+   "years": null,
+   "skills": [],
+   "fit": 50,
+   "note": "You pay for this one: US$2,000 programme cost.",
+   "first_seen": "2026-12-28",
+   "curated": true
+  },
+  {
+   "track": "vc",
+   "company": "Andreessen Horowitz",
+   "title": "Partner 18, Talent, Speedrun",
+   "location": "San Francisco, California, United States",
+   "url": "https://a16z.com/about/jobs/?gh_jid=8199686003",
+   "posted": "2026-11-12",
+   "deadline": null,
+   "years": 3,
+   "region": "Abroad",
+   "skills": [],
+   "fit": 48,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Jane Street",
+   "title": "Trading Desk Coordinator",
+   "location": "London, England, United Kingdom",
+   "url": "https://www.janestreet.com/join-jane-street/apply/8976372002?gh_jid=8976372002",
+   "posted": "2026-12-08",
+   "deadline": null,
+   "years": 3,
+   "region": "Abroad",
+   "skills": [],
+   "fit": 48,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Point72 / Cubist",
+   "title": "Trader, High Yield/Distressed Credit Investment Team",
+   "location": "New York, NY",
+   "url": "https://boards.greenhouse.io/point72/jobs/8790657002?gh_jid=8790657002",
+   "posted": "2026-09-09",
+   "deadline": null,
+   "years": 3,
+   "region": "Abroad",
+   "skills": [],
+   "fit": 48,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Schonfeld",
+   "title": "Macro Trader",
+   "location": "New York, New York, United States",
+   "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8430186",
+   "posted": "2026-12-01",
+   "deadline": null,
+   "years": 3,
+   "region": "Abroad",
+   "skills": [],
+   "fit": 48,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "consulting",
+   "company": "Accenture",
+   "title": "#ACN GN Strategy_CVS Insurance Consultant",
+   "location": "Gurugram",
+   "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Gurugram/XMLNAME--ACN-S-C--GN-Strategy---CVS---Consultant_R00289719",
+   "posted": "2026-11-28",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [],
+   "fit": 46,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "consulting",
+   "company": "Accenture",
+   "title": "#ACN I&P GN - Song - Consultant - Enterprise AI Value Strategy-EVS",
+   "location": "Bengaluru",
+   "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/XMLNAME--ACN-GN---SONG---MT---Gen-AI-Led-Marketing-Reinvention-TMO----Senior-Manager_R00331611",
+   "posted": "2026-11-28",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [],
+   "fit": 46,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "consulting",
+   "company": "Accenture",
+   "title": "#ACN S&C - GN - Strategy - Corporate Strategy & Growth - Consultant",
+   "location": "Gurugram DDC1A NonSTPI",
+   "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Gurugram-DDC1A-NonSTPI/XMLNAME--ACN-S-C-GN-Transaction-Advisory---Japanese-Bilingual---Manager_R00289758",
+   "posted": "2026-11-28",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [],
+   "fit": 46,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "consulting",
+   "company": "Accenture",
+   "title": "#ACN S&C-GN - C&PR- Retail- Consultant",
+   "location": "Bengaluru",
+   "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/XMLNAME--ACN-S-C-GN---C-PR--Retail--Consultant_R00289735",
+   "posted": "2026-11-28",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [],
+   "fit": 46,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "consulting",
+   "company": "Accenture",
+   "title": "#ACN S&C-GN-Strategy- CVS - Consultant",
+   "location": "Gurugram",
+   "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Gurugram/XMLNAME--ACN-S-C-GN-Strategy-Operating-Model---Organization-Design---Consultant_R00289687-35",
+   "posted": "2026-11-28",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [],
+   "fit": 46,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "consulting",
+   "company": "Accenture",
+   "title": "#ACN S&C-GN-Strategy-Transaction Advisory - Consultant",
+   "location": "Gurugram",
+   "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Gurugram/XMLNAME--ACN-S-C-GN-Strategy-Transaction-Advisory---Consultant_R00289684",
+   "posted": "2026-11-28",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [],
+   "fit": 46,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "consulting",
+   "company": "Accenture",
+   "title": "Corporate Strategy Specialist",
+   "location": "Bengaluru",
+   "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Corporate-Strategy-Specialist_14681244-1",
+   "posted": "2026-11-28",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [],
+   "fit": 46,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "consulting",
+   "company": "Accenture",
+   "title": "GCC Advisory Consultant",
+   "location": "Mumbai MDC2B",
+   "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Mumbai-MDC2B/GCC-Advisory-Analyst_R00336838",
+   "posted": "2026-11-28",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [],
+   "fit": 46,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "consulting",
+   "company": "Accenture",
+   "title": "GN - I&E- Transaction Advisory- Consultant",
+   "location": "Mumbai MDC2B",
+   "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Mumbai-MDC2B/GN---I-E--Transaction--Advisory--Consultant_R00322909-1",
+   "posted": "2026-11-28",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [],
+   "fit": 46,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "consulting",
+   "company": "Accenture",
+   "title": "GN - I&E- Transaction Advisory- Consultant",
+   "location": "Mumbai",
+   "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Mumbai/GN---I-E--Transaction--Advisory--Consultant_R00322912-1",
+   "posted": "2026-11-28",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [],
+   "fit": 46,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "consulting",
+   "company": "Accenture",
+   "title": "GN-I&E-Client Value Services - Consultant",
+   "location": "Gurugram",
+   "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Gurugram/GN-I-E-Client-Value-Services---Consultant_R00291020",
+   "posted": "2026-11-28",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [],
+   "fit": 46,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "consulting",
+   "company": "Accenture",
+   "title": "I&P GN - SC&E – Consultant - Enterprise AI Value Strategy-EVS",
+   "location": "Gurugram",
+   "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Gurugram/I-P-GN---SC-E---Consultant---Enterprise-AI-Value-Strategy-EVS_R00358265",
+   "posted": "2026-11-28",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [],
+   "fit": 46,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "consulting",
+   "company": "Accenture",
+   "title": "I&P GN - SC&E – Consultant - Enterprise AI Value Strategy-EVS",
+   "location": "Mumbai",
+   "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Mumbai/I-P-GN---SC-E---Consultant---Enterprise-AI-Value-Strategy-EVS_R00358276",
+   "posted": "2026-11-28",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [],
+   "fit": 46,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "consulting",
+   "company": "Accenture",
+   "title": "I&P GN - SC&E – Consultant - Enterprise AI Value Strategy-EVS",
+   "location": "Bengaluru",
+   "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/I-P-GN---SC-E---Consultant---Enterprise-AI-Value-Strategy-EVS_R00358247-1",
+   "posted": "2026-11-28",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [],
+   "fit": 46,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "consulting",
+   "company": "Accenture",
+   "title": "I&P GN - Song – Consultant - Enterprise AI Value Strategy-EVS",
+   "location": "Bengaluru",
+   "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/I-P-GN---Song---Consultant---Enterprise-AI-Value-Strategy-EVS_R00357633",
+   "posted": "2026-11-28",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [],
+   "fit": 46,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "consulting",
+   "company": "Accenture",
+   "title": "I&P- GN- Talent- Enterprise Operating Model - Consultant",
+   "location": "Mumbai MDC2B",
+   "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Mumbai-MDC2B/I-P--GN--Talent--Enterprise-Operating-Model---Consultant_R00348122",
+   "posted": "2026-11-28",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [],
+   "fit": 46,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "consulting",
+   "company": "Accenture",
+   "title": "IMU - S&C - Supply Chain - Consultant",
+   "location": "Mumbai",
+   "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Mumbai/IMU---S-C---Supply-Chain---Consultant_R00281781",
+   "posted": "2026-11-28",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [],
+   "fit": 46,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "consulting",
+   "company": "Accenture",
+   "title": "IMU FS Banking Consultant",
+   "location": "Mumbai",
+   "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Mumbai/IMU-FS-Banking-Consultant_R00372865",
+   "posted": "2026-11-28",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [],
+   "fit": 46,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "consulting",
+   "company": "Accenture",
+   "title": "IMU Strategy Consultant",
+   "location": "Mumbai",
+   "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Mumbai/IMU-Strategy-Consultant_R00368945",
+   "posted": "2026-11-28",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [],
+   "fit": 46,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "consulting",
+   "company": "Accenture",
+   "title": "SC&E Consultant",
+   "location": "New Delhi",
+   "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/New-Delhi/SC-E-Consultant_R00334417-1",
+   "posted": "2026-11-28",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [],
+   "fit": 46,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "consulting",
+   "company": "Accenture",
+   "title": "Technology Consulting Practitioner",
+   "location": "Bengaluru",
+   "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Technology-Consulting-Practitioner_ATCI-5984026-S2079919-1",
+   "posted": "2026-12-21",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [],
+   "fit": 46,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "consulting",
+   "company": "Accenture",
+   "title": "Technology Consulting Practitioner",
+   "location": "Gurugram",
+   "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Gurugram/Technology-Consulting-Practitioner_ATCI-5984019-S2079797-1",
+   "posted": "2026-12-21",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [],
+   "fit": 46,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "consulting",
+   "company": "Accenture",
+   "title": "Technology Consulting Practitioner",
+   "location": "Pune",
+   "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Pune/Technology-Consulting-Practitioner_ATCI-5984002-S2079798-1",
+   "posted": "2026-12-21",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [],
+   "fit": 46,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "consulting",
+   "company": "Accenture",
+   "title": "Technology Consulting Practitioner",
+   "location": "Ahmedabad",
+   "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Ahmedabad/Technology-Consulting-Practitioner_ATCI-5139436-S1894424",
+   "posted": "2026-11-28",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [],
+   "fit": 46,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "consulting",
+   "company": "Accenture",
+   "title": "Technology Consulting Practitioner",
+   "location": "Mumbai",
+   "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Mumbai/Technology-Consulting-Practitioner_ATCI-5594217-S2025826-1",
+   "posted": "2026-11-28",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [],
+   "fit": 46,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "consulting",
+   "company": "Accenture",
+   "title": "Technology Consulting Practitioner",
+   "location": "Hyderabad",
+   "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Hyderabad/Technology-Consulting-Practitioner_ATCI-5139427-S1894429-1",
+   "posted": "2026-11-28",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [],
+   "fit": 46,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "consulting",
+   "company": "Accenture",
+   "title": "Technology Consulting Practitioner",
+   "location": "Kolkata",
+   "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Kolkata/Technology-Consulting-Practitioner_ATCI-5200360-S1909784-1",
+   "posted": "2026-11-28",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [],
+   "fit": 46,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Adobe",
+   "title": "Forward Deployed Engineer",
+   "location": "Bangalore Bangalore",
+   "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Bangalore/Forward-Deployed-Engineer_R174269",
+   "posted": "2026-12-21",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [],
+   "fit": 46,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Adobe",
+   "title": "Software Development Engineer 3",
+   "location": "Noida Noida",
+   "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Noida/Software-Development-Engineer-3_R173673",
+   "posted": "2026-11-28",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [],
+   "fit": 46,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "consulting",
+   "company": "BCG",
+   "title": "Delivery AI Scientist",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://careers.bcg.com/global/en/job/67934",
+   "posted": "2026-12-09",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [],
+   "fit": 46,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "consulting",
+   "company": "McKinsey",
+   "title": "Junior Associate",
+   "location": "Bengaluru, Chennai, Gurugram, Kolkata, India",
+   "url": "https://www.mckinsey.com/careers/search-jobs/jobs/juniorassociate-20159",
+   "posted": null,
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [],
+   "fit": 46,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Morgan Stanley",
+   "title": "Site Reliability Engineer_Director_Data & Analytics",
+   "location": "Mumbai, India Mumbai India",
+   "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/Mumbai-India/Site-Reliability-Engineer-Director-Data---Analytics_PT-JR046705",
+   "posted": "2026-11-28",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [],
+   "fit": 46,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "NVIDIA",
+   "title": "System Software Engineer",
+   "location": "2 Locations India Bengaluru",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineer_JR2030549",
+   "posted": "2026-11-28",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [],
+   "fit": 46,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "NVIDIA",
+   "title": "System Software Engineer - GPU Profiling Engineer",
+   "location": "2 Locations India Pune",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Pune/System-Software-Engineer---GPU-Profiling-Engineer_JR2031871",
+   "posted": "2026-12-16",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [],
+   "fit": 46,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "NVIDIA",
+   "title": "System Software Engineer - Performance Verification Infrastructure",
+   "location": "India, Bengaluru India Bengaluru",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineer---Performance-Verification-Infrastructure_JR2025205",
+   "posted": "2026-11-28",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [],
+   "fit": 46,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "NVIDIA",
+   "title": "System Software Engineer, GPU Development Tools",
+   "location": "India, Bengaluru India Bengaluru",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineer--GPU-Development-Tools_JR2022682",
+   "posted": "2026-11-28",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [],
+   "fit": 46,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "PayPal",
+   "title": "Software Engineer",
+   "location": "2 Locations Bangalore Karnataka India",
+   "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer_R0139641-1",
+   "posted": "2026-12-23",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [],
+   "fit": 46,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "PayPal",
+   "title": "Software Engineer",
+   "location": "Chennai, Tamil Nadu, India Chennai Tamil Nadu India",
+   "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chennai-Tamil-Nadu-India/Software-Engineer_R0139731",
+   "posted": "2026-12-22",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [],
+   "fit": 46,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "PayPal",
+   "title": "Software Engineer, Fullstack",
+   "location": "Chennai, Tamil Nadu, India Chennai Tamil Nadu India",
+   "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chennai-Tamil-Nadu-India/Software-Engineer--Fullstack_R0139730-1",
+   "posted": "2026-12-17",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [],
+   "fit": 46,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "PayPal",
+   "title": "Software Engineer, iOS",
+   "location": "2 Locations Bangalore Karnataka India",
+   "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer--iOS_R0139495",
+   "posted": "2026-12-17",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [],
+   "fit": 46,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Point72 / Cubist",
+   "title": "Software Engineer, PMRA Systems",
+   "location": "Stamford, CT or New York, NY",
+   "url": "https://boards.greenhouse.io/point72/jobs/8959723002?gh_jid=8959723002",
+   "posted": "2026-11-24",
+   "deadline": null,
+   "years": 4,
+   "region": "Abroad",
+   "skills": [
+    "SQL",
+    "Open source"
+   ],
+   "fit": 46,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "consulting",
+   "company": "PwC",
+   "title": "Associate",
+   "location": "Kolkata DN 57 Kolkata DN 57",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Kolkata-DN-57/Associate_458500WD-2",
+   "posted": "2026-11-28",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [],
+   "fit": 46,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "consulting",
+   "company": "PwC",
+   "title": "Associate",
+   "location": "Mumbai Shivaji Park Mumbai Shivaji Park",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Mumbai-Shivaji-Park/Associate_486102WD-2",
+   "posted": "2026-11-28",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [],
+   "fit": 46,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "consulting",
+   "company": "PwC",
+   "title": "IN_Associate_Telecom Consulting_TMT_Advisory_Gurgaon",
+   "location": "Gurugram 10 C Gurugram 10 C",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Gurugram-10-C/IN-Manager-Telecom-Consulting-TMT-Advisory-Gurugram_588245WD-2",
+   "posted": "2026-11-28",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [],
+   "fit": 46,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "consulting",
+   "company": "PwC",
+   "title": "IN_Senior Associate_Data Analytics / Data Engineering_Digital Integration_Advisory_Gurgaon",
+   "location": "Gurugram Downtown 4 Gurugram Downtown 4",
+   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Gurugram-Downtown-4/IN-Senior-Associate-Data-Analytics---Data-Engineering-Digital-Integration-Advisory-Gurgaon_736120WD-1",
+   "posted": "2026-12-18",
+   "deadline": null,
+   "years": null,
+   "region": "India",
+   "skills": [],
+   "fit": 46,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Qube Research",
+   "title": "Low Latency Market Data Developer - C++",
+   "location": "Hong Kong",
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8544834002",
+   "posted": "2026-05-26",
+   "deadline": null,
+   "years": 4,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "C++"
+   ],
+   "fit": 46,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Akuna Capital",
+   "title": "India Single Stock Options Trader",
+   "location": "Singapore",
+   "url": "https://www.akunacapital.com/careers/job/8384832/?gh_jid=8384832",
+   "posted": "2026-11-12",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Statistics"
+   ],
+   "fit": 45,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Akuna Capital",
+   "title": "Junior Trader",
+   "location": "Chicago",
+   "url": "https://www.akunacapital.com/careers/job/7773141/?gh_jid=7773141",
+   "posted": "2026-07-13",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Statistics"
+   ],
+   "fit": 45,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Akuna Capital",
+   "title": "Trading Sneak Peek Program: August 2027",
+   "location": "Chicago",
+   "url": "https://www.akunacapital.com/careers/job/8011610/?gh_jid=8011610",
+   "posted": "2026-11-19",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Statistics"
+   ],
+   "fit": 45,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Akuna Capital",
+   "title": "Trading Sneak Peek Program: January 2027",
+   "location": "Chicago",
+   "url": "https://www.akunacapital.com/careers/job/8011500/?gh_jid=8011500",
+   "posted": "2026-11-19",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Statistics"
+   ],
+   "fit": 45,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Akuna Capital",
+   "title": "Trading Sneak Peek Program: May 2027 (Reaching Women+)",
+   "location": "Chicago",
+   "url": "https://www.akunacapital.com/careers/job/8011686/?gh_jid=8011686",
+   "posted": "2026-11-19",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Statistics"
+   ],
+   "fit": 45,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "DRW",
+   "title": "Discover DRW Trading",
+   "location": "Chicago",
+   "url": "https://job-boards.greenhouse.io/drweng/jobs/8470757",
+   "posted": "2026-12-14",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Statistics"
+   ],
+   "fit": 45,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "DRW",
+   "title": "Discover DRW Trading - Singapore",
+   "location": "Singapore",
+   "url": "https://job-boards.greenhouse.io/drweng/jobs/8474234",
+   "posted": "2026-12-14",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Statistics"
+   ],
+   "fit": 45,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "DRW",
+   "title": "Equity Index Options Trader",
+   "location": "London",
+   "url": "https://job-boards.greenhouse.io/drweng/jobs/8392316",
+   "posted": "2026-11-18",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Statistics"
+   ],
+   "fit": 45,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "DRW",
+   "title": "Software Engineer (Commodities Data Team)",
+   "location": "London",
+   "url": "https://job-boards.greenhouse.io/drweng/jobs/8124601",
+   "posted": "2026-08-14",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python"
+   ],
+   "fit": 45,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "DRW",
+   "title": "US Equity Index Options Trader",
+   "location": "chicago",
+   "url": "https://job-boards.greenhouse.io/drweng/jobs/8079147",
+   "posted": "2026-07-24",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Observability"
+   ],
+   "fit": 45,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Jane Street",
+   "title": "LLM Researcher",
+   "location": "New York, New York, United States",
+   "url": "https://www.janestreet.com/join-jane-street/apply/8964330002?gh_jid=8964330002",
+   "posted": "2026-11-30",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "LLMs / agents"
+   ],
+   "fit": 45,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Jane Street",
+   "title": "LLM Researcher",
+   "location": "London, England, United Kingdom",
+   "url": "https://www.janestreet.com/join-jane-street/apply/8964333002?gh_jid=8964333002",
+   "posted": "2026-11-30",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "LLMs / agents"
+   ],
+   "fit": 45,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Jane Street",
+   "title": "Machine Learning Engineer",
+   "location": "London, England, United Kingdom",
+   "url": "https://www.janestreet.com/join-jane-street/apply/8648474002?gh_jid=8648474002",
+   "posted": "2026-08-03",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Machine learning"
+   ],
+   "fit": 45,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Jane Street",
+   "title": "Machine Learning Engineer",
+   "location": "New York, New York, United States",
+   "url": "https://www.janestreet.com/join-jane-street/apply/8611307002?gh_jid=8611307002",
+   "posted": "2026-07-06",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Machine learning"
+   ],
+   "fit": 45,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Jane Street",
+   "title": "Software Engineer",
+   "location": "New York, New York, United States",
+   "url": "https://www.janestreet.com/join-jane-street/apply/8599644002?gh_jid=8599644002",
+   "posted": "2026-07-06",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python"
+   ],
+   "fit": 45,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Okta",
+   "title": "Senior Software Engineer",
+   "location": "Bengaluru, India",
+   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8039085",
+   "posted": "2026-08-04",
+   "deadline": null,
+   "years": 4,
+   "region": "India",
+   "skills": [
+    "Python",
+    "LLMs / agents",
+    "Machine learning"
+   ],
+   "fit": 45,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Optiver",
+   "title": "QuantFocus: Performance Research (2027)",
+   "location": "Chicago, Illinois, United States",
+   "url": "https://www.optiver.com/join-us/jobs/8948242002/?gh_jid=8948242002",
+   "posted": "2026-12-04",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Statistics"
+   ],
+   "fit": 45,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Optiver",
+   "title": "Software engineer - Real-Time Pricing",
+   "location": "Amsterdam, North Holland, Netherlands",
+   "url": "https://www.optiver.com/join-us/jobs/8644425002/?gh_jid=8644425002",
+   "posted": "2026-07-22",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "C++"
+   ],
+   "fit": 45,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Qube Research",
+   "title": "Software Engineer – Site Reliability Engineering",
+   "location": "Amsterdam",
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8852110002",
+   "posted": "2026-10-02",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Observability"
+   ],
+   "fit": 45,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "vc",
+   "company": "a16z",
+   "title": "Forward Deployed Engineer Fellowship",
+   "location": "San Francisco / New York",
+   "region": "Abroad",
+   "url": "https://build.a16z.com/fellowships/fde",
+   "deadline": "2026-12-31",
+   "deadline_unofficial": true,
+   "posted": null,
+   "years": null,
+   "skills": [
+    "LLMs / agents"
+   ],
+   "fit": 45,
+   "note": "In-person events in the US. The deadline comes from third-party sites, not the official page.",
+   "first_seen": "2026-12-28",
+   "curated": true
+  },
+  {
+   "track": "consulting",
+   "company": "McKinsey",
+   "title": "Specialist - Strategy and Operations",
+   "location": "Gurugram, Mumbai, India",
+   "url": "https://www.mckinsey.com/careers/search-jobs/jobs/specialist-strategyandoperations-112485",
+   "posted": null,
+   "deadline": null,
+   "years": 4,
+   "region": "India",
+   "skills": [],
+   "fit": 42,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Zscaler",
+   "title": "Sr. Software Development Engineer (Backend Dev - C)",
+   "location": "Bangalore, IND",
+   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5271582007",
+   "posted": "2026-11-11",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [],
+   "fit": 42,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "vc",
+   "company": "Andreessen Horowitz",
+   "title": "Partner 18, Product Manager, Global Partnerships",
+   "location": "San Francisco, California, United States",
+   "url": "https://a16z.com/about/jobs/?gh_jid=8196955003",
+   "posted": "2026-11-05",
+   "deadline": null,
+   "years": 4,
+   "region": "Abroad",
+   "skills": [
+    "Databricks"
+   ],
+   "fit": 41,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Jump Trading",
+   "title": "Software Engineer | UI Platform",
+   "location": "Chicago",
+   "url": "https://www.jumptrading.com/hr/job?gh_jid=8499282",
+   "posted": "2026-12-17",
+   "deadline": null,
+   "years": 4,
+   "region": "Abroad",
+   "skills": [
+    "Kubernetes"
+   ],
+   "fit": 41,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "vc",
+   "company": "Bombellii Ventures",
+   "title": "Venture Fellowship 2027–2028",
+   "location": "Check on site",
+   "region": "Abroad",
+   "url": "https://bombellii.ventures/team/fellowship/",
+   "deadline": "2027-01-29",
+   "posted": null,
+   "years": null,
+   "skills": [],
+   "fit": 40,
+   "note": "Built around an academic year. Confirm that working professionals are eligible.",
+   "first_seen": "2026-12-28",
+   "curated": true
+  },
+  {
+   "track": "quant",
+   "company": "Jane Street",
+   "title": "Trading Desk Operations Engineer",
+   "location": "London, England, United Kingdom",
+   "url": "https://www.janestreet.com/join-jane-street/apply/8782247002?gh_jid=8782247002",
+   "posted": "2026-09-04",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [],
+   "fit": 40,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Jane Street",
+   "title": "Trading Desk Operations Engineer",
+   "location": "Hong Kong, Hong Kong",
+   "url": "https://www.janestreet.com/join-jane-street/apply/8759009002?gh_jid=8759009002",
+   "posted": "2026-09-01",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [],
+   "fit": 40,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Jane Street",
+   "title": "Trading Desk Operations Engineer",
+   "location": "New York, New York, United States",
+   "url": "https://www.janestreet.com/join-jane-street/apply/8621450002?gh_jid=8621450002",
+   "posted": "2026-07-07",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [],
+   "fit": 40,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Maven Securities",
+   "title": "UI Developer - Options Market Making",
+   "location": "Chicago",
+   "url": "https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/7870430",
+   "posted": "2026-05-08",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [],
+   "fit": 40,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Optiver",
+   "title": "FutureFocus: Quants 2027",
+   "location": "Chicago, Illinois, United States",
+   "url": "https://www.optiver.com/join-us/jobs/8843445002/?gh_jid=8843445002",
+   "posted": "2026-11-20",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [],
+   "fit": 40,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Optiver",
+   "title": "FutureFocus: Quants 2027",
+   "location": "Amsterdam, North Holland, Netherlands",
+   "url": "https://www.optiver.com/join-us/jobs/8745619002/?gh_jid=8745619002",
+   "posted": "2026-09-28",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [],
+   "fit": 40,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Point72 / Cubist",
+   "title": "Canvas Fundamental Researcher",
+   "location": "Singapore",
+   "url": "https://boards.greenhouse.io/point72/jobs/8545515002?gh_jid=8545515002",
+   "posted": "2026-05-12",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [],
+   "fit": 40,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Point72 / Cubist",
+   "title": "Quantitative Analyst, PCAT",
+   "location": "Hong Kong",
+   "url": "https://boards.greenhouse.io/point72/jobs/8946758002?gh_jid=8946758002",
+   "posted": "2026-11-17",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [],
+   "fit": 40,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Virtu",
+   "title": "Software Engineer - Desktop Frontend Developer (C#)",
+   "location": "New York",
+   "url": "https://job-boards.greenhouse.io/virtu/jobs/8516902002",
+   "posted": "2026-05-04",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [],
+   "fit": 40,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "DRW",
+   "title": "Senior Software Engineer, Low Latency",
+   "location": "Singapore",
+   "url": "https://job-boards.greenhouse.io/drweng/jobs/8246711",
+   "posted": "2026-10-01",
+   "deadline": null,
+   "years": 4,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "C++",
+    "Distributed systems"
+   ],
+   "fit": 39,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "DRW",
+   "title": "Senior Software Engineer, Options Execution",
+   "location": "Chicago, New York",
+   "url": "https://job-boards.greenhouse.io/drweng/jobs/8306406",
+   "posted": "2026-10-21",
+   "deadline": null,
+   "years": 4,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "C++",
+    "Distributed systems"
+   ],
+   "fit": 39,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "vc",
+   "company": "Bessemer",
+   "title": "Senior Associate, Growth Investing",
+   "location": "San Francisco, California, United States",
+   "url": "https://job-boards.greenhouse.io/bessemerventurepartners/jobs/4716326005",
+   "posted": "2026-07-20",
+   "deadline": null,
+   "years": 3,
+   "region": "Abroad",
+   "skills": [],
+   "fit": 36,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "vc",
+   "company": "Kauffman Fellows",
+   "title": "KF 32: two-year venture capital leadership programme",
+   "location": "Global",
+   "region": "Abroad",
+   "url": "https://www.kauffmanfellows.org/program/application-details",
+   "deadline": "2027-01-11",
+   "posted": null,
+   "years": null,
+   "skills": [],
+   "fit": 35,
+   "note": "US$300 application fee. Generally suits people already working in venture, so check eligibility first.",
+   "first_seen": "2026-12-28",
+   "curated": true
+  },
+  {
+   "track": "consulting",
+   "company": "McKinsey",
+   "title": "Senior Delivery Consultant",
+   "location": "Bengaluru, Chennai, Gurugram, Kolkata, India",
+   "url": "https://www.mckinsey.com/careers/search-jobs/jobs/seniordeliveryconsultant-111671",
+   "posted": null,
+   "deadline": null,
+   "years": 4,
+   "region": "India",
+   "skills": [],
+   "fit": 30,
+   "first_seen": "2026-12-28"
+  }
+ ]
+}
