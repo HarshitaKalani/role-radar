@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-28T09:44:00+00:00",
+ "updated": "2026-12-28T23:26:00+00:00",
  "sources": 90,
- "failed": [],
+ "failed": [
+  "NVIDIA",
+  "PayPal",
+  "Mastercard",
+  "BlackRock",
+  "Morgan Stanley",
+  "PwC",
+  "Accenture"
+ ],
  "jobs": [
   {
    "track": "sde",
@@ -851,25 +859,6 @@
   },
   {
    "track": "quant",
-   "company": "AQR",
-   "title": "Engineering - Quant Research Development - PI Analytics- Analyst",
-   "location": "Bengaluru",
-   "url": "https://careers.aqr.com/jobs?gh_jid=8432928&gh_jid=8432928",
-   "posted": "2026-12-01",
-   "deadline": null,
-   "years": 1,
-   "region": "India",
-   "skills": [
-    "Python",
-    "SQL",
-    "Distributed systems",
-    "Observability"
-   ],
-   "fit": 78,
-   "first_seen": "2026-12-28"
-  },
-  {
-   "track": "quant",
    "company": "Akuna Capital",
    "title": "Quantitative Researcher - Strategy Research, Options Trading",
    "location": "Chicago, IL",
@@ -1098,26 +1087,6 @@
    "region": "India",
    "skills": [
     "Streaming / video"
-   ],
-   "fit": 77,
-   "first_seen": "2026-12-28"
-  },
-  {
-   "track": "quant",
-   "company": "IMC Trading",
-   "title": "Trading Site Reliability Engineer",
-   "location": "London, United Kingdom",
-   "url": "https://job-boards.eu.greenhouse.io/imc/jobs/5048625101",
-   "posted": "2026-12-11",
-   "deadline": null,
-   "years": 2,
-   "region": "Abroad",
-   "skills": [
-    "Python",
-    "Kubernetes",
-    "LLMs / agents",
-    "Machine learning",
-    "Open source"
    ],
    "fit": 77,
    "first_seen": "2026-12-28"
@@ -1796,8 +1765,8 @@
    "company": "MongoDB",
    "title": "Software Engineer 3, Enterprise Advanced",
    "location": "Gurugram",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8208074",
-   "posted": "2026-09-24",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8358109",
+   "posted": "2026-12-28",
    "deadline": null,
    "years": 4,
    "region": "India",
@@ -2206,6 +2175,22 @@
    "location": "Bengaluru, Karnataka, IND",
    "url": "https://www.amazon.jobs/en/jobs/10612729/sde-ii-seller-fulfillment-technology-international-fba-team",
    "posted": "2026-12-01",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "Distributed systems"
+   ],
+   "fit": 67,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Amazon",
+   "title": "Software Development Engineer - II",
+   "location": "Hyderabad, Telangana, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10637688/software-development-engineer-ii",
+   "posted": "2026-12-28",
    "deadline": null,
    "years": 3,
    "region": "India",
@@ -4271,6 +4256,24 @@
   },
   {
    "track": "quant",
+   "company": "Akuna Capital",
+   "title": "Junior Quantitative Researcher",
+   "location": "Chicago, IL",
+   "url": "https://www.akunacapital.com/careers/job/8036541/?gh_jid=8036541",
+   "posted": "2026-07-13",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Machine learning",
+    "Statistics"
+   ],
+   "fit": 55,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
    "company": "DRW",
    "title": "Associate, Global Trading Operations",
    "location": "Chicago",
@@ -4722,8 +4725,8 @@
    "track": "quant",
    "company": "Optiver",
    "title": "Institutional Trader",
-   "location": "London, England, United Kingdom",
-   "url": "https://www.optiver.com/join-us/jobs/8998790002/?gh_jid=8998790002",
+   "location": "Amsterdam, North Holland, Netherlands",
+   "url": "https://www.optiver.com/join-us/jobs/8998789002/?gh_jid=8998789002",
    "posted": "2026-12-23",
    "deadline": null,
    "years": 2,
@@ -4736,8 +4739,8 @@
    "track": "quant",
    "company": "Optiver",
    "title": "Institutional Trader",
-   "location": "Amsterdam, North Holland, Netherlands",
-   "url": "https://www.optiver.com/join-us/jobs/8998789002/?gh_jid=8998789002",
+   "location": "London, England, United Kingdom",
+   "url": "https://www.optiver.com/join-us/jobs/8998790002/?gh_jid=8998790002",
    "posted": "2026-12-23",
    "deadline": null,
    "years": 2,
@@ -4791,22 +4794,6 @@
     "Python",
     "C++",
     "SQL"
-   ],
-   "fit": 51,
-   "first_seen": "2026-12-28"
-  },
-  {
-   "track": "ai",
-   "company": "BCG",
-   "title": "Delivery AI Data Engineer",
-   "location": "Gurgaon, Haryana, India",
-   "url": "https://careers.bcg.com/global/en/job/69551",
-   "posted": "2026-12-07",
-   "deadline": null,
-   "years": null,
-   "region": "India",
-   "skills": [
-    "LLMs / agents"
    ],
    "fit": 51,
    "first_seen": "2026-12-28"
@@ -5134,8 +5121,8 @@
    "track": "quant",
    "company": "Jane Street",
    "title": "Machine Learning Researcher",
-   "location": "Hong Kong, Hong Kong",
-   "url": "https://www.janestreet.com/join-jane-street/apply/8596771002?gh_jid=8596771002",
+   "location": "London, England, United Kingdom",
+   "url": "https://www.janestreet.com/join-jane-street/apply/8594416002?gh_jid=8594416002",
    "posted": "2026-06-22",
    "deadline": null,
    "years": null,
@@ -5151,8 +5138,8 @@
    "track": "quant",
    "company": "Jane Street",
    "title": "Machine Learning Researcher",
-   "location": "London, England, United Kingdom",
-   "url": "https://www.janestreet.com/join-jane-street/apply/8594416002?gh_jid=8594416002",
+   "location": "Hong Kong, Hong Kong",
+   "url": "https://www.janestreet.com/join-jane-street/apply/8596771002?gh_jid=8596771002",
    "posted": "2026-06-22",
    "deadline": null,
    "years": null,
@@ -5741,20 +5728,6 @@
    "location": "Kolkata",
    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Kolkata/Technology-Consulting-Practitioner_ATCI-5200360-S1909784-1",
    "posted": "2026-11-28",
-   "deadline": null,
-   "years": null,
-   "region": "India",
-   "skills": [],
-   "fit": 46,
-   "first_seen": "2026-12-28"
-  },
-  {
-   "track": "ai",
-   "company": "BCG",
-   "title": "Delivery AI Scientist",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://careers.bcg.com/global/en/job/67934",
-   "posted": "2026-12-09",
    "deadline": null,
    "years": null,
    "region": "India",
@@ -6428,20 +6401,6 @@
    "location": "Hong Kong",
    "url": "https://boards.greenhouse.io/point72/jobs/8946758002?gh_jid=8946758002",
    "posted": "2026-11-17",
-   "deadline": null,
-   "years": null,
-   "region": "Abroad",
-   "skills": [],
-   "fit": 40,
-   "first_seen": "2026-12-28"
-  },
-  {
-   "track": "quant",
-   "company": "Virtu",
-   "title": "Software Engineer - Desktop Frontend Developer (C#)",
-   "location": "New York",
-   "url": "https://job-boards.greenhouse.io/virtu/jobs/8516902002",
-   "posted": "2026-05-04",
    "deadline": null,
    "years": null,
    "region": "Abroad",

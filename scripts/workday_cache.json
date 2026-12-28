@@ -381,22 +381,5 @@ null,
 ],
 "location": "Mumbai Shivaji Park",
 "posted": "2025-08-11"
-},
-"https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/MTS-SMTS-LMTS--Software-Engineer_JR345413": {
-"deadline": "2026-12-29",
-"facts": [
-5,
-[
-"Python",
-"Go",
-"AWS",
-"GCP",
-"LLMs / agents",
-"Distributed systems",
-"Observability"
-]
-],
-"location": "India - Hyderabad",
-"posted": "2026-12-28"
 }
 }
