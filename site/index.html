@@ -39,10 +39,11 @@ button,select,input{font:inherit;color:inherit}
 .plainbtn{background:none;border:0;padding:4px 0;color:var(--acc);text-decoration:underline;cursor:pointer;font-size:13px}
 :focus-visible{outline:2px solid var(--acc);outline-offset:2px}footer{padding:24px 0 48px}
 @media(max-width:640px){.job{grid-template-columns:44px 1fr}.act{grid-column:1/-1;grid-row:auto;flex-direction:row;width:auto;margin-top:8px}.act>*{flex:1}.filters select{flex:1 1 45%;min-width:0}}
+.nav{display:flex;gap:16px;width:100%;margin-top:6px;font-size:14px}.nav [aria-current]{color:var(--ink);font-weight:600;text-decoration:none}
 </style>
 </head>
 <body>
-<header><h1>Role Radar</h1><div class="mute" id="fresh">Loading openings…</div></header>
+<header><h1>Role Radar</h1><div class="mute" id="fresh">Loading openings…</div><nav class="nav" aria-label="Pages"><a href="./" aria-current="page">Jobs</a><a href="conferences.html">Conferences</a></nav></header>
 <main>
 <section id="dueSec" hidden><h2>Closing soon</h2><div class="dues" id="dues"></div></section>
 <div class="tabs" id="tabs"></div>
