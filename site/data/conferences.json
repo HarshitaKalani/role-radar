@@ -255,6 +255,78 @@
    "topic": "AI and web development",
    "fit": 75,
    "url": "https://sessionize.com/dawn-conferences-2027/"
+  },
+  {
+   "name": "Code Europe AI",
+   "start": "2027-04-21",
+   "end": "2027-04-22",
+   "where": "Warsaw, Poland",
+   "closes": "2027-03-14T23:59:00+01:00",
+   "cover": "full",
+   "flights": "Covered for on-site speakers",
+   "hotel": "Covered for on-site speakers",
+   "note": "Day 1 is online. Overlaps QA&TEST Safety and PyCon DE.",
+   "topic": "AI evaluation and observability",
+   "fit": 88,
+   "url": "https://codeeurope.pl/cfp"
+  },
+  {
+   "name": "QA&TEST Safety & Cybersecurity",
+   "start": "2027-04-21",
+   "end": "2027-04-22",
+   "where": "Madrid, Spain",
+   "closes": "2027-01-15T23:59:00+01:00",
+   "cover": "full",
+   "flights": "A contribution, amount not stated",
+   "hotel": "Part of the same contribution; you book it yourself",
+   "note": "A 3 to 5 minute video is recommended. Overlaps Code Europe AI and PyCon DE.",
+   "topic": "Testing critical systems",
+   "fit": 55,
+   "url": "https://safety.qatest.org/call-for-papers-2027/?lang=en"
+  },
+  {
+   "name": "LDX3 London",
+   "start": "2027-06-28",
+   "end": "2027-06-29",
+   "where": "London, UK",
+   "closes": "2027-01-20T23:59:00+00:00",
+   "cover": "full",
+   "flights": "Economy travel, if you need it",
+   "hotel": "Up to 2 nights",
+   "note": "Needs an account and a UK visa. They can send an invitation letter.",
+   "topic": "Engineering leadership",
+   "fit": 75,
+   "url": "https://appv2-eu.sessionboard.com/submit/ldx3-london-2027/8a365ecc-787e-4d53-aae0-c6eb9793b78d",
+   "info": "https://leaddev.com/get-involved"
+  },
+  {
+   "name": "GeeCON",
+   "start": "2027-05-13",
+   "end": "2027-05-14",
+   "where": "Kraków, Poland",
+   "closes": "2027-01-29T23:59:00+01:00",
+   "cover": "ask",
+   "flights": "Some travel costs, case by case",
+   "hotel": "Not stated",
+   "note": "Needs a photo.",
+   "topic": "Software engineering",
+   "fit": 70,
+   "url": "https://cfp.geecon.org/"
+  },
+  {
+   "name": "foss-north",
+   "start": "2027-04-19",
+   "end": "2027-04-20",
+   "where": "Gothenburg, Sweden",
+   "closes": "2027-02-15T23:59:00+01:00",
+   "cover": "full",
+   "flights": "Up to €300",
+   "hotel": "Covered",
+   "note": "The travel limit may not cover a long flight. Overlaps PyCon DE.",
+   "topic": "Open source",
+   "fit": 80,
+   "url": "https://foss-north.se/events/2027/callforpapers/",
+   "info": "https://foss-north.se/2027/contribute.html"
   }
  ]
 }
