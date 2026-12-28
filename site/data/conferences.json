@@ -51,7 +51,7 @@
    "cover": "full",
    "flights": "Up to $1,000 international",
    "hotel": "3 nights",
-   "note": "Needs a short video and a US visa. The audience is mostly web developers.",
+   "note": "Needs a 2-minute video and a US visa. The audience is mostly web developers.",
    "topic": "AI agents",
    "fit": 60,
    "url": "https://cfp.cascadiajs.com/"
@@ -195,7 +195,7 @@
    "cover": "ask",
    "flights": "Best effort",
    "hotel": "Best effort",
-   "note": "Email your travel request to the organisers before the call closes.",
+   "note": "Needs a video of about 1 minute. Email your travel request to the organisers before the call closes.",
    "topic": "AI agents",
    "fit": 75,
    "url": "https://sessionize.com/ai-native-devcon-ldn-2027/"
@@ -213,6 +213,48 @@
    "topic": "AI agents",
    "fit": 85,
    "url": "https://sessionize.com/devtalks-romania-2027/"
+  },
+  {
+   "name": "Techorama Belgium",
+   "start": "2027-05-03",
+   "end": "2027-05-05",
+   "where": "Antwerp, Belgium",
+   "closes": "2027-01-29T10:00:00+01:00",
+   "cover": "full",
+   "flights": "Covered, booked by the organisers",
+   "hotel": "Covered, nights depend on where you travel from",
+   "note": "Up to 5 talks each. They want stories from production.",
+   "topic": "Observability and AI agents",
+   "fit": 88,
+   "url": "https://sessionize.com/techorama-2027-belgium/"
+  },
+  {
+   "name": "NDC Oslo",
+   "start": "2027-05-31",
+   "end": "2027-06-04",
+   "where": "Oslo, Norway",
+   "closes": "2027-01-17T23:59:00+01:00",
+   "cover": "full",
+   "flights": "Covered for non-local speakers",
+   "hotel": "Covered for non-local speakers",
+   "note": "Not covered for lightning talks or co-speakers. Overlaps Data Mesh Live, NTD and PyCon Italia.",
+   "topic": "AI agents and SRE",
+   "fit": 84,
+   "url": "https://sessionize.com/ndc-oslo-2027/"
+  },
+  {
+   "name": "Dawn Conferences",
+   "start": "2027-03-16",
+   "end": "2027-03-19",
+   "where": "Amsterdam, Netherlands",
+   "closes": "2026-12-18T23:59:00+01:00",
+   "cover": "full",
+   "flights": "Covered, booked through their travel agent",
+   "hotel": "2 nights from outside the Netherlands",
+   "note": "Includes the Dutch AI Conference.",
+   "topic": "AI and web development",
+   "fit": 75,
+   "url": "https://sessionize.com/dawn-conferences-2027/"
   }
  ]
 }
