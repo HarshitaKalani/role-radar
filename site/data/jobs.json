@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-28T23:26:00+00:00",
+ "updated": "2026-12-29T08:26:25+00:00",
  "sources": 90,
  "failed": [
   "NVIDIA",
-  "PayPal",
+  "Adobe",
   "Mastercard",
   "BlackRock",
   "Morgan Stanley",
@@ -242,27 +242,6 @@
     "Statistics",
     "SQL",
     "Observability"
-   ],
-   "fit": 88,
-   "first_seen": "2026-12-28"
-  },
-  {
-   "track": "sde",
-   "company": "MongoDB",
-   "title": "Software Engineer 3 - Enterprise Architecture",
-   "location": "Gurugram",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8221290",
-   "posted": "2026-09-28",
-   "deadline": null,
-   "years": 2,
-   "region": "India",
-   "skills": [
-    "Python",
-    "Go",
-    "Kubernetes",
-    "AWS",
-    "GCP",
-    "LLMs / agents"
    ],
    "fit": 88,
    "first_seen": "2026-12-28"
@@ -765,6 +744,28 @@
   },
   {
    "track": "sde",
+   "company": "Salesforce",
+   "title": "Software Engineering, MTS (Backend)",
+   "location": "India - Hyderabad",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Software-Engineering--MTS--Backend---Infra-_JR350272",
+   "posted": "2026-12-29",
+   "deadline": "2026-12-30",
+   "years": null,
+   "region": "India",
+   "skills": [
+    "Python",
+    "Kafka",
+    "Kubernetes",
+    "AWS",
+    "GCP",
+    "LLMs / agents",
+    "SQL"
+   ],
+   "fit": 81,
+   "first_seen": "2026-12-29"
+  },
+  {
+   "track": "sde",
    "company": "Amazon",
    "title": "Software Development Engineer II, Prime Video Sports",
    "location": "Bengaluru, Karnataka, IND",
@@ -895,44 +896,6 @@
     "Compilers",
     "Distributed systems",
     "Open source"
-   ],
-   "fit": 78,
-   "first_seen": "2026-12-28"
-  },
-  {
-   "track": "sde",
-   "company": "PayPal",
-   "title": "Software Engineer",
-   "location": "Bangalore, Karnataka, India",
-   "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer_R0139641-1",
-   "posted": "2026-12-23",
-   "deadline": null,
-   "years": 1,
-   "region": "India",
-   "skills": [
-    "Python",
-    "GCP",
-    "SQL",
-    "Distributed systems"
-   ],
-   "fit": 78,
-   "first_seen": "2026-12-28"
-  },
-  {
-   "track": "sde",
-   "company": "PayPal",
-   "title": "Software Engineer",
-   "location": "Chennai, Tamil Nadu, India",
-   "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chennai-Tamil-Nadu-India/Software-Engineer_R0139731",
-   "posted": "2026-12-22",
-   "deadline": "2026-12-29",
-   "years": 1,
-   "region": "India",
-   "skills": [
-    "Kubernetes",
-    "AWS",
-    "SQL",
-    "Distributed systems"
    ],
    "fit": 78,
    "first_seen": "2026-12-28"
@@ -1194,6 +1157,28 @@
    ],
    "fit": 77,
    "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "Zscaler",
+   "title": "Sr. Site Reliability Engineer (Linux/Network Troubleshooting/Automation)",
+   "location": "Bangalore, IND",
+   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5324348007",
+   "posted": "2026-12-29",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "Python",
+    "Go",
+    "Kubernetes",
+    "AWS",
+    "SQL",
+    "Distributed systems",
+    "Observability"
+   ],
+   "fit": 77,
+   "first_seen": "2026-12-29"
   },
   {
    "track": "sde",
@@ -5121,8 +5106,8 @@
    "track": "quant",
    "company": "Jane Street",
    "title": "Machine Learning Researcher",
-   "location": "London, England, United Kingdom",
-   "url": "https://www.janestreet.com/join-jane-street/apply/8594416002?gh_jid=8594416002",
+   "location": "Hong Kong, Hong Kong",
+   "url": "https://www.janestreet.com/join-jane-street/apply/8596771002?gh_jid=8596771002",
    "posted": "2026-06-22",
    "deadline": null,
    "years": null,
@@ -5138,8 +5123,8 @@
    "track": "quant",
    "company": "Jane Street",
    "title": "Machine Learning Researcher",
-   "location": "Hong Kong, Hong Kong",
-   "url": "https://www.janestreet.com/join-jane-street/apply/8596771002?gh_jid=8596771002",
+   "location": "London, England, United Kingdom",
+   "url": "https://www.janestreet.com/join-jane-street/apply/8594416002?gh_jid=8594416002",
    "posted": "2026-06-22",
    "deadline": null,
    "years": null,

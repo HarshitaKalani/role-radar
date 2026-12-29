@@ -283,20 +283,6 @@ null,
 "location": "Bangalore, Karnataka, India",
 "posted": "2026-12-17"
 },
-"https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer_R0139641-1": {
-"deadline": null,
-"facts": [
-1,
-[
-"Python",
-"GCP",
-"SQL",
-"Distributed systems"
-]
-],
-"location": "Bangalore, Karnataka, India",
-"posted": "2026-12-23"
-},
 "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Sr-Machine-Learning-Engineer_R0139222": {
 "deadline": null,
 "facts": [
@@ -359,20 +345,6 @@ null,
 "location": "Chennai, Tamil Nadu, India",
 "posted": "2026-12-02"
 },
-"https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chennai-Tamil-Nadu-India/Software-Engineer_R0139731": {
-"deadline": "2026-12-29",
-"facts": [
-1,
-[
-"Kubernetes",
-"AWS",
-"SQL",
-"Distributed systems"
-]
-],
-"location": "Chennai, Tamil Nadu, India",
-"posted": "2026-12-22"
-},
 "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Mumbai-Shivaji-Park/IN-Associate--Chemicals-Fuels---Resources-Advisory-Mumbai_640890WD": {
 "deadline": null,
 "facts": [
@@ -381,5 +353,40 @@ null,
 ],
 "location": "Mumbai Shivaji Park",
 "posted": "2025-08-11"
+},
+"https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/MTS-SMTS-LMTS--Software-Engineer_JR345413": {
+"deadline": "2026-12-30",
+"facts": [
+5,
+[
+"Python",
+"Go",
+"AWS",
+"GCP",
+"LLMs / agents",
+"Distributed systems",
+"Observability"
+]
+],
+"location": "India - Hyderabad",
+"posted": "2026-12-29"
+},
+"https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Software-Engineering--MTS--Backend---Infra-_JR350272": {
+"deadline": "2026-12-30",
+"facts": [
+null,
+[
+"Python",
+"Kafka",
+"Kubernetes",
+"AWS",
+"GCP",
+"LLMs / agents",
+"SQL",
+"Distributed systems"
+]
+],
+"location": "India - Hyderabad",
+"posted": "2026-12-29"
 }
 }
