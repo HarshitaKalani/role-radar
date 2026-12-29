@@ -1,9 +1,8 @@
 {
- "updated": "2026-12-29T08:26:25+00:00",
+ "updated": "2026-12-29T20:53:34+00:00",
  "sources": 90,
  "failed": [
-  "NVIDIA",
-  "Adobe",
+  "PayPal",
   "Mastercard",
   "BlackRock",
   "Morgan Stanley",
@@ -744,28 +743,6 @@
   },
   {
    "track": "sde",
-   "company": "Salesforce",
-   "title": "Software Engineering, MTS (Backend)",
-   "location": "India - Hyderabad",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Software-Engineering--MTS--Backend---Infra-_JR350272",
-   "posted": "2026-12-29",
-   "deadline": "2026-12-30",
-   "years": null,
-   "region": "India",
-   "skills": [
-    "Python",
-    "Kafka",
-    "Kubernetes",
-    "AWS",
-    "GCP",
-    "LLMs / agents",
-    "SQL"
-   ],
-   "fit": 81,
-   "first_seen": "2026-12-29"
-  },
-  {
-   "track": "sde",
    "company": "Amazon",
    "title": "Software Development Engineer II, Prime Video Sports",
    "location": "Bengaluru, Karnataka, IND",
@@ -853,6 +830,26 @@
     "Kubernetes",
     "Machine learning",
     "Distributed systems",
+    "Observability"
+   ],
+   "fit": 79,
+   "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "NVIDIA",
+   "title": "System Software Engineer - Performance Verification Infrastructure",
+   "location": "India, Bengaluru",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineer---Performance-Verification-Infrastructure_JR2025205",
+   "posted": "2026-09-09",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "Python",
+    "C++",
+    "Kubernetes",
+    "SQL",
     "Observability"
    ],
    "fit": 79,
@@ -4122,6 +4119,24 @@
    "first_seen": "2026-12-28"
   },
   {
+   "track": "sde",
+   "company": "NVIDIA",
+   "title": "System Software Engineer - GPU Profiling Engineer",
+   "location": "India, Pune",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Pune/System-Software-Engineer---GPU-Profiling-Engineer_JR2031871",
+   "posted": "2026-12-16",
+   "deadline": null,
+   "years": 4,
+   "region": "India",
+   "skills": [
+    "Python",
+    "C++",
+    "Machine learning"
+   ],
+   "fit": 57,
+   "first_seen": "2026-12-28"
+  },
+  {
    "track": "quant",
    "company": "Qube Research",
    "title": "Data Scientist - Market Data",
@@ -4473,24 +4488,6 @@
     "C++",
     "Observability",
     "Backtesting"
-   ],
-   "fit": 55,
-   "first_seen": "2026-12-28"
-  },
-  {
-   "track": "quant",
-   "company": "Point72 / Cubist",
-   "title": "Post-Training Research Scientist - Forecasting and Reasoning",
-   "location": "New York",
-   "url": "https://boards.greenhouse.io/point72/jobs/8939660002?gh_jid=8939660002",
-   "posted": "2026-11-12",
-   "deadline": null,
-   "years": null,
-   "region": "Abroad",
-   "skills": [
-    "Python",
-    "LLMs / agents",
-    "PyTorch"
    ],
    "fit": 55,
    "first_seen": "2026-12-28"
@@ -5106,8 +5103,8 @@
    "track": "quant",
    "company": "Jane Street",
    "title": "Machine Learning Researcher",
-   "location": "Hong Kong, Hong Kong",
-   "url": "https://www.janestreet.com/join-jane-street/apply/8596771002?gh_jid=8596771002",
+   "location": "London, England, United Kingdom",
+   "url": "https://www.janestreet.com/join-jane-street/apply/8594416002?gh_jid=8594416002",
    "posted": "2026-06-22",
    "deadline": null,
    "years": null,
@@ -5123,8 +5120,8 @@
    "track": "quant",
    "company": "Jane Street",
    "title": "Machine Learning Researcher",
-   "location": "London, England, United Kingdom",
-   "url": "https://www.janestreet.com/join-jane-street/apply/8594416002?gh_jid=8594416002",
+   "location": "Hong Kong, Hong Kong",
+   "url": "https://www.janestreet.com/join-jane-street/apply/8596771002?gh_jid=8596771002",
    "posted": "2026-06-22",
    "deadline": null,
    "years": null,
@@ -5727,34 +5724,6 @@
    "location": "Bengaluru, Chennai, Gurugram, Kolkata, India",
    "url": "https://www.mckinsey.com/careers/search-jobs/jobs/juniorassociate-20159",
    "posted": null,
-   "deadline": null,
-   "years": null,
-   "region": "India",
-   "skills": [],
-   "fit": 46,
-   "first_seen": "2026-12-28"
-  },
-  {
-   "track": "sde",
-   "company": "NVIDIA",
-   "title": "System Software Engineer - GPU Profiling Engineer",
-   "location": "2 Locations India Pune",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Pune/System-Software-Engineer---GPU-Profiling-Engineer_JR2031871",
-   "posted": "2026-12-16",
-   "deadline": null,
-   "years": null,
-   "region": "India",
-   "skills": [],
-   "fit": 46,
-   "first_seen": "2026-12-28"
-  },
-  {
-   "track": "sde",
-   "company": "NVIDIA",
-   "title": "System Software Engineer - Performance Verification Infrastructure",
-   "location": "India, Bengaluru India Bengaluru",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineer---Performance-Verification-Infrastructure_JR2025205",
-   "posted": "2026-11-28",
    "deadline": null,
    "years": null,
    "region": "India",
@@ -6472,6 +6441,20 @@
    "skills": [],
    "fit": 30,
    "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "NVIDIA",
+   "title": "Senior GPU System Software Engineer",
+   "location": "India, Bengaluru",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-GPU-System-Software-Engineer_JR2031309",
+   "posted": "2026-12-10",
+   "deadline": null,
+   "years": 4,
+   "region": "India",
+   "skills": [],
+   "fit": 30,
+   "first_seen": "2026-12-29"
   }
  ]
 }
