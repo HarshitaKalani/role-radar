@@ -1,11 +1,9 @@
 {
- "updated": "2026-12-29T20:53:34+00:00",
+ "updated": "2026-12-30T08:01:10+00:00",
  "sources": 90,
  "failed": [
-  "PayPal",
+  "NVIDIA",
   "Mastercard",
-  "BlackRock",
-  "Morgan Stanley",
   "PwC",
   "Accenture"
  ],
@@ -415,26 +413,6 @@
    ],
    "fit": 86,
    "first_seen": "2026-12-28"
-  },
-  {
-   "track": "gigs",
-   "company": "Mercor",
-   "title": "AI training: Software Engineering (repos, CI/CD, cloud)",
-   "location": "Remote",
-   "region": "Remote",
-   "url": "https://work.mercor.com/jobs/list_AAABofcib7nDRu3y2XdFEZNw/software-engineering-brownfield-repos-ci-cd-cloud-infra-must-own-macbook",
-   "deadline": null,
-   "posted": null,
-   "years": null,
-   "skills": [
-    "Python",
-    "Go",
-    "C++"
-   ],
-   "fit": 85,
-   "note": "Listed at US$40–140 an hour, contract work. Must own a MacBook.",
-   "first_seen": "2026-12-28",
-   "curated": true
   },
   {
    "track": "quant",
@@ -1238,25 +1216,6 @@
    "first_seen": "2026-12-28"
   },
   {
-   "track": "gigs",
-   "company": "Mercor",
-   "title": "AI training: ML / RL Research Engineering",
-   "location": "Remote",
-   "region": "Remote",
-   "url": "https://work.mercor.com/jobs/list_AAABofcbjmitKQUACNFDIrEv/recursive-self-improvement-rsi-ml-rl-research-eng-must-own-macbook",
-   "deadline": null,
-   "posted": null,
-   "years": null,
-   "skills": [
-    "Machine learning",
-    "PyTorch"
-   ],
-   "fit": 75,
-   "note": "Listed at US$40–140 an hour, contract work. Must own a MacBook.",
-   "first_seen": "2026-12-28",
-   "curated": true
-  },
-  {
    "track": "quant",
    "company": "Qube Research",
    "title": "Software Engineer – Risk",
@@ -1722,25 +1681,6 @@
    ],
    "fit": 72,
    "first_seen": "2026-12-28"
-  },
-  {
-   "track": "gigs",
-   "company": "Mercor",
-   "title": "AI training: Quant Trading & Market Analytics",
-   "location": "Remote",
-   "region": "Remote",
-   "url": "https://work.mercor.com/jobs/list_AAABofcbjQ5LWHBvliVGDo0S/quant-trading-market-analytics-must-own-macbook",
-   "deadline": null,
-   "posted": null,
-   "years": null,
-   "skills": [
-    "Backtesting",
-    "Statistics"
-   ],
-   "fit": 72,
-   "note": "Listed at US$40–140 an hour, contract work. Must own a MacBook.",
-   "first_seen": "2026-12-28",
-   "curated": true
   },
   {
    "track": "sde",
@@ -3085,6 +3025,22 @@
   },
   {
    "track": "quant",
+   "company": "Point72 / Cubist",
+   "title": "Software Engineer, Access & Identity Management",
+   "location": "India",
+   "url": "https://boards.greenhouse.io/point72/jobs/9003412002?gh_jid=9003412002",
+   "posted": "2026-12-30",
+   "deadline": null,
+   "years": 2,
+   "region": "India",
+   "skills": [
+    "Open source"
+   ],
+   "fit": 63,
+   "first_seen": "2026-12-30"
+  },
+  {
+   "track": "quant",
    "company": "Qube Research",
    "title": "Quantitative Developer - Digital Assets (C++)",
    "location": "London",
@@ -3879,25 +3835,6 @@
   },
   {
    "track": "quant",
-   "company": "Qube Research",
-   "title": "Site Reliability Engineer",
-   "location": "Hong kong",
-   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8623704002",
-   "posted": "2026-07-12",
-   "deadline": null,
-   "years": null,
-   "region": "Abroad",
-   "skills": [
-    "Python",
-    "C++",
-    "Distributed systems",
-    "Observability"
-   ],
-   "fit": 60,
-   "first_seen": "2026-12-28"
-  },
-  {
-   "track": "quant",
    "company": "Schonfeld",
    "title": "Software Engineer",
    "location": "New York, New York, United States",
@@ -4237,6 +4174,23 @@
    "first_seen": "2026-12-28"
   },
   {
+   "track": "sde",
+   "company": "Salesforce",
+   "title": "Data Engineering SMTS",
+   "location": "India - Bangalore",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Data-Engineering-SMTS_JR373946-1",
+   "posted": "2026-12-30",
+   "deadline": "2027-01-01",
+   "years": null,
+   "region": "India",
+   "skills": [
+    "LLMs / agents",
+    "Observability"
+   ],
+   "fit": 56,
+   "first_seen": "2026-12-30"
+  },
+  {
    "track": "quant",
    "company": "Akuna Capital",
    "title": "Junior Quantitative Developer & Strategist",
@@ -4545,6 +4499,24 @@
    ],
    "fit": 55,
    "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Qube Research",
+   "title": "Site Reliability Engineer",
+   "location": "Hong Kong",
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8992098002",
+   "posted": "2026-12-30",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "Kubernetes",
+    "Observability"
+   ],
+   "fit": 55,
+   "first_seen": "2026-12-30"
   },
   {
    "track": "quant",
