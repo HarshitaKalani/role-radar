@@ -1,4 +1,45 @@
 {
+"https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/I-P-GN---Song---Consultant---Enterprise-AI-Value-Strategy-EVS_R00357638": {
+"deadline": null,
+"facts": [
+12,
+[
+"Python",
+"AWS",
+"LLMs / agents",
+"SQL"
+]
+],
+"location": "Bengaluru",
+"posted": "2026-10-15"
+},
+"https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Gurugram-DDC1A-NonSTPI/XMLNAME--ACN-S-C-GN-Transaction-Advisory---Japanese-Bilingual---Manager_R00289758": {
+"deadline": null,
+"facts": [
+null,
+[]
+],
+"location": "Gurugram, DDC1A, NonSTPI",
+"posted": "2026-08-17"
+},
+"https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Gurugram/Technology-Consulting-Practitioner_ATCI-5200830-S1913510-1": {
+"deadline": null,
+"facts": [
+15,
+[]
+],
+"location": "Gurugram",
+"posted": "2026-04-20"
+},
+"https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Hyderabad/Technology-Consulting-Practitioner_ATCI-5139427-S1894429-1": {
+"deadline": null,
+"facts": [
+15,
+[]
+],
+"location": "Hyderabad",
+"posted": "2026-03-23"
+},
 "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Mumbai-MDC2B/GCC-Advisory-Analyst_R00336838": {
 "deadline": null,
 "facts": [
@@ -9,6 +50,15 @@
 ],
 "location": "Mumbai, MDC2B",
 "posted": "2026-11-23"
+},
+"https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Mumbai/GN---I-E--Transaction--Advisory--Consultant_R00322912-1": {
+"deadline": null,
+"facts": [
+null,
+[]
+],
+"location": "Mumbai",
+"posted": "2026-08-17"
 },
 "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Mumbai/IMU---S-C---Supply-Chain---Consultant_R00281781": {
 "deadline": null,
@@ -40,6 +90,24 @@
 "location": "Mumbai",
 "posted": "2026-11-04"
 },
+"https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Mumbai/Technology-Consulting-Practitioner_ATCI-5110068-S1927892-1": {
+"deadline": null,
+"facts": [
+15,
+[]
+],
+"location": "Mumbai",
+"posted": "2026-05-22"
+},
+"https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Mumbai/Technology-Consulting-Practitioner_ATCI-5200359-S1909783-1": {
+"deadline": null,
+"facts": [
+15,
+[]
+],
+"location": "Mumbai",
+"posted": "2026-05-22"
+},
 "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/New-Delhi/SC-E-Consultant_R00334417-1": {
 "deadline": null,
 "facts": [
@@ -48,6 +116,15 @@
 ],
 "location": "New Delhi",
 "posted": "2026-06-05"
+},
+"https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Pune/Technology-Consulting-Practitioner_ATCI-5265574-S1927085": {
+"deadline": null,
+"facts": [
+15,
+[]
+],
+"location": "Pune",
+"posted": "2026-11-05"
 },
 "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Bangalore/Forward-Deployed-Engineer_R174269": {
 "deadline": null,
@@ -640,6 +717,20 @@ null,
 "location": "Chennai, Tamil Nadu, India",
 "posted": "2026-12-02"
 },
+"https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Gurugram-10-C/IN-Manager-Telecom-Consulting-TMT-Advisory-Gurugram_588245WD-2": {
+"deadline": null,
+"facts": [
+null,
+[
+"Python",
+"LLMs / agents",
+"Statistics",
+"Observability"
+]
+],
+"location": "Gurugram 10 C",
+"posted": "2024-12-23"
+},
 "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Mumbai-Shivaji-Park/IN-Associate--Chemicals-Fuels---Resources-Advisory-Mumbai_640890WD": {
 "deadline": null,
 "facts": [
@@ -648,6 +739,15 @@ null,
 ],
 "location": "Mumbai Shivaji Park",
 "posted": "2025-08-11"
+},
+"https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Pune/Senior-Associate_455821WD-2": {
+"deadline": null,
+"facts": [
+3,
+[]
+],
+"location": "Pune",
+"posted": "2023-07-19"
 },
 "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Data-Engineering-SMTS_JR373946-1": {
 "deadline": "2027-01-01",

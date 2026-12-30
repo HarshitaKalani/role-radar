@@ -1,11 +1,13 @@
 {
- "updated": "2026-12-30T08:01:10+00:00",
+ "updated": "2026-12-30T20:22:55+00:00",
  "sources": 90,
  "failed": [
   "NVIDIA",
+  "Adobe",
+  "PayPal",
   "Mastercard",
-  "PwC",
-  "Accenture"
+  "BlackRock",
+  "Morgan Stanley"
  ],
  "jobs": [
   {
@@ -2358,8 +2360,8 @@
    "track": "quant",
    "company": "Qube Research",
    "title": "Data Scientist - Macro",
-   "location": "London",
-   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8894692002",
+   "location": "Paris",
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8895028002",
    "posted": "2026-10-16",
    "deadline": null,
    "years": 2,
@@ -2376,8 +2378,8 @@
    "track": "quant",
    "company": "Qube Research",
    "title": "Data Scientist - Macro",
-   "location": "Paris",
-   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8895028002",
+   "location": "London",
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8894692002",
    "posted": "2026-10-16",
    "deadline": null,
    "years": 2,
@@ -5413,9 +5415,9 @@
    "track": "consulting",
    "company": "Accenture",
    "title": "#ACN S&C - GN - Strategy - Corporate Strategy & Growth - Consultant",
-   "location": "Gurugram DDC1A NonSTPI",
+   "location": "Gurugram, DDC1A, NonSTPI",
    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Gurugram-DDC1A-NonSTPI/XMLNAME--ACN-S-C-GN-Transaction-Advisory---Japanese-Bilingual---Manager_R00289758",
-   "posted": "2026-11-28",
+   "posted": "2026-08-17",
    "deadline": null,
    "years": null,
    "region": "India",
@@ -5499,7 +5501,7 @@
    "title": "GN - I&E- Transaction Advisory- Consultant",
    "location": "Mumbai",
    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Mumbai/GN---I-E--Transaction--Advisory--Consultant_R00322912-1",
-   "posted": "2026-11-28",
+   "posted": "2026-08-17",
    "deadline": null,
    "years": null,
    "region": "India",
@@ -5651,34 +5653,6 @@
    "track": "consulting",
    "company": "Accenture",
    "title": "Technology Consulting Practitioner",
-   "location": "Mumbai",
-   "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Mumbai/Technology-Consulting-Practitioner_ATCI-5594217-S2025826-1",
-   "posted": "2026-11-28",
-   "deadline": null,
-   "years": null,
-   "region": "India",
-   "skills": [],
-   "fit": 46,
-   "first_seen": "2026-12-28"
-  },
-  {
-   "track": "consulting",
-   "company": "Accenture",
-   "title": "Technology Consulting Practitioner",
-   "location": "Hyderabad",
-   "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Hyderabad/Technology-Consulting-Practitioner_ATCI-5139427-S1894429-1",
-   "posted": "2026-11-28",
-   "deadline": null,
-   "years": null,
-   "region": "India",
-   "skills": [],
-   "fit": 46,
-   "first_seen": "2026-12-28"
-  },
-  {
-   "track": "consulting",
-   "company": "Accenture",
-   "title": "Technology Consulting Practitioner",
    "location": "Kolkata",
    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Kolkata/Technology-Consulting-Practitioner_ATCI-5200360-S1909784-1",
    "posted": "2026-11-28",
@@ -5779,20 +5753,6 @@
   {
    "track": "consulting",
    "company": "PwC",
-   "title": "IN_Associate_Telecom Consulting_TMT_Advisory_Gurgaon",
-   "location": "Gurugram 10 C Gurugram 10 C",
-   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Gurugram-10-C/IN-Manager-Telecom-Consulting-TMT-Advisory-Gurugram_588245WD-2",
-   "posted": "2026-11-28",
-   "deadline": null,
-   "years": null,
-   "region": "India",
-   "skills": [],
-   "fit": 46,
-   "first_seen": "2026-12-28"
-  },
-  {
-   "track": "consulting",
-   "company": "PwC",
    "title": "IN_Senior Associate_Data Analytics / Data Engineering_Digital Integration_Advisory_Gurgaon",
    "location": "Gurugram Downtown 4 Gurugram Downtown 4",
    "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Gurugram-Downtown-4/IN-Senior-Associate-Data-Analytics---Data-Engineering-Digital-Integration-Advisory-Gurgaon_736120WD-1",
@@ -5859,22 +5819,6 @@
    "title": "Trading Sneak Peek Program: August 2027",
    "location": "Chicago",
    "url": "https://www.akunacapital.com/careers/job/8011610/?gh_jid=8011610",
-   "posted": "2026-11-19",
-   "deadline": null,
-   "years": null,
-   "region": "Abroad",
-   "skills": [
-    "Statistics"
-   ],
-   "fit": 45,
-   "first_seen": "2026-12-28"
-  },
-  {
-   "track": "quant",
-   "company": "Akuna Capital",
-   "title": "Trading Sneak Peek Program: January 2027",
-   "location": "Chicago",
-   "url": "https://www.akunacapital.com/careers/job/8011500/?gh_jid=8011500",
    "posted": "2026-11-19",
    "deadline": null,
    "years": null,
@@ -6110,6 +6054,22 @@
    ],
    "fit": 45,
    "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Qube Research",
+   "title": "Software Engineer – Site Reliability Engineering",
+   "location": "New York, Chicago",
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8642412002",
+   "posted": "2026-10-22",
+   "deadline": null,
+   "years": null,
+   "region": "Abroad",
+   "skills": [
+    "Observability"
+   ],
+   "fit": 45,
+   "first_seen": "2026-12-30"
   },
   {
    "track": "quant",
