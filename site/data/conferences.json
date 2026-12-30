@@ -629,6 +629,48 @@
    "topic": "Cyber security",
    "fit": 45,
    "url": "https://sessionize.com/mcttp2027/"
+  },
+  {
+   "name": "Women in Tech Málaga",
+   "start": "2027-04-22",
+   "end": "2027-04-22",
+   "where": "Málaga, Spain",
+   "closes": "2026-12-31T00:00:00+01:00",
+   "cover": "ask",
+   "flights": "Not stated",
+   "hotel": "Not stated",
+   "note": "Ask about costs before accepting. Overlaps PyCon DE & PyData.",
+   "topic": "Women in tech",
+   "fit": 70,
+   "url": "https://sessionize.com/women-in-tech-malaga-conference-2027"
+  },
+  {
+   "name": "Nerdearla Chile",
+   "start": "2027-04-15",
+   "end": "2027-04-17",
+   "where": "Santiago, Chile",
+   "closes": "2027-01-24T23:59:00-03:00",
+   "cover": "ask",
+   "flights": "Not stated",
+   "hotel": "Not stated",
+   "note": "Ask about costs before accepting. Some talks are recorded in advance and streamed. Overlaps HPSF Conference and Tech Passion Day.",
+   "topic": "Software and open source",
+   "fit": 65,
+   "url": "https://sessionize.com/n27cl/"
+  },
+  {
+   "name": "Platmosphere",
+   "start": "2027-05-18",
+   "end": "2027-05-18",
+   "where": "Milan, Italy",
+   "closes": "2027-01-24T23:59:00+01:00",
+   "cover": "ask",
+   "flights": "Not stated",
+   "hotel": "Not stated",
+   "note": "Ask about costs before accepting.",
+   "topic": "Platform engineering",
+   "fit": 65,
+   "url": "https://sessionize.com/platmosphere-chapter-2027-beyond-the-loop"
   }
  ]
 }
