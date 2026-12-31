@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T08:00:22+00:00",
+ "updated": "2026-12-31T20:35:44+00:00",
  "sources": 90,
  "failed": [
   "NVIDIA",
@@ -7,7 +7,6 @@
   "PayPal",
   "Mastercard",
   "BlackRock",
-  "Morgan Stanley",
   "PwC",
   "Accenture"
  ],
@@ -2266,6 +2265,24 @@
    ],
    "fit": 67,
    "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "DRW",
+   "title": "Crypto Trader",
+   "location": "Singapore",
+   "url": "https://job-boards.greenhouse.io/drweng/jobs/8523366",
+   "posted": "2026-12-31",
+   "deadline": null,
+   "years": 1,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "LLMs / agents",
+    "Backtesting"
+   ],
+   "fit": 67,
+   "first_seen": "2026-12-31"
   },
   {
    "track": "quant",
