@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29",
+ "checked": "2027-01-01",
  "conferences": [
   {
    "name": "NTD (Nordic Tech Days)",
@@ -671,6 +671,64 @@
    "topic": "Platform engineering",
    "fit": 65,
    "url": "https://sessionize.com/platmosphere-chapter-2027-beyond-the-loop"
+  },
+  {
+   "name": "Nullcon New York",
+   "start": "2027-05-06",
+   "end": "2027-05-07",
+   "where": "New York, USA",
+   "closes": "2027-01-04T23:59:00-05:00",
+   "cover": "full",
+   "flights": "Up to $1,200 international, paid back afterwards",
+   "hotel": "3 nights",
+   "note": "A security research conference. Needs a US visa. Close to Techorama Belgium.",
+   "topic": "AI security",
+   "fit": 55,
+   "url": "https://cfp.nullcon.net/nullcon-new-york-2027-adversarial-security/cfp",
+   "info": "https://nullcon.net/event/nullcon-new-york-2027/call-for-papers/"
+  },
+  {
+   "name": "Open Nexus China",
+   "start": "2027-05-12",
+   "end": "2027-05-13",
+   "where": "Shanghai, China",
+   "closes": "2027-01-10T23:59:00+08:00",
+   "cover": "ask",
+   "flights": "Not stated",
+   "hotel": "Not stated",
+   "note": "Ask about costs before accepting. Needs a Chinese visa. Overlaps GeeCON and Budapest Data+AI Forum.",
+   "topic": "AI agents and cloud native",
+   "fit": 75,
+   "url": "https://sessionize.com/open-nexus-china-2027/"
+  },
+  {
+   "name": "Data + AI Summit",
+   "start": "2027-06-21",
+   "end": "2027-06-24",
+   "where": "San Francisco, USA",
+   "closes": "2027-01-29T23:59:00-08:00",
+   "cover": "ask",
+   "flights": "Not stated",
+   "hotel": "Not stated",
+   "note": "Needs a business email and a speaking video. Needs a US visa.",
+   "topic": "Data and AI",
+   "fit": 85,
+   "url": "https://www.databricks.com/dataaisummit/call-for-presentations"
+  },
+  {
+   "name": "Open Source Summit North America",
+   "start": "2027-05-17",
+   "end": "2027-05-19",
+   "where": "Vancouver, Canada",
+   "closes": "2027-02-01T23:59:00-07:00",
+   "cover": "ask",
+   "flights": "Ask the Linux Foundation travel fund",
+   "hotel": "Ask the same fund",
+   "note": "AI-generated abstracts may be removed. Write it yourself. Needs a Canadian visa.",
+   "topic": "Open source",
+   "fit": 85,
+   "url": "https://sessionize.com/oss-eoss-na-2027/",
+   "info": "https://events.linuxfoundation.org/open-source-summit-north-america/program/cfp/"
   }
  ]
 }
