@@ -1,13 +1,10 @@
 {
- "updated": "2026-12-31T20:35:44+00:00",
+ "updated": "2027-01-01T08:31:33+00:00",
  "sources": 90,
  "failed": [
   "NVIDIA",
-  "Adobe",
-  "PayPal",
   "Mastercard",
-  "BlackRock",
-  "PwC",
+  "Morgan Stanley",
   "Accenture"
  ],
  "jobs": [
@@ -248,6 +245,27 @@
   },
   {
    "track": "sde",
+   "company": "PayPal",
+   "title": "Software Engineer",
+   "location": "Bangalore, Karnataka, India",
+   "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer_R0138466",
+   "posted": "2026-12-30",
+   "deadline": null,
+   "years": 2,
+   "region": "India",
+   "skills": [
+    "Python",
+    "Kubernetes",
+    "AWS",
+    "GCP",
+    "SQL",
+    "Distributed systems"
+   ],
+   "fit": 88,
+   "first_seen": "2027-01-01"
+  },
+  {
+   "track": "sde",
    "company": "Amazon",
    "title": "SDE II, Global Trade Foundations, Global Trade",
    "location": "Bengaluru, Karnataka, IND",
@@ -396,25 +414,6 @@
     "Observability"
    ],
    "fit": 87,
-   "first_seen": "2026-12-28"
-  },
-  {
-   "track": "quant",
-   "company": "Tower Research",
-   "title": "Reliability Engineer II",
-   "location": "Gurgaon",
-   "url": "https://www.tower-research.com/open-positions/?gh_jid=8312239",
-   "posted": "2026-10-22",
-   "deadline": null,
-   "years": 2,
-   "region": "India",
-   "skills": [
-    "Python",
-    "Machine learning",
-    "SQL",
-    "Observability"
-   ],
-   "fit": 86,
    "first_seen": "2026-12-28"
   },
   {
@@ -1909,6 +1908,44 @@
   },
   {
    "track": "quant",
+   "company": "Akuna Capital",
+   "title": "Quantitative Researcher",
+   "location": "Chicago, IL",
+   "url": "https://www.akunacapital.com/careers/job/8522364/?gh_jid=8522364",
+   "posted": "2026-12-31",
+   "deadline": null,
+   "years": 3,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "C++",
+    "Machine learning",
+    "Statistics"
+   ],
+   "fit": 68,
+   "first_seen": "2027-01-01"
+  },
+  {
+   "track": "quant",
+   "company": "Akuna Capital",
+   "title": "Quantitative Strategist",
+   "location": "Chicago, IL",
+   "url": "https://www.akunacapital.com/careers/job/8521702/?gh_jid=8521702",
+   "posted": "2026-12-31",
+   "deadline": null,
+   "years": 3,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "C++",
+    "Machine learning",
+    "Statistics"
+   ],
+   "fit": 68,
+   "first_seen": "2027-01-01"
+  },
+  {
+   "track": "quant",
    "company": "IMC Trading",
    "title": "Equity Alpha Researcher",
    "location": "New York, United States",
@@ -2360,8 +2397,8 @@
    "track": "quant",
    "company": "Qube Research",
    "title": "Data Scientist - Macro",
-   "location": "Paris",
-   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8895028002",
+   "location": "London",
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8894692002",
    "posted": "2026-10-16",
    "deadline": null,
    "years": 2,
@@ -2378,8 +2415,8 @@
    "track": "quant",
    "company": "Qube Research",
    "title": "Data Scientist - Macro",
-   "location": "London",
-   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8894692002",
+   "location": "Paris",
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8895028002",
    "posted": "2026-10-16",
    "deadline": null,
    "years": 2,
@@ -2626,8 +2663,8 @@
    "track": "quant",
    "company": "Jane Street",
    "title": "Software Engineer",
-   "location": "Hong Kong, Hong Kong",
-   "url": "https://www.janestreet.com/join-jane-street/apply/8637960002?gh_jid=8637960002",
+   "location": "Singapore",
+   "url": "https://www.janestreet.com/join-jane-street/apply/8646746002?gh_jid=8646746002",
    "posted": "2026-08-31",
    "deadline": null,
    "years": null,
@@ -2646,8 +2683,8 @@
    "track": "quant",
    "company": "Jane Street",
    "title": "Software Engineer",
-   "location": "Singapore",
-   "url": "https://www.janestreet.com/join-jane-street/apply/8646746002?gh_jid=8646746002",
+   "location": "Hong Kong, Hong Kong",
+   "url": "https://www.janestreet.com/join-jane-street/apply/8637960002?gh_jid=8637960002",
    "posted": "2026-08-31",
    "deadline": null,
    "years": null,
@@ -2941,6 +2978,24 @@
   },
   {
    "track": "quant",
+   "company": "Akuna Capital",
+   "title": "Software Engineer - C++",
+   "location": "Chicago, IL",
+   "url": "https://www.akunacapital.com/careers/job/8521561/?gh_jid=8521561",
+   "posted": "2026-12-31",
+   "deadline": null,
+   "years": 3,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "C++",
+    "Distributed systems"
+   ],
+   "fit": 63,
+   "first_seen": "2027-01-01"
+  },
+  {
+   "track": "quant",
    "company": "Flow Traders",
    "title": "Digital Assets Trader",
    "location": "Amsterdam",
@@ -2976,6 +3031,24 @@
   {
    "track": "quant",
    "company": "Optiver",
+   "title": "Quantitative Trader/Researcher – Systematic Options Trading",
+   "location": "Chicago, Illinois, United States",
+   "url": "https://www.optiver.com/join-us/jobs/8980034002/?gh_jid=8980034002",
+   "posted": "2026-12-31",
+   "deadline": null,
+   "years": 3,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "C++",
+    "Machine learning"
+   ],
+   "fit": 63,
+   "first_seen": "2027-01-01"
+  },
+  {
+   "track": "quant",
+   "company": "Optiver",
    "title": "Software Engineer - Talent Tooling",
    "location": "Amsterdam, North Holland, Netherlands",
    "url": "https://www.optiver.com/join-us/jobs/8768478002/?gh_jid=8768478002",
@@ -2987,22 +3060,6 @@
     "Python",
     "AWS",
     "SQL"
-   ],
-   "fit": 63,
-   "first_seen": "2026-12-28"
-  },
-  {
-   "track": "sde",
-   "company": "PayPal",
-   "title": "Software Engineer, iOS",
-   "location": "Bangalore, Karnataka, India",
-   "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Software-Engineer--iOS_R0139495",
-   "posted": "2026-12-17",
-   "deadline": "2026-12-31",
-   "years": 1,
-   "region": "India",
-   "skills": [
-    "Observability"
    ],
    "fit": 63,
    "first_seen": "2026-12-28"
@@ -3372,8 +3429,8 @@
    "company": "PayPal",
    "title": "Sr Software Engineer",
    "location": "Chennai, Tamil Nadu, India",
-   "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139726-1",
-   "posted": "2026-12-21",
+   "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chennai-Tamil-Nadu-India/Sr-Software-Engineer_R0139729",
+   "posted": "2026-12-28",
    "deadline": null,
    "years": 3,
    "region": "India",
@@ -3384,7 +3441,7 @@
     "Distributed systems"
    ],
    "fit": 62,
-   "first_seen": "2026-12-28"
+   "first_seen": "2027-01-01"
   },
   {
    "track": "quant",
@@ -3645,8 +3702,8 @@
    "track": "quant",
    "company": "Jane Street",
    "title": "Machine Learning Compiler Engineer",
-   "location": "New York, New York, United States",
-   "url": "https://www.janestreet.com/join-jane-street/apply/8922042002?gh_jid=8922042002",
+   "location": "London, England, United Kingdom",
+   "url": "https://www.janestreet.com/join-jane-street/apply/8927588002?gh_jid=8927588002",
    "posted": "2026-11-03",
    "deadline": null,
    "years": null,
@@ -3664,8 +3721,8 @@
    "track": "quant",
    "company": "Jane Street",
    "title": "Machine Learning Compiler Engineer",
-   "location": "London, England, United Kingdom",
-   "url": "https://www.janestreet.com/join-jane-street/apply/8927588002?gh_jid=8927588002",
+   "location": "New York, New York, United States",
+   "url": "https://www.janestreet.com/join-jane-street/apply/8922042002?gh_jid=8922042002",
    "posted": "2026-11-03",
    "deadline": null,
    "years": null,
@@ -3907,6 +3964,23 @@
   },
   {
    "track": "quant",
+   "company": "Akuna Capital",
+   "title": "Software Engineer - C++, Trading Strategies",
+   "location": "Chicago, IL",
+   "url": "https://www.akunacapital.com/careers/job/8521669/?gh_jid=8521669",
+   "posted": "2026-12-31",
+   "deadline": null,
+   "years": 3,
+   "region": "Abroad",
+   "skills": [
+    "C++",
+    "Distributed systems"
+   ],
+   "fit": 58,
+   "first_seen": "2027-01-01"
+  },
+  {
+   "track": "quant",
    "company": "DRW",
    "title": "Site Reliability Engineer - Algorithmic Trading",
    "location": "Chicago",
@@ -4026,6 +4100,22 @@
   },
   {
    "track": "quant",
+   "company": "Akuna Capital",
+   "title": "Experienced Options Trader",
+   "location": "Chicago, IL",
+   "url": "https://www.akunacapital.com/careers/job/8522339/?gh_jid=8522339",
+   "posted": "2026-12-31",
+   "deadline": null,
+   "years": 2,
+   "region": "Abroad",
+   "skills": [
+    "Statistics"
+   ],
+   "fit": 57,
+   "first_seen": "2027-01-01"
+  },
+  {
+   "track": "quant",
    "company": "DRW",
    "title": "Software Engineer - Trading Operations",
    "location": "Chicago",
@@ -4057,6 +4147,24 @@
    ],
    "fit": 57,
    "first_seen": "2026-12-28"
+  },
+  {
+   "track": "sde",
+   "company": "PayPal",
+   "title": "Senior Software Engineer",
+   "location": "Bangalore, Karnataka, India",
+   "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Senior-Software-Engineer_R0138510-1",
+   "posted": "2026-12-18",
+   "deadline": null,
+   "years": 3,
+   "region": "India",
+   "skills": [
+    "GCP",
+    "SQL",
+    "Observability"
+   ],
+   "fit": 57,
+   "first_seen": "2027-01-01"
   },
   {
    "track": "quant",
@@ -4636,6 +4744,20 @@
   {
    "track": "quant",
    "company": "Akuna Capital",
+   "title": "Floor Trader - SPX",
+   "location": "Chicago, IL",
+   "url": "https://www.akunacapital.com/careers/job/8522347/?gh_jid=8522347",
+   "posted": "2026-12-31",
+   "deadline": null,
+   "years": 2,
+   "region": "Abroad",
+   "skills": [],
+   "fit": 52,
+   "first_seen": "2027-01-01"
+  },
+  {
+   "track": "quant",
+   "company": "Akuna Capital",
    "title": "Floor Trader- SOFR",
    "location": "Chicago, IL",
    "url": "https://www.akunacapital.com/careers/job/8382903/?gh_jid=8382903",
@@ -4665,8 +4787,8 @@
    "track": "quant",
    "company": "Optiver",
    "title": "Institutional Trader",
-   "location": "Amsterdam, North Holland, Netherlands",
-   "url": "https://www.optiver.com/join-us/jobs/8998789002/?gh_jid=8998789002",
+   "location": "London, England, United Kingdom",
+   "url": "https://www.optiver.com/join-us/jobs/8998790002/?gh_jid=8998790002",
    "posted": "2026-12-23",
    "deadline": null,
    "years": 2,
@@ -4679,8 +4801,8 @@
    "track": "quant",
    "company": "Optiver",
    "title": "Institutional Trader",
-   "location": "London, England, United Kingdom",
-   "url": "https://www.optiver.com/join-us/jobs/8998790002/?gh_jid=8998790002",
+   "location": "Amsterdam, North Holland, Netherlands",
+   "url": "https://www.optiver.com/join-us/jobs/8998789002/?gh_jid=8998789002",
    "posted": "2026-12-23",
    "deadline": null,
    "years": 2,
@@ -4789,6 +4911,24 @@
    ],
    "fit": 51,
    "first_seen": "2026-12-28"
+  },
+  {
+   "track": "quant",
+   "company": "Optiver",
+   "title": "Quantitative Researcher - SVT",
+   "location": "Chicago, Illinois, United States",
+   "url": "https://www.optiver.com/join-us/jobs/8979377002/?gh_jid=8979377002",
+   "posted": "2026-12-31",
+   "deadline": null,
+   "years": 4,
+   "region": "Abroad",
+   "skills": [
+    "Python",
+    "C++",
+    "Backtesting"
+   ],
+   "fit": 51,
+   "first_seen": "2027-01-01"
   },
   {
    "track": "quant",
@@ -5045,8 +5185,8 @@
    "track": "quant",
    "company": "Jane Street",
    "title": "Machine Learning Researcher",
-   "location": "London, England, United Kingdom",
-   "url": "https://www.janestreet.com/join-jane-street/apply/8594416002?gh_jid=8594416002",
+   "location": "Hong Kong, Hong Kong",
+   "url": "https://www.janestreet.com/join-jane-street/apply/8596771002?gh_jid=8596771002",
    "posted": "2026-06-22",
    "deadline": null,
    "years": null,
@@ -5062,8 +5202,8 @@
    "track": "quant",
    "company": "Jane Street",
    "title": "Machine Learning Researcher",
-   "location": "Hong Kong, Hong Kong",
-   "url": "https://www.janestreet.com/join-jane-street/apply/8596771002?gh_jid=8596771002",
+   "location": "London, England, United Kingdom",
+   "url": "https://www.janestreet.com/join-jane-street/apply/8594416002?gh_jid=8594416002",
    "posted": "2026-06-22",
    "deadline": null,
    "years": null,
@@ -5702,20 +5842,6 @@
    "first_seen": "2026-12-28"
   },
   {
-   "track": "consulting",
-   "company": "PwC",
-   "title": "IN_Senior Associate_Data Analytics / Data Engineering_Digital Integration_Advisory_Gurgaon",
-   "location": "Gurugram Downtown 4 Gurugram Downtown 4",
-   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Gurugram-Downtown-4/IN-Senior-Associate-Data-Analytics---Data-Engineering-Digital-Integration-Advisory-Gurgaon_736120WD-1",
-   "posted": "2026-12-18",
-   "deadline": null,
-   "years": null,
-   "region": "India",
-   "skills": [],
-   "fit": 46,
-   "first_seen": "2026-12-28"
-  },
-  {
    "track": "quant",
    "company": "Qube Research",
    "title": "Low Latency Market Data Developer - C++",
@@ -6037,25 +6163,6 @@
    ],
    "fit": 45,
    "first_seen": "2026-12-28"
-  },
-  {
-   "track": "vc",
-   "company": "a16z",
-   "title": "Forward Deployed Engineer Fellowship",
-   "location": "San Francisco / New York",
-   "region": "Abroad",
-   "url": "https://build.a16z.com/fellowships/fde",
-   "deadline": "2026-12-31",
-   "deadline_unofficial": true,
-   "posted": null,
-   "years": null,
-   "skills": [
-    "LLMs / agents"
-   ],
-   "fit": 45,
-   "note": "In-person events in the US. The deadline comes from third-party sites, not the official page.",
-   "first_seen": "2026-12-28",
-   "curated": true
   },
   {
    "track": "consulting",
