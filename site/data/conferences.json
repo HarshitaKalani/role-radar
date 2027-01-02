@@ -743,6 +743,19 @@
    "topic": "Open source",
    "fit": 80,
    "url": "https://cfp.convergescience.org/convergence-2027/cfp"
+  },
+  {
+   "name": "DevOpsDays Geneva",
+   "start": "2027-05-25",
+   "end": "2027-05-26",
+   "where": "Geneva, Switzerland",
+   "closes": "2027-02-07T23:59:00+01:00",
+   "cover": "ask",
+   "flights": "Form asks if you need expense support",
+   "hotel": "Form asks if you need expense support",
+   "topic": "Observability",
+   "fit": 82,
+   "url": "https://devopsdays-geneva.ch/cfp_submit.php"
   }
  ]
 }
