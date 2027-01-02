@@ -790,6 +790,24 @@ null,
 "location": "Gurugram 10 C",
 "posted": "2024-12-23"
 },
+"https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Kolkata-DN-57/Associate_458500WD-2": {
+"deadline": null,
+"facts": [
+null,
+[]
+],
+"location": "Kolkata DN 57",
+"posted": "2023-07-21"
+},
+"https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Mumbai-Shivaji-Park/Associate_486102WD-2": {
+"deadline": null,
+"facts": [
+3,
+[]
+],
+"location": "Mumbai Shivaji Park",
+"posted": "2023-12-18"
+},
 "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Mumbai-Shivaji-Park/IN-Associate--Chemicals-Fuels---Resources-Advisory-Mumbai_640890WD": {
 "deadline": null,
 "facts": [
@@ -798,6 +816,15 @@ null,
 ],
 "location": "Mumbai Shivaji Park",
 "posted": "2025-08-11"
+},
+"https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Mumbai-Shivaji-Park/Senior-Associate_455824WD-2": {
+"deadline": null,
+"facts": [
+3,
+[]
+],
+"location": "Mumbai Shivaji Park",
+"posted": "2023-07-19"
 },
 "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Mumbai-Shivaji-Park/Senior-Associate_498718WD-2": {
 "deadline": null,
@@ -816,22 +843,5 @@ null,
 ],
 "location": "Pune",
 "posted": "2023-07-19"
-},
-"https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Software-Engineering-LMTS_JR338174": {
-"deadline": "2027-01-03",
-"facts": [
-10,
-[
-"Python",
-"C++",
-"AWS",
-"GCP",
-"LLMs / agents",
-"SQL",
-"Distributed systems"
-]
-],
-"location": "India - Bangalore",
-"posted": "2026-12-29"
 }
 }

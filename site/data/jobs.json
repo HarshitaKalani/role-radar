@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T07:49:21+00:00",
+ "updated": "2027-01-02T18:59:31+00:00",
  "sources": 90,
  "failed": [
   "NVIDIA",
@@ -8,7 +8,6 @@
   "Mastercard",
   "BlackRock",
   "Morgan Stanley",
-  "PwC",
   "Accenture"
  ],
  "jobs": [
@@ -5814,34 +5813,6 @@
     "SQL",
     "Open source"
    ],
-   "fit": 46,
-   "first_seen": "2026-12-28"
-  },
-  {
-   "track": "consulting",
-   "company": "PwC",
-   "title": "Associate",
-   "location": "Kolkata DN 57 Kolkata DN 57",
-   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Kolkata-DN-57/Associate_458500WD-2",
-   "posted": "2026-11-28",
-   "deadline": null,
-   "years": null,
-   "region": "India",
-   "skills": [],
-   "fit": 46,
-   "first_seen": "2026-12-28"
-  },
-  {
-   "track": "consulting",
-   "company": "PwC",
-   "title": "Associate",
-   "location": "Mumbai Shivaji Park Mumbai Shivaji Park",
-   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Mumbai-Shivaji-Park/Associate_486102WD-2",
-   "posted": "2026-11-28",
-   "deadline": null,
-   "years": null,
-   "region": "India",
-   "skills": [],
    "fit": 46,
    "first_seen": "2026-12-28"
   },
