@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01",
+ "checked": "2027-01-02",
  "conferences": [
   {
    "name": "NTD (Nordic Tech Days)",
@@ -708,8 +708,8 @@
    "where": "San Francisco, USA",
    "closes": "2027-01-29T23:59:00-08:00",
    "cover": "ask",
-   "flights": "Not stated",
-   "hotel": "Not stated",
+   "flights": "Not paid; speakers cover their own",
+   "hotel": "Not paid; speakers cover their own",
    "note": "Needs a business email and a speaking video. Needs a US visa.",
    "topic": "Data and AI",
    "fit": 85,
@@ -729,6 +729,20 @@
    "fit": 85,
    "url": "https://sessionize.com/oss-eoss-na-2027/",
    "info": "https://events.linuxfoundation.org/open-source-summit-north-america/program/cfp/"
+  },
+  {
+   "name": "Convergence",
+   "start": "2027-06-16",
+   "end": "2027-06-18",
+   "where": "Montreal, Canada",
+   "closes": "2027-01-31T00:00:00-05:00",
+   "cover": "ask",
+   "flights": "Limited travel grants",
+   "hotel": "Ask when applying",
+   "note": "Ten-minute talks on 17 June. Needs a Canadian visa.",
+   "topic": "Open source",
+   "fit": 80,
+   "url": "https://cfp.convergescience.org/convergence-2027/cfp"
   }
  ]
 }
